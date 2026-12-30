@@ -44,4 +44,4 @@ python -m unittest -v
 
 欢迎补充不同系统版本、内存规格的脱敏证据。按[设备记录模板](docs/devices.md#证据提交模板)注明样本、来源、方法、结果和未验证项。请勿上传原厂镜像、密钥、设备标识或未经处理的完整日志。
 
-这是独立社区研究，与小米、Apple 和 [UniXNU 上游](https://github.com/UniXNU/UniXNU) 没有隶属关系。[MIT](LICENSE) 适用于本仓库原创代码和文档。第三方项目与固件保留各自许可，按需下载到被忽略的 `local/` 目录。
+这是独立社区研究，与小米、Apple 和 [UniXNU 上游](https://github.com/UniXNU/UniXNU) 没有隶属关系。[MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) 适用于本仓库原创代码和文档，属于源码可见许可，并非 OSI 认可的开源许可证。此前已依 [MIT 许可证](https://github.com/Iristar16/UniXNU-XRING/blob/4769345e444bfeb03f8bc48d5fd80f11e80c6868/LICENSE) 授予的权利不受影响。第三方项目与固件保留各自许可，按需下载到被忽略的 `local/` 目录。
