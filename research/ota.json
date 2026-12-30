@@ -1,0 +1,355 @@
+{
+  "url": "https://bn.d.miui.com/OS4.0.100.3.XBMCNXM/yingtian-ota_full-OS4.0.100.3.XBMCNXM-user-17.0-b8f299d0e6.zip",
+  "metadata_sha256": "5f43dcd86ab4a2054bbe13ac00bec0367249afb700d265629ad37ed7dcf4f161",
+  "block_bytes": 4096,
+  "ota": [
+    "ota-property-files=payload_metadata.bin:5348:374046,payload.bin:5348:10839969571,payload_properties.txt:10839974977:157,apex_info.pb:2492:1586,care_map.pb:4125:1156,metadata:69:733,metadata.pb:870:1574                          ",
+    "ota-required-cache=0",
+    "ota-streaming-property-files=payload.bin:5348:10839969571,payload_properties.txt:10839974977:157,apex_info.pb:2492:1586,care_map.pb:4125:1156,metadata:69:733,metadata.pb:870:1574                            ",
+    "ota-type=AB",
+    "post-build=Xiaomi/yingtian/yingtian:17/CP2A.260605.016/17OS4.1.261222.221048136.XRPDCN.S:user/release-keys",
+    "post-build-incremental=17OS4.1.261222.221048136.XRPDCN.S",
+    "post-sdk-level=37",
+    "post-security-patch-level=2026-12-01",
+    "post-timestamp=1797985405",
+    "pre-device=yingtian"
+  ],
+  "partitions": {
+    "adsp": {
+      "size": 15732736,
+      "sha256": "06617754656d60cc47be48e6821c248b0f229c6b15326f154861441f5a9e674a",
+      "zip_offset": 379394,
+      "compressed_bytes": 15731432,
+      "operations": 8,
+      "verified": false
+    },
+    "android_esp": {
+      "size": 8388608,
+      "sha256": "68069ea6ee1bf8bfdce9a5153861a9054597db1c828c7cc76cd94a334396d33b",
+      "zip_offset": 16110826,
+      "compressed_bytes": 465516,
+      "operations": 4,
+      "verified": true
+    },
+    "bl2": {
+      "size": 217088,
+      "sha256": "8a464579c61eaae757cfc8a66f0292fed5a9c44ba374d90191935da8ac399c50",
+      "zip_offset": 16576342,
+      "compressed_bytes": 213848,
+      "operations": 1,
+      "verified": false
+    },
+    "bl31": {
+      "size": 282624,
+      "sha256": "bd692fd2bd2d62b2fb24eb915c4e138d03e2da4c75a53718573c825f07cc7d92",
+      "zip_offset": 16790190,
+      "compressed_bytes": 280992,
+      "operations": 1,
+      "verified": false
+    },
+    "boot": {
+      "size": 100663296,
+      "sha256": "86383c5cc52d4b82c9fbfe09370d704e49b6d91c812469c6fcd5f520568a8409",
+      "zip_offset": 17071182,
+      "compressed_bytes": 12816428,
+      "operations": 48,
+      "verified": true
+    },
+    "boot_logo": {
+      "size": 6295552,
+      "sha256": "0d680278658dd6938ff73ee021c1d7b3c42cf951044eaf9b099dc712848006ab",
+      "zip_offset": 29887610,
+      "compressed_bytes": 6293780,
+      "operations": 4,
+      "verified": false
+    },
+    "ddr_param0": {
+      "size": 5722112,
+      "sha256": "15353062c34ed622ce39d1bf328eff925ac7120441ce28a0b05de90163717a3a",
+      "zip_offset": 36181390,
+      "compressed_bytes": 224296,
+      "operations": 3,
+      "verified": false
+    },
+    "ddr_param1": {
+      "size": 1167360,
+      "sha256": "3b3658ca0e6be7aa2c0ac92630bddbed41110c96b343d8f242c5939d643587a9",
+      "zip_offset": 36405686,
+      "compressed_bytes": 191340,
+      "operations": 1,
+      "verified": false
+    },
+    "ddr_param3": {
+      "size": 2301952,
+      "sha256": "0009ab11410e9456a1925540851beee0e3f82728a0d9b3bc6e62167574abf03b",
+      "zip_offset": 36597026,
+      "compressed_bytes": 199664,
+      "operations": 2,
+      "verified": false
+    },
+    "ddr_param5": {
+      "size": 798720,
+      "sha256": "e6eae5f0928578ffdd2dc4cfcff1c88c6f83770bc29cb02bd871c5e80a061630",
+      "zip_offset": 36796690,
+      "compressed_bytes": 186044,
+      "operations": 1,
+      "verified": false
+    },
+    "dtbo": {
+      "size": 25165824,
+      "sha256": "1cb696465d1e11d8a13c2d282a189d7fc68cf220934281706f45f7cef2591d3d",
+      "zip_offset": 36982734,
+      "compressed_bytes": 208075,
+      "operations": 12,
+      "verified": true
+    },
+    "exaid": {
+      "size": 157286400,
+      "sha256": "2e1ac5f193c2b54fb8a6762a92d0bef5a9de6555e0e33352e32af18230fe067b",
+      "zip_offset": 37190809,
+      "compressed_bytes": 50663991,
+      "operations": 75,
+      "verified": false
+    },
+    "hdcp": {
+      "size": 229376,
+      "sha256": "36d9132642133aafbb53f947dc8beaebe5d6b4b574b05c5cfce1de9601f1fb0f",
+      "zip_offset": 87854800,
+      "compressed_bytes": 228124,
+      "operations": 1,
+      "verified": false
+    },
+    "init_boot": {
+      "size": 16777216,
+      "sha256": "17c594a52ad986821199badb763e66ada1cd9ecf57ed37145936e5937bb9a32f",
+      "zip_offset": 88082924,
+      "compressed_bytes": 2046372,
+      "operations": 8,
+      "verified": false
+    },
+    "isp": {
+      "size": 8736768,
+      "sha256": "02307199b1d3c1087c599f8a8443714548bcec529e8eadb2f9377124f7369a98",
+      "zip_offset": 90129296,
+      "compressed_bytes": 8735092,
+      "operations": 5,
+      "verified": false
+    },
+    "lpctrl": {
+      "size": 593920,
+      "sha256": "c32ee527626c3a89b6cb26fc1a3c21887b88111cdfe97e9ca8d4cbdf69a9a0ef",
+      "zip_offset": 98864388,
+      "compressed_bytes": 590040,
+      "operations": 1,
+      "verified": false
+    },
+    "npu": {
+      "size": 708608,
+      "sha256": "757b80d7b374225d6efb5b2d789ceff733d76b752be65d09a9d3eb9046f03fc9",
+      "zip_offset": 99454428,
+      "compressed_bytes": 704424,
+      "operations": 1,
+      "verified": false
+    },
+    "odm": {
+      "size": 3263889408,
+      "sha256": "b2c1f7a2e8296dd72fd9f49e2c22f52c53b13d99dba699b2c17b9c7e3ad37498",
+      "zip_offset": 100158852,
+      "compressed_bytes": 2542458033,
+      "operations": 1557,
+      "verified": false
+    },
+    "odm_dlkm": {
+      "size": 348160,
+      "sha256": "948be6556487fb81c26b5b7ceaa8e2eba43afc6f75a86d2c71311b70e0816bff",
+      "zip_offset": 2642616885,
+      "compressed_bytes": 12856,
+      "operations": 1,
+      "verified": false
+    },
+    "product": {
+      "size": 6780985344,
+      "sha256": "0081aa8cf07234a9d21f6d2469f839dd0f3ef96f2089c6e05b3936c4fa1607ec",
+      "zip_offset": 2642629741,
+      "compressed_bytes": 5862032923,
+      "operations": 3234,
+      "verified": false
+    },
+    "pvmfw": {
+      "size": 1048576,
+      "sha256": "42020dcd7704af6ced9b935dd1f57821ee32d486cbca6f5e66c2aca30a02ee5a",
+      "zip_offset": 8504662664,
+      "compressed_bytes": 276356,
+      "operations": 1,
+      "verified": false
+    },
+    "sec_dtbo": {
+      "size": 139264,
+      "sha256": "0a82352e93d49775fb04be4abbddb8fca0d1396cad40c8ac7314eb3d1d6398ec",
+      "zip_offset": 8504939020,
+      "compressed_bytes": 135704,
+      "operations": 1,
+      "verified": false
+    },
+    "sensorhub": {
+      "size": 3960832,
+      "sha256": "79c388f2f2af1d05ce0b1155595316a3e269923b1eb1d71664fb9b26e3136b83",
+      "zip_offset": 8505074724,
+      "compressed_bytes": 3957984,
+      "operations": 2,
+      "verified": false
+    },
+    "system": {
+      "size": 946622464,
+      "sha256": "1eeda31e4ba1cc73786890df00359c5614f9aa85a965652edb7254b39e9f9f53",
+      "zip_offset": 8509032708,
+      "compressed_bytes": 704534025,
+      "operations": 452,
+      "verified": false
+    },
+    "system_dlkm": {
+      "size": 27115520,
+      "sha256": "4a07b2b4ce27f1d3f5e42542640fecf080798c9784dfe7273a9b0f8a809b901c",
+      "zip_offset": 9213566733,
+      "compressed_bytes": 21920172,
+      "operations": 13,
+      "verified": false
+    },
+    "system_ext": {
+      "size": 658653184,
+      "sha256": "d61d606011ff3aed4ab704ae7621402d6cad50d009ef1ce448e32b27b4fe442d",
+      "zip_offset": 9235486905,
+      "compressed_bytes": 474792525,
+      "operations": 315,
+      "verified": false
+    },
+    "tee": {
+      "size": 5152768,
+      "sha256": "5e029a6ce20527dc72273e231dc119f498c731d69d31cf4bab36de450de8d42b",
+      "zip_offset": 9710279430,
+      "compressed_bytes": 5149012,
+      "operations": 3,
+      "verified": false
+    },
+    "uefi": {
+      "size": 2101248,
+      "sha256": "30daa6487eed3f6a107494cb8d2dbd0025fe45405f8c32ad4f0524f0c31cf9f4",
+      "zip_offset": 9715428442,
+      "compressed_bytes": 2099488,
+      "operations": 2,
+      "verified": true
+    },
+    "vbmeta": {
+      "size": 12288,
+      "sha256": "07e5308457702c4c3a35db491e095569be62a5f63618434562e4bf727e6728db",
+      "zip_offset": 9717527930,
+      "compressed_bytes": 2580,
+      "operations": 1,
+      "verified": false
+    },
+    "vbmeta_system": {
+      "size": 4096,
+      "sha256": "2c35827a73737a1f2b2f7b47008a068322b9b8ac6d2625bbe3136830c7ee2695",
+      "zip_offset": 9717530510,
+      "compressed_bytes": 2300,
+      "operations": 1,
+      "verified": false
+    },
+    "vbmeta_vendor": {
+      "size": 8192,
+      "sha256": "16377b90f0fac31dec794faacaf292e0ab86340f5745b68c371ef986e4b8b382",
+      "zip_offset": 9717532810,
+      "compressed_bytes": 2376,
+      "operations": 1,
+      "verified": false
+    },
+    "vendor": {
+      "size": 674951168,
+      "sha256": "6b102a9c33f5c6e530afbc47f76f2e4df1ae0375a51ef46204301850854d4906",
+      "zip_offset": 9717535186,
+      "compressed_bytes": 465103506,
+      "operations": 322,
+      "verified": false
+    },
+    "vendor_boot": {
+      "size": 205520896,
+      "sha256": "6a6de3a4bbf4047edd57d0f5f12a22569bb613d86e58f96d6e2a10f820e1d82f",
+      "zip_offset": 10182638692,
+      "compressed_bytes": 52101856,
+      "operations": 98,
+      "verified": true
+    },
+    "vendor_dlkm": {
+      "size": 40214528,
+      "sha256": "70bb2252b6bb6df97977ab4e8fa54be0af434d7c9c082ebf2a60432dcc45c4e3",
+      "zip_offset": 10234740548,
+      "compressed_bytes": 23392996,
+      "operations": 20,
+      "verified": true
+    },
+    "xctrl_cpu": {
+      "size": 204800,
+      "sha256": "4d8d50b4251aa9b53b35e852f636941f58bfd371be6a929d1ab0b97cf8f71f86",
+      "zip_offset": 10258133544,
+      "compressed_bytes": 199776,
+      "operations": 1,
+      "verified": false
+    },
+    "xctrl_ddr": {
+      "size": 86016,
+      "sha256": "e4e46aba88a3ed723abf5483780e344404a28a6237da69c16b923ee90b4d131b",
+      "zip_offset": 10258333320,
+      "compressed_bytes": 83520,
+      "operations": 1,
+      "verified": false
+    },
+    "xloader": {
+      "size": 733184,
+      "sha256": "2615b8d5d99631f8ece6f0d69c88270c3b50195ce30d0cb2109ed6609810473d",
+      "zip_offset": 10258416840,
+      "compressed_bytes": 474696,
+      "operations": 1,
+      "verified": false
+    },
+    "xrse": {
+      "size": 425984,
+      "sha256": "1ce7cd9c75a8ffbf5435ff5153d57df6de2ffd1560c2ba874633d5f8076d6d02",
+      "zip_offset": 10258891536,
+      "compressed_bytes": 395416,
+      "operations": 1,
+      "verified": false
+    },
+    "xspm": {
+      "size": 995328,
+      "sha256": "902cbafeb8b7320809d8e08e86f9036a355de7626047fab4710a0340d95bd9c9",
+      "zip_offset": 10259286952,
+      "compressed_bytes": 993824,
+      "operations": 1,
+      "verified": false
+    },
+    "xsps": {
+      "size": 1007616,
+      "sha256": "90a4e2e42ee4f8051d843cea4c467dace46058cab9c4101a3ba3e00a22380288",
+      "zip_offset": 10260280776,
+      "compressed_bytes": 1003216,
+      "operations": 1,
+      "verified": false
+    },
+    "mi_product": {
+      "size": 348160,
+      "sha256": "6b41ff493dbde8b514197ab526721e98e16777b12c13e1c4ddf3215ddb9ef65b",
+      "zip_offset": 10261283992,
+      "compressed_bytes": 3456,
+      "operations": 1,
+      "verified": false
+    },
+    "mi_ext": {
+      "size": 588972032,
+      "sha256": "5384ceb7252e8e384b453094bf67f2b4aacee99b038c6c5bde8cc07244cda293",
+      "zip_offset": 10261287448,
+      "compressed_bytes": 578687204,
+      "operations": 281,
+      "verified": false
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "UniXNU": {
+    "repo": "UniXNU/UniXNU",
+    "commit": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+    "files": {
+      "docs/porting/arm64e.md": "f0bef747422720ebfa9763d51ef98d67828d1d3cfab594fccaf2a84a39083d7e",
+      "docs/porting/macos.md": "f19e6fd8e9fb49cf1fc1d89ba6b90cc1025817a0f35a2a800bfd240b6b8866f2",
+      "docs/porting/steps.md": "7214de55e5f72e33c3114a19997d34d5b5d8b54f1d480411bbd0f710e86bd68c",
+      "devices.toml": "9392541febcc2ca3002f30109f99cd312f9e089030c6d70b876e7aeb5293ad45",
+      "docs/devices/jinghu.md": "2fa2075dbff8af9bdb3005453d27d83b772b23bfd1e9de6a898e1502e15e8b9a"
+    }
+  },
+  "UniXNU-violin": {
+    "repo": "liang1228/UniXNU-violin",
+    "commit": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+    "files": {
+      "dts/violin.dts": "dce9b6f0e63691f7ffcece2200f492e37bbd442fd910c71786090080c2f9c4de",
+      "README.md": "07362b811f5632fec1cda4522d04de39115fc41a4b631e4924d4cb59ed114f58"
+    }
+  },
+  "UniXNU-jinghu": {
+    "repo": "yanghoalin/UniXNU-jinghu",
+    "commit": "9ad85e91d70cf313d1ff80b072868c838b166bec",
+    "files": {
+      "dts/jinghu.dts": "93183f1749fe1f051d2fc1b626c6ed83714a3ab6c9daa6ecd5bb31882542f038"
+    }
+  },
+  "UniXNU-xring-o1-common": {
+    "repo": "liang1228/UniXNU-xring-o1-common",
+    "commit": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+    "files": {
+      "dts/xring-o1.dtsi": "28c27bd733ee9c03ddbd9ea13321e9b40074fdb3a625ac7be245e435f3fe40b4"
+    }
+  },
+  "uefi-violin": {
+    "repo": "liang1228/uefi-violin",
+    "commit": "3d3c271134112473363ab51a3f62996f451a2383",
+    "files": {
+      "BootShim/BootShim.S": "d0dcdeb2d8e9c6fce7ca552705a08700f484d0edb5578b8198314f4606b3b95e",
+      "Platforms/Xiaomi/ViolinPkg/Library/ViolinPlatformLib/ViolinMem.c": "88e69f470c9eeee685df93f4bf5cb316fbaf3e20e8dbb7dfa3fe57ed0eb7597d"
+    }
+  },
+  "O3-XNU-Build": {
+    "repo": "nolove3000/O3-XNU-Build",
+    "commit": "dce15319b2a7ec22b5c68d19d5850d23242e5283",
+    "files": {
+      "README.md": "ec0c7606127a65faccd7a950f07fa757b821f18ef35834bb2e104213da559b9b"
+    }
+  },
+  "MiCode": {
+    "repo": "MiCode/Xiaomi_Kernel_OpenSource",
+    "commit": "b0fd01e5735d1c276e360a7b68480d9f4309d43c",
+    "files": {
+      "xiaomi-modules/xring-configs/6.18/o3_yingtian/ddk.defconfig": "a25b73933fb475f050ef2090e22a55b263c1eb047cc0b39a9cf38a752b97c0c7",
+      "xiaomi-modules/xring-configs/6.18/o3_yingtian/modules_list.bzl": "609387970f9ac49c6224837cda0e227ea2951b0399a78feeaf53f0c09a839ce4",
+      "xring-configs/xiaomi/yingtian/vendor_dlkm_modules.yingtian": "a4d9a4c1afd0aa2526dcc98b12beeb546e4baa153ea5e41fe84702accc780635",
+      "xring-dts/xring_o3/dtbo.layout": "41ecbe479b11841ef5b1c099c16757f7bb7e79229bb5dc8265979c92820da539",
+      "xring-dts/xring_o3/overlay/product/pad/pad_q81a/xring_o3_q81a_pad.dtsi": "3551eee9dc60624acfc44b7eb036b13c6c734404157bfb748f6399eb0483ce3a",
+      "xring-dts/xring_o3/overlay/product/pad/pad_q81a/xring_o3_q81a_pad_bt_overlay.dtsi": "bad0813b053a323eceac7138cbfb6d0b9f24deb17a584775966f592a3f8827da",
+      "xring-dts/xring_o3/overlay/product/pad/pad_q81a/xring_o3_q81a_pad_display_overlay.dtsi": "fb5a73657112f49f053659203b5cab809d43d6b9b2b7b0d2c1543d6da7808f5a",
+      "xring-dts/xring_o3/overlay/product/pad/pad_q81a/xring_o3_q81a_pad_overlay.dtso": "dd15f0caf2ba717351acd0d391932391aca0556fe57f7cfdc60f70e3582e4d72",
+      "xring-dts/xring_o3/overlay/product/pad/pad_q81a/xring_o3_q81a_pad_wifi_overlay.dtsi": "a25b50c6974cdfd34423bbb038dff8ca16483b64c51e3d6397d12506a77a8997",
+      "xring-dts/xring_o3/panel/dsi_panel_q81a_42_02_0a_dualdsi_dsc_lcd_video.dtsi": "bf3be29ead155555b1e526d0906a7dde3dbba420769d6eec8250aee9738a27c2",
+      "xring-dts/xring_o3/soc/xring_o3_cpu.dtsi": "8ed69a1987ae20d321c421a45c4e9a0ae020f1af403e4878747610c5feb671f9",
+      "xring-dts/xring_o3/soc/xring_o3_display.dtsi": "b917110768fa20c4bfa3cabfe1761fcfabc675c1ef234c94d9200aa54c22192a",
+      "xring-dts/xring_o3/soc/xring_o3_gic.dtsi": "65672836543bbac8c53df1e3ab43fc655fee343cd652803182bd58bc944278a6",
+      "xring-dts/xring_o3/soc/xring_o3_gpu.dtsi": "1427be78da6e363545200c0d295cdc2664cf525f5faa6adca3f9d904d89b2231",
+      "xring-dts/xring_o3/soc/xring_o3_reserved_memory.dtsi": "cadf0d4d736b1046b4e2b8f7fda04054d34abdc6e260732e53a5e4631e514dc3",
+      "xring-dts/xring_o3/soc/xring_o3_smmu.dtsi": "a124a24c1558549561ad8e423cb80fcef43f453849258cb36ad25996f5fffec4",
+      "xring-dts/xring_o3/soc/xring_o3_timer.dtsi": "1c9d54907a42ec5d061798d0a427926661b7bb825b9f31e85538625d391ac77a",
+      "xring-dts/xring_o3/soc/xring_o3_ufs.dtsi": "cf126b890c6f1fd9da65766dbd2c9b94e5c0cf77656926618d7a428e4d9bf549",
+      "xring-dts/xring_o3/soc/xring_o3_usb.dtsi": "2cb0d9eb9fbb2d95dba2c53c8e5078125b02bb49e7fe95650e0e0f5ed252407b"
+    }
+  }
+}

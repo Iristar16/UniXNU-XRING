@@ -1,0 +1,674 @@
+{
+  "evidence": "offline-device-tree-only",
+  "physical_devices_tested": [],
+  "q81a_roundtrip_selected_properties": true,
+  "violin_documented_entry": "0x200000",
+  "overlap_on_static_q81a": [
+    "rsv_mem_memdump_reserve"
+  ],
+  "devices": {
+    "yingtian": {
+      "model": "XiaoMi Xring_o3 Q81A PAD",
+      "cpu_reg": [
+        "0x0",
+        "0x100",
+        "0x200",
+        "0x300",
+        "0x400",
+        "0x500",
+        "0x600",
+        "0x700",
+        "0x800",
+        "0x900"
+      ],
+      "psci_method": "smc",
+      "timer_ppi": [
+        13,
+        14,
+        11,
+        10
+      ],
+      "memory": [
+        {
+          "start": "0x0",
+          "size": "0xa0000000"
+        },
+        {
+          "start": "0x100000000",
+          "size": "0x100000000"
+        },
+        {
+          "start": "0x1000000000",
+          "size": "0x60000000"
+        }
+      ],
+      "gic": [
+        {
+          "start": "0xddc00000",
+          "size": "0x10000"
+        },
+        {
+          "start": "0xddc80000",
+          "size": "0x280000"
+        }
+      ],
+      "ufs": [
+        {
+          "start": "0xcc340000",
+          "size": "0x3000"
+        },
+        {
+          "start": "0xcc343000",
+          "size": "0x3000"
+        },
+        {
+          "start": "0xcc350000",
+          "size": "0x10000"
+        },
+        {
+          "start": "0xcc360000",
+          "size": "0x20000"
+        }
+      ],
+      "dwc3": [
+        {
+          "start": "0xcc500000",
+          "size": "0x20000"
+        }
+      ],
+      "gpu": [
+        {
+          "start": "0xd2000000",
+          "size": "0x580000"
+        }
+      ],
+      "gpu_irq_names": [
+        "IRQAW"
+      ],
+      "gpu_spi": [
+        182
+      ],
+      "cluster_counts": [
+        4,
+        4,
+        2
+      ],
+      "dpu": [
+        {
+          "start": "0xd0000000",
+          "size": "0x2000000"
+        }
+      ],
+      "touch_bus": 15,
+      "smmu_v3_nodes": 8,
+      "reservations": {
+        "rsv_mem_zero": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x0",
+              "size": "0x10000"
+            }
+          ]
+        },
+        "rsv_mem_memdump_reserve": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x10000",
+              "size": "0x800000"
+            }
+          ]
+        },
+        "rsv_mem_pstore": {
+          "no_map": false,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x810000",
+              "size": "0x200000"
+            }
+          ]
+        },
+        "rsv_mem_xsps": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x12e00000",
+              "size": "0x800000"
+            }
+          ]
+        },
+        "rsv_mem_bl31": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x13600000",
+              "size": "0x1f8000"
+            }
+          ]
+        },
+        "rsv_mem_bl31_nosec": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x137f8000",
+              "size": "0x8000"
+            }
+          ]
+        },
+        "rsv_mem_xspm": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x5a000000",
+              "size": "0x1400000"
+            }
+          ]
+        },
+        "rsv_mem_m85_image": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x14400000",
+              "size": "0x200000"
+            }
+          ]
+        },
+        "rsv_mem_m85_run": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x14600000",
+              "size": "0xa00000"
+            }
+          ]
+        },
+        "rsv_mem_sec_isp_load": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x15000000",
+              "size": "0xc00000"
+            }
+          ]
+        },
+        "rsv_mem_isp_aoc": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x15c00000",
+              "size": "0xe00000"
+            }
+          ]
+        },
+        "rsv_mem_teeos": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x16a00000",
+              "size": "0xc000000"
+            }
+          ]
+        },
+        "pkvm_guest_firmware": {
+          "no_map": false,
+          "disabled": false
+        },
+        "rsv_mem_tee": {
+          "no_map": false,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x22b00000",
+              "size": "0x400000"
+            }
+          ]
+        },
+        "rsv_mem_sec_lpctrl": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x22f00000",
+              "size": "0x100000"
+            }
+          ]
+        },
+        "rsv_mem_dpu_hdcp": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x23000000",
+              "size": "0x50000"
+            }
+          ]
+        },
+        "rsv_mem_xrse_rsv": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x23050000",
+              "size": "0x200000"
+            }
+          ]
+        },
+        "rsv_mem_sec_dtb": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x23250000",
+              "size": "0x40000"
+            }
+          ]
+        },
+        "rsv_mem_sec_sensorhub": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x23290000",
+              "size": "0xf00000"
+            }
+          ]
+        },
+        "rsv_mem_ns_sensorhub": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x24190000",
+              "size": "0x500000"
+            }
+          ]
+        },
+        "rsv_mem_dpu_logo": {
+          "no_map": false,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x24690000",
+              "size": "0x10000000"
+            }
+          ]
+        },
+        "rsv_mem_perf_data": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x37090000",
+              "size": "0x10000"
+            }
+          ]
+        },
+        "rsv_mem_adsp_run": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x370a0000",
+              "size": "0x2500000"
+            }
+          ]
+        },
+        "rsv_mem_adsp_share": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x3d2a0000",
+              "size": "0x300000"
+            }
+          ]
+        },
+        "rsv_mem_ufs_param": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x59b90000",
+              "size": "0x10000"
+            }
+          ]
+        },
+        "rsv_mem_ddr_xctrl": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x59da0000",
+              "size": "0x50000"
+            }
+          ]
+        },
+        "rsv_mem_xhgs": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x59df0000",
+              "size": "0x10000"
+            }
+          ]
+        },
+        "rsv_mem_xhee": {
+          "no_map": true,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x59e00000",
+              "size": "0x10000"
+            }
+          ]
+        },
+        "rsv_mem_cpu_scandump": {
+          "no_map": true,
+          "disabled": true,
+          "regions": [
+            {
+              "start": "0x6a000000",
+              "size": "0x290000"
+            }
+          ]
+        },
+        "rsv_mem_perf": {
+          "no_map": false,
+          "disabled": true,
+          "dynamic_size_cells": [
+            0,
+            536870912
+          ]
+        },
+        "rsv_mem_wifi_reserve": {
+          "no_map": true,
+          "disabled": false,
+          "dynamic_size_cells": [
+            0,
+            26214400
+          ]
+        },
+        "rsv_mem_wifi_tx": {
+          "no_map": false,
+          "disabled": false,
+          "dynamic_size_cells": [
+            0,
+            33554432
+          ]
+        },
+        "rsv_mem_wifi_misc": {
+          "no_map": true,
+          "disabled": false,
+          "dynamic_size_cells": [
+            0,
+            13238272
+          ]
+        },
+        "rsv_mem_wifi_rx": {
+          "no_map": false,
+          "disabled": false,
+          "dynamic_size_cells": [
+            0,
+            88080384
+          ]
+        },
+        "rsv_mem_ddr_trace": {
+          "no_map": false,
+          "disabled": true,
+          "dynamic_size_cells": [
+            0,
+            1073741824
+          ]
+        },
+        "rsv_mem_aoc_dump": {
+          "no_map": false,
+          "disabled": true,
+          "dynamic_size_cells": [
+            0,
+            16777216
+          ]
+        },
+        "rsv_mem_ddr_share": {
+          "no_map": false,
+          "disabled": true,
+          "dynamic_size_cells": [
+            0,
+            2097152
+          ]
+        },
+        "xring_pvm": {
+          "no_map": false,
+          "disabled": false,
+          "dynamic_size_cells": [
+            0,
+            4194304
+          ]
+        },
+        "xring_isp_faceid": {
+          "no_map": false,
+          "disabled": false,
+          "dynamic_size_cells": [
+            0,
+            167772160
+          ]
+        },
+        "xring_heap_drm": {
+          "no_map": false,
+          "disabled": false,
+          "dynamic_size_cells": [
+            0,
+            79691776
+          ]
+        },
+        "linux,cma": {
+          "no_map": false,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x5f800000",
+              "size": "0x6c00000"
+            }
+          ]
+        },
+        "adsp_share_gcma": {
+          "no_map": false,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x3d600000",
+              "size": "0x2800000"
+            }
+          ]
+        },
+        "adsp_share_gcma2": {
+          "no_map": false,
+          "disabled": false,
+          "regions": [
+            {
+              "start": "0x3fe00000",
+              "size": "0xe00000"
+            }
+          ]
+        },
+        "rsv_mem_slc_test": {
+          "no_map": true,
+          "disabled": true,
+          "dynamic_size_cells": [
+            0,
+            67108864
+          ]
+        }
+      }
+    },
+    "violin": {
+      "model": "XiaoMi Xring_o1 O81A PAD",
+      "cpu_reg": [
+        "0x0",
+        "0x100",
+        "0x200",
+        "0x300",
+        "0x400",
+        "0x500",
+        "0x600",
+        "0x700",
+        "0x800",
+        "0x900"
+      ],
+      "psci_method": "smc",
+      "timer_ppi": [
+        13,
+        14,
+        11,
+        10
+      ],
+      "memory": [
+        {
+          "start": "0x100000000",
+          "size": "0x2f0000000"
+        }
+      ],
+      "gic": [
+        {
+          "start": "0xebc00000",
+          "size": "0x10000"
+        },
+        {
+          "start": "0xebc80000",
+          "size": "0x280000"
+        }
+      ],
+      "ufs": [
+        {
+          "start": "0xe1a40000",
+          "size": "0x3000"
+        },
+        {
+          "start": "0xe1a43000",
+          "size": "0x3000"
+        },
+        {
+          "start": "0xe1a50000",
+          "size": "0x1000"
+        },
+        {
+          "start": "0xe1a00000",
+          "size": "0x40000"
+        }
+      ],
+      "dwc3": [
+        {
+          "start": "0xe1ac0000",
+          "size": "0x10000"
+        }
+      ],
+      "gpu": [
+        {
+          "start": "0xe9f80000",
+          "size": "0x1000000"
+        }
+      ],
+      "gpu_irq_names": [
+        "JOB",
+        "MMU",
+        "GPU"
+      ],
+      "gpu_spi": [
+        438,
+        439,
+        440
+      ]
+    },
+    "jinghu": {
+      "model": "XiaoMi Xring_o1 O80 PAD",
+      "cpu_reg": [
+        "0x0",
+        "0x100",
+        "0x200",
+        "0x300",
+        "0x400",
+        "0x500",
+        "0x600",
+        "0x700",
+        "0x800",
+        "0x900"
+      ],
+      "psci_method": "smc",
+      "timer_ppi": [
+        13,
+        14,
+        11,
+        10
+      ],
+      "memory": [
+        {
+          "start": "0x110000000",
+          "size": "0xe0000000"
+        }
+      ],
+      "gic": [
+        {
+          "start": "0xebc00000",
+          "size": "0x10000"
+        },
+        {
+          "start": "0xebc80000",
+          "size": "0x280000"
+        }
+      ],
+      "ufs": [
+        {
+          "start": "0xe1a40000",
+          "size": "0x3000"
+        },
+        {
+          "start": "0xe1a43000",
+          "size": "0x3000"
+        },
+        {
+          "start": "0xe1a50000",
+          "size": "0x1000"
+        },
+        {
+          "start": "0xe1a00000",
+          "size": "0x40000"
+        }
+      ],
+      "dwc3": [
+        {
+          "start": "0xe1ac0000",
+          "size": "0x10000"
+        }
+      ],
+      "gpu": [
+        {
+          "start": "0xe9f80000",
+          "size": "0x1000000"
+        }
+      ],
+      "gpu_irq_names": [
+        "JOB",
+        "MMU",
+        "GPU"
+      ],
+      "gpu_spi": [
+        438,
+        439,
+        440
+      ]
+    }
+  }
+}

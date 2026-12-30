@@ -1,0 +1,161 @@
+{
+  "boot": {
+    "header_version": 4,
+    "linux": "6.18.21-android17-5-gc3cd730ba182-abogki587179908-4k",
+    "kernel": {
+      "machine": "0xaa64",
+      "subsystem": 10,
+      "bytes": 43006464
+    }
+  },
+  "android_esp": {
+    "path": "EFI/BOOT/BOOTAA64.EFI",
+    "gbl_string": true,
+    "sha256": "59d542e7a0495a2a42fe0a01d89c26de4d7b534aa6c8cec6343d2d2fdd884b79",
+    "machine": "0xaa64",
+    "subsystem": 10,
+    "bytes": 1585152
+  },
+  "vendor_boot": {
+    "header_version": 4,
+    "page_size": 4096,
+    "dtb_offset": 67817472,
+    "dtb_bytes": 275590,
+    "dtb_header_address": "0x8c00000",
+    "dtb_sha256": "48ad11d4ec312224371f5d0a6e5d4371b39af9ca30adc820940843a973a1f93a",
+    "ramdisk_labels": [
+      "",
+      "recovery",
+      "16K"
+    ],
+    "cmdline": "log_buf_len=1M firmware_class.path=/vendor/firmware,/odm/firmware,/mnt/satcom, loglevel=7 erofs.reserved_pages=64 fw_devlink.strict=1 sched_proxy_exec=false workqueue.power_efficient=true android_arch_task_struct_size=1024 kvm-arm.ffa-unmap-on-lend kvm-arm.ffa_max_nr_constituents=40960 kvm-arm.host_s2=carveout dump_display.fingerprint=yingtian:AndroidX/OS4.0.100.3.XBMCNXM:user mem_sleep_default=s2idle loop.max_part=7 kvm-arm.protected_modules=pkvm_console,pkvm_lib,pkvm_xkip,pkvm_smc,xring_pkvm_smmu,pkvm_xrisp,xring_pkvm_display nohugevmalloc bootconfig",
+    "bootconfig": [
+      "androidboot.boot_device_root=super",
+      "androidboot.force_super_partition=super",
+      "androidboot.super_partition=super",
+      "androidboot.hardware.platform=xring_o3_asic",
+      "androidboot.hardware=xring_o3_asic",
+      "androidboot.selinux=enforcing"
+    ]
+  },
+  "dtbo": {
+    "selected": 8,
+    "entries": [
+      {
+        "index": 0,
+        "id": "0x19000001",
+        "rev": 0,
+        "size": 443756,
+        "offset": 384,
+        "sha256": "ba123202d188623a0c44637ab35c8d403f0535b72476c9b309ad8f60d428973f",
+        "model": "XiaoMi Xring_o3 UDP PHONE"
+      },
+      {
+        "index": 1,
+        "id": "0x19000002",
+        "rev": 0,
+        "size": 317583,
+        "offset": 444140,
+        "sha256": "f827020287b9eb4ef17ab2ffac898dd1ea4ad4aebb588795c1041fb3878c63d0",
+        "model": "XiaoMi Xring_o3 UDP PAD"
+      },
+      {
+        "index": 2,
+        "id": "0x19000003",
+        "rev": 0,
+        "size": 297553,
+        "offset": 761723,
+        "sha256": "4f0c6f1b34b2aa27b8ca76b5a23e3683e62c9f270d3a9743455ec5df00dfe7bf",
+        "model": "XiaoMi Xring_o3 UDP CDC"
+      },
+      {
+        "index": 3,
+        "id": "0x19000004",
+        "rev": 0,
+        "size": 434954,
+        "offset": 1059276,
+        "sha256": "828e7588dc1eeffbdf4f75599fb754380bb8601c2abb8f14168fb73a4fc6dd30",
+        "model": "XiaoMi Xring_o3 UDP PHONE"
+      },
+      {
+        "index": 4,
+        "id": "0x19000005",
+        "rev": 0,
+        "size": 282043,
+        "offset": 1494230,
+        "sha256": "82627ee7335bddbf19081817b5effacd2d3564eaa717805c8b9f7a07b9038bd2",
+        "model": "XiaoMi Xring_o3 UDP CDC"
+      },
+      {
+        "index": 5,
+        "id": "0x19000007",
+        "rev": 0,
+        "size": 261661,
+        "offset": 1776273,
+        "sha256": "0cc9eb2654334c324767c5fb45791c5029c2524e3a223d9cd38f9ea380f2fdc7",
+        "model": "XiaoMi Xring_o3 CPPROBE"
+      },
+      {
+        "index": 6,
+        "id": "0x19010000",
+        "rev": 0,
+        "size": 797422,
+        "offset": 2037934,
+        "sha256": "26b50eb00fda7b281089af9e9d63b022b50f3f2b77cf08f380de5fe44e19152b",
+        "model": "XiaoMi Xring_o3 Q18 PHONE"
+      },
+      {
+        "index": 7,
+        "id": "0x19020000",
+        "rev": 0,
+        "size": 434244,
+        "offset": 2835356,
+        "sha256": "84fdea5ee9c36719b6abef4b7021196e8ab0578c31e7b4dbbc1cd83895cd6c09",
+        "model": "XiaoMi Xring_o3 Q1 PHONE"
+      },
+      {
+        "index": 8,
+        "id": "0x19040000",
+        "rev": 0,
+        "size": 332912,
+        "offset": 3269600,
+        "sha256": "c2d26fdec176c093984dd0b9f859ae9f557b72b0baa934dff6a3dfc49fe7cc4d",
+        "model": "XiaoMi Xring_o3 Q81A PAD"
+      },
+      {
+        "index": 9,
+        "id": "0x190a0000",
+        "rev": 0,
+        "size": 303806,
+        "offset": 3602512,
+        "sha256": "b910d1d4cd10c734fb987c0b799811e0c096fa5ad5af4c630cc72d40e0396688",
+        "model": "XiaoMi Xring_o3 Q801 AUTO"
+      },
+      {
+        "index": 10,
+        "id": "0x190b0000",
+        "rev": 0,
+        "size": 303445,
+        "offset": 3906318,
+        "sha256": "a27bded99d7610891d717a3ea048e9313b59a7c6498ef6b5f0e7e8e4c0036ff4",
+        "model": "XiaoMi Xring_o3 AI801 AUTO"
+      }
+    ]
+  },
+  "module_name_strings": [
+    "btmtk_uart_unify.ko",
+    "mali_kbase.ko",
+    "nanosic_driver.ko",
+    "nanosic_platform.ko",
+    "nt36536e_tc_touch.ko",
+    "nt_touch.ko",
+    "touch_boost.ko",
+    "wlan_drv_gen4m_eap_6653.ko",
+    "xiaomi_touch_yingtian.ko"
+  ],
+  "tool": "Version: DTC 1.8.1",
+  "merged": {
+    "model": "XiaoMi Xring_o3 Q81A PAD",
+    "sha256": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562"
+  }
+}

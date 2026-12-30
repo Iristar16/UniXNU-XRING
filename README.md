@@ -1,0 +1,44 @@
+# UniXNU-yingtian
+
+**小米 Pad 9 Pro Max · 玄戒 O3 · Q81A · 原生 macOS 移植可行性研究**
+
+Independent bring-up research for Xiaomi Pad 9 Pro Max. The current build reconstructs and compares device trees offline. No bootable image or on-device macOS result is available.
+
+[可行性报告](docs/feasibility.md) · [复现实验](docs/reproduce.md) · [实验与失败记录](docs/experiments.md) · [设备证据](docs/devices.md) · [知识图谱](research/graph.json)
+
+## 当前结论
+
+**可以开始 O3 板级研究。尚无证据证明零售机能原生启动 UniXNU 或 macOS。** 本项目未在平板上运行，未验证解锁、临时引导、Recovery、桌面或外设。仓库没有刷机包，请勿把中间文件写入设备。
+
+在 `OS4.0.100.3.XBMCNXM` 样本中，工具从 11 个叠加层里识别出 Q81A，合并出设备树，并用两款 O1 平板的公开配置做了对照。三者都有 10 个 CPU 节点，PSCI 调用方式和架构定时器中断编号一致。**O1 的引导地址不能照搬**。参考板记录的 `0x200000` 落入 O3 静态设备树的保留区，GIC、UFS、USB 和 GPU 的寄存器地址也不同。
+
+| 设备 | 本项目已完成 | 原生 macOS 真机证据 |
+| --- | --- | --- |
+| Pad 9 Pro Max · yingtian | 原厂 OTA 六分区校验、设备树合并和重新编译 | 无 |
+| Pad 7S Pro · violin | 编译上游 DTS，比较中断、内存及外设 | 引用版本仅报告 iPadOS 真机进度 |
+| Pad 7 Ultra · jinghu | 编译上游 DTS，核对共享 O1 描述 | 引用版本仅有主机验证 |
+
+## 快速验证
+
+使用 Python 3.11，克隆后即可在断网环境检查公开数据和解析器。完整设备树构建另需下载约 96 MB 公开输入，见[复现指南](docs/reproduce.md)。
+
+```sh
+git clone https://github.com/Iristar16/UniXNU-yingtian.git
+cd UniXNU-yingtian
+python -m unittest -v
+```
+
+| 入口 | 用途 |
+| --- | --- |
+| [fetch.py](fetch.py) 与 [sources.json](research/sources.json) | 按提交和 SHA-256 固定 7 个仓库中的 31 份输入 |
+| [ota.py](ota.py) 与 [ota.json](research/ota.json) | 分段下载、校验和还原选定分区，清单标明哪些分区只读取了元数据 |
+| [board.py](board.py) 与 [board.json](research/board.json) | 解析启动头、EFI、DTB 与 DTBO，合并板级配置 |
+| [build.py](build.py) 与 [comparison.json](research/comparison.json) | 编译三款设备的 DTB，对比资源，检测保留区冲突 |
+| [test_research.py](test_research.py) | 损坏输入、错误架构、地址边界、跨设备差异和证据链测试 |
+| [graph.json](research/graph.json) | 设备、芯片、假设及可定位到字段的证据 |
+
+## 如何贡献
+
+欢迎补充不同系统版本、内存规格的脱敏证据。按[设备记录模板](docs/devices.md#证据提交模板)注明样本、来源、方法、结果和未验证项。请勿上传原厂镜像、密钥、设备标识或未经处理的完整日志。
+
+这是独立社区研究，与小米、Apple 和 [UniXNU 上游](https://github.com/UniXNU/UniXNU) 没有隶属关系。[MIT](LICENSE) 适用于本仓库原创代码和文档。第三方项目与固件保留各自许可，按需下载到被忽略的 `local/` 目录。
