@@ -4,6 +4,8 @@
 
 **真机样本 0 台，已验证行为 0 项。** 尚未接入平板。对 yingtian 的 Bootloader 状态、临时启动、CPU 异常级别、PAC、内存、定时器、UFS、显示、触摸、USB、GPU、网络和电源均没有现场结论。未验证与测试失败分别记录。
 
+第二阶段 A 的 [5 份串口记录](../research/uefi-serial.txt) 来自 QEMU virt。EL1、62.5 MHz 和虚拟显示输出仅属于模拟器。Q81A、O81A、O80 是回放输入，均未接入实物。
+
 ## 按设备核对
 
 | 项目 | yingtian · Q81A | violin · O81A | jinghu · O80 |
@@ -26,6 +28,7 @@
 | `firmware_static` | 本地检查固定固件内容 |
 | `source_static` | 固定提交中的代码或说明 |
 | `host_build` | 本项目在主机执行的编译或数值对照 |
+| `qemu` | QEMU 在模拟 ARM64 环境中的运行结果，含显式标记的样本回放 |
 | `upstream_report` | 上游作者报告，本项目未独立复测 |
 | `plan` | 目标或待验证条件，不能作成功证明 |
 

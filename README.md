@@ -2,19 +2,21 @@
 
 **小米 Pad 9 Pro Max · 玄戒 O3 · Q81A · 原生 macOS 移植可行性研究**
 
-Independent bring-up research for Xiaomi Pad 9 Pro Max. The current build reconstructs and compares device trees offline. No bootable image or on-device macOS result is available.
+Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnostic runs under QEMU/EDK II. No device boot, UniXNU handoff or macOS result has been demonstrated.
 
 [可行性报告](docs/feasibility.md) · [复现实验](docs/reproduce.md) · [实验与失败记录](docs/experiments.md) · [设备证据](docs/devices.md) · [知识图谱](research/graph.json)
 
 ## 当前结论
 
-**可以开始 O3 板级研究。尚无证据证明零售机能原生启动 UniXNU 或 macOS。** 本项目未在平板上运行，未验证解锁、临时引导、Recovery、桌面或外设。仓库没有刷机包，请勿把中间文件写入设备。
+**第二阶段 A · ARM64 UEFI 诊断程序已在 QEMU 中运行并返回固件菜单。** 5 个模拟场景、5 项 Zig 测试通过。Q81A 数据来自嵌入的原厂设备树样本。没有在真机上验证启动、Recovery、桌面或外设。仓库没有刷机包，请勿把中间文件写入设备。
+
+[UEFI 构建与验证](docs/uefi.md) · [Zig 源码](uefi/) · [实验数据](research/uefi.json) · [串口记录](research/uefi-serial.txt)
 
 在 `OS4.0.100.3.XBMCNXM` 样本中，工具从 11 个叠加层里识别出 Q81A，合并出设备树，并用两款 O1 平板的公开配置做了对照。三者都有 10 个 CPU 节点，PSCI 调用方式和架构定时器中断编号一致。**O1 的引导地址不能照搬**。参考板记录的 `0x200000` 落入 O3 静态设备树的保留区，GIC、UFS、USB 和 GPU 的寄存器地址也不同。
 
 | 设备 | 本项目已完成 | 原生 macOS 真机证据 |
 | --- | --- | --- |
-| Pad 9 Pro Max · yingtian | 原厂 OTA 六分区校验、设备树合并和重新编译 | 无 |
+| Pad 9 Pro Max · yingtian | 原厂 OTA 六分区校验、设备树回编、QEMU 回放 | 无 |
 | Pad 7S Pro · violin | 编译上游 DTS，比较中断、内存及外设 | 引用版本仅报告 iPadOS 真机进度 |
 | Pad 7 Ultra · jinghu | 编译上游 DTS，核对共享 O1 描述 | 引用版本仅有主机验证 |
 
@@ -34,6 +36,7 @@ python -m unittest -v
 | [ota.py](ota.py) 与 [ota.json](research/ota.json) | 分段下载、校验和还原选定分区，清单标明哪些分区只读取了元数据 |
 | [board.py](board.py) 与 [board.json](research/board.json) | 解析启动头、EFI、DTB 与 DTBO，合并板级配置 |
 | [build.py](build.py) 与 [comparison.json](research/comparison.json) | 编译三款设备的 DTB，对比资源，检测保留区冲突 |
+| [efi_lab.py](efi_lab.py) 与 [test_efi_lab.py](test_efi_lab.py) | 交叉编译 ARM64 EFI、验证模拟器启动与返回证据 |
 | [test_research.py](test_research.py) | 损坏输入、错误架构、地址边界、跨设备差异和证据链测试 |
 | [graph.json](research/graph.json) | 设备、芯片、假设及可定位到字段的证据 |
 

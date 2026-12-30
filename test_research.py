@@ -103,7 +103,7 @@ class Evidence(unittest.TestCase):
         connected = set()
         for start, predicate, end, level in graph["edges"]:
             self.assertTrue(predicate)
-            self.assertIn(level, {"firmware_static","source_static","host_build","upstream_report","plan"})
+            self.assertIn(level, {"firmware_static","source_static","host_build","upstream_report","plan","qemu"})
             connected.update([start, end])
         self.assertEqual(ids,connected)
         refs = read("sources.json")

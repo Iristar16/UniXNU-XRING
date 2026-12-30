@@ -1,0 +1,114 @@
+{
+  "scope": "simulator-and-host-only",
+  "physical_devices_tested": [],
+  "zig": "0.14.1",
+  "images": {
+    "yingtian-probe": {
+      "machine": "0xaa64",
+      "subsystem": 10,
+      "bytes": 145920,
+      "sha256": "990f644e7d9632e4a94c3fd2de2c257bf4eac5ae2aaa7211fdfa6b4aeae9e914"
+    },
+    "replay-q81a": {
+      "machine": "0xaa64",
+      "subsystem": 10,
+      "bytes": 708096,
+      "sha256": "98d7dcf83a88728687fca21df59b164dfc952d905fe2c135e62959ed492e3506",
+      "embedded_dtb_sha256": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562"
+    },
+    "replay-violin": {
+      "machine": "0xaa64",
+      "subsystem": 10,
+      "bytes": 151040,
+      "sha256": "98d596360ac336d0465ea263dc57eb59e72c01a8b83fbfd5a072bc65bd14deaa",
+      "embedded_dtb_sha256": "92286194b97041973106f5df5b6db95288f9a01b2f8959121b9ff9369037b31d"
+    },
+    "replay-jinghu": {
+      "machine": "0xaa64",
+      "subsystem": 10,
+      "bytes": 152064,
+      "sha256": "9e2b7c5e1dcf49037b10e015d2b5a85580a41be7b0e32954f562be5973749810",
+      "embedded_dtb_sha256": "1e3a2ba98de57cc2331bfbb2a4efcaee2a02cf3f7560ee7b631bd5a6d9712171"
+    }
+  },
+  "cases": [
+    {
+      "case": "acpi",
+      "image": "yingtian-probe",
+      "machine": "virt,gic-version=3",
+      "serial": [
+        "entry=aarch64 EL=1 timer_hz=62500000",
+        "filesystem=true block_io=true",
+        "gop=absent",
+        "source=firmware-table",
+        "board=unconfirmed reason=NoTable",
+        "map_count=64 stride=48",
+        "handoff=disabled exit=return"
+      ],
+      "return_to_boot_manager": true
+    },
+    {
+      "case": "virt-dt",
+      "image": "yingtian-probe",
+      "machine": "virt,gic-version=3,acpi=off",
+      "serial": [
+        "entry=aarch64 EL=1 timer_hz=62500000",
+        "filesystem=true block_io=true",
+        "gop=1280x800 stride=1280 format=3",
+        "source=firmware-table",
+        "board=unconfirmed reason=OtherBoard",
+        "map_count=63 stride=48",
+        "handoff=disabled exit=return"
+      ],
+      "return_to_boot_manager": true
+    },
+    {
+      "case": "q81a",
+      "image": "replay-q81a",
+      "machine": "virt,gic-version=3",
+      "serial": [
+        "entry=aarch64 EL=1 timer_hz=62500000",
+        "filesystem=true block_io=true",
+        "gop=absent",
+        "source=embedded-test-only",
+        "board=Q81A banks=3 fixed=31 gic=match",
+        "o1_entry=reserved mailbox=outside initrd=missing",
+        "map_count=64 stride=48",
+        "handoff=disabled exit=return"
+      ],
+      "return_to_boot_manager": true
+    },
+    {
+      "case": "violin",
+      "image": "replay-violin",
+      "machine": "virt,gic-version=3",
+      "serial": [
+        "entry=aarch64 EL=1 timer_hz=62500000",
+        "filesystem=true block_io=true",
+        "gop=absent",
+        "source=embedded-test-only",
+        "board=unconfirmed reason=OtherBoard",
+        "map_count=64 stride=48",
+        "handoff=disabled exit=return"
+      ],
+      "return_to_boot_manager": true
+    },
+    {
+      "case": "jinghu",
+      "image": "replay-jinghu",
+      "machine": "virt,gic-version=3",
+      "serial": [
+        "entry=aarch64 EL=1 timer_hz=62500000",
+        "filesystem=true block_io=true",
+        "gop=absent",
+        "source=embedded-test-only",
+        "board=unconfirmed reason=OtherBoard",
+        "map_count=64 stride=48",
+        "handoff=disabled exit=return"
+      ],
+      "return_to_boot_manager": true
+    }
+  ],
+  "qemu": "QEMU emulator version 11.2.0 (v11.2.0-12142-g6a538989ad)",
+  "edk2_sha256": "67b319d14dc0d20333950b22df5732c8f1a5d39de22208783341be2f9052d3c0"
+}

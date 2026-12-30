@@ -1,0 +1,120 @@
+[acpi]
+UEFI firmware (version edk2-stable202608-prebuilt.qemu.org built at 17:21:12 on Aug 21 2026)
+PeiDelayedDispatchOnEndOfPei Count of dispatch cycles is 0
+ArmTrngLib could not be correctly initialized.
+Error: Image at 0004661E000 start failed: 00000001
+Error: Image at 000465E7000 start failed: Not Found
+Ftw: Init.. WorkSpaceRefresh failed: Status = Aborted
+Error: Image at 00046297000 start failed: Unsupported
+Error: Image at 0004626B000 start failed: Not Found
+Tpm2SubmitCommand - Tcg2 - Not Found
+Tpm2GetCapabilityPcrs fail!
+Tpm2SubmitCommand - Tcg2 - Not Found
+BdsDxe: loading Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+BdsDxe: starting Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+YT2 entry=aarch64 EL=1 timer_hz=62500000
+YT2 filesystem=true block_io=true
+YT2 gop=absent
+YT2 source=firmware-table
+YT2 board=unconfirmed reason=NoTable
+YT2 map_count=64 stride=48
+YT2 handoff=disabled exit=return
+BdsDxe: loading Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+BdsDxe: starting Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+
+[virt-dt]
+UEFI firmware (version edk2-stable202608-prebuilt.qemu.org built at 17:21:12 on Aug 21 2026)
+PeiDelayedDispatchOnEndOfPei Count of dispatch cycles is 0
+ArmTrngLib could not be correctly initialized.
+Error: Image at 0004661E000 start failed: 00000001
+Error: Image at 000465E7000 start failed: Not Found
+Ftw: Init.. WorkSpaceRefresh failed: Status = Aborted
+Error: Image at 00046297000 start failed: Unsupported
+Error: Image at 0004627F000 start failed: Not Found
+Tpm2SubmitCommand - Tcg2 - Not Found
+Tpm2GetCapabilityPcrs fail!
+Tpm2SubmitCommand - Tcg2 - Not Found
+BdsDxe: loading Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+BdsDxe: starting Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+YT2 entry=aarch64 EL=1 timer_hz=62500000
+YT2 filesystem=true block_io=true
+YT2 gop=1280x800 stride=1280 format=3
+YT2 source=firmware-table
+YT2 board=unconfirmed reason=OtherBoard
+YT2 map_count=63 stride=48
+YT2 handoff=disabled exit=return
+BdsDxe: loading Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+BdsDxe: starting Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+
+[q81a]
+UEFI firmware (version edk2-stable202608-prebuilt.qemu.org built at 17:21:12 on Aug 21 2026)
+PeiDelayedDispatchOnEndOfPei Count of dispatch cycles is 0
+ArmTrngLib could not be correctly initialized.
+Error: Image at 0004661E000 start failed: 00000001
+Error: Image at 000465E7000 start failed: Not Found
+Ftw: Init.. WorkSpaceRefresh failed: Status = Aborted
+Error: Image at 00046297000 start failed: Unsupported
+Error: Image at 0004626B000 start failed: Not Found
+Tpm2SubmitCommand - Tcg2 - Not Found
+Tpm2GetCapabilityPcrs fail!
+Tpm2SubmitCommand - Tcg2 - Not Found
+BdsDxe: loading Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+BdsDxe: starting Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+YT2 entry=aarch64 EL=1 timer_hz=62500000
+YT2 filesystem=true block_io=true
+YT2 gop=absent
+YT2 source=embedded-test-only
+YT2 board=Q81A banks=3 fixed=31 gic=match
+YT2 o1_entry=reserved mailbox=outside initrd=missing
+YT2 map_count=64 stride=48
+YT2 handoff=disabled exit=return
+BdsDxe: loading Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+BdsDxe: starting Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+
+[violin]
+UEFI firmware (version edk2-stable202608-prebuilt.qemu.org built at 17:21:12 on Aug 21 2026)
+PeiDelayedDispatchOnEndOfPei Count of dispatch cycles is 0
+ArmTrngLib could not be correctly initialized.
+Error: Image at 0004661E000 start failed: 00000001
+Error: Image at 000465E7000 start failed: Not Found
+Ftw: Init.. WorkSpaceRefresh failed: Status = Aborted
+Error: Image at 00046297000 start failed: Unsupported
+Error: Image at 0004626B000 start failed: Not Found
+Tpm2SubmitCommand - Tcg2 - Not Found
+Tpm2GetCapabilityPcrs fail!
+Tpm2SubmitCommand - Tcg2 - Not Found
+BdsDxe: loading Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+BdsDxe: starting Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+YT2 entry=aarch64 EL=1 timer_hz=62500000
+YT2 filesystem=true block_io=true
+YT2 gop=absent
+YT2 source=embedded-test-only
+YT2 board=unconfirmed reason=OtherBoard
+YT2 map_count=64 stride=48
+YT2 handoff=disabled exit=return
+BdsDxe: loading Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+BdsDxe: starting Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+
+[jinghu]
+UEFI firmware (version edk2-stable202608-prebuilt.qemu.org built at 17:21:12 on Aug 21 2026)
+PeiDelayedDispatchOnEndOfPei Count of dispatch cycles is 0
+ArmTrngLib could not be correctly initialized.
+Error: Image at 0004661E000 start failed: 00000001
+Error: Image at 000465E7000 start failed: Not Found
+Ftw: Init.. WorkSpaceRefresh failed: Status = Aborted
+Error: Image at 00046297000 start failed: Unsupported
+Error: Image at 0004626B000 start failed: Not Found
+Tpm2SubmitCommand - Tcg2 - Not Found
+Tpm2GetCapabilityPcrs fail!
+Tpm2SubmitCommand - Tcg2 - Not Found
+BdsDxe: loading Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+BdsDxe: starting Boot0002 "UEFI Misc Device" from VenHw(837DCA9E-E874-4D82-B29A-23FE0E23D1E2,003E000A00000000)
+YT2 entry=aarch64 EL=1 timer_hz=62500000
+YT2 filesystem=true block_io=true
+YT2 gop=absent
+YT2 source=embedded-test-only
+YT2 board=unconfirmed reason=OtherBoard
+YT2 map_count=64 stride=48
+YT2 handoff=disabled exit=return
+BdsDxe: loading Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
+BdsDxe: starting Boot0000 "BootManagerMenuApp" from Fv(64074AFE-340A-4BE6-94BA-91B5B4D0F71E)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
