@@ -80,6 +80,14 @@
       "evidence": ["2j/sources.json", "2j/results.json", "2j/checks.json"],
       "scope": "offline interval arithmetic and conditional source constraints",
       "result": "The selected main and lower windows cannot cover all 8 GiB in either static sample. Usable memory unknown."
+    },
+    {
+      "id": "2K",
+      "uses": ["2D", "2J"],
+      "code": "2k/review.py",
+      "evidence": ["2k/sites.json", "2k/graph.json", "2k/checks.json"],
+      "scope": "pinned source dependencies and static counterexamples",
+      "result": "Both early mapping guards reject a zero base if reached. Target reachability and ownership unknown."
     }
   ]
 }

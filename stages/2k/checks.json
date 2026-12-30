@@ -1,0 +1,25 @@
+{
+  "stage": "2K",
+  "host": "Windows x64",
+  "python": "3.11.9",
+  "checks": [
+    {"command": "python -B stages/2k/scan.py XNU.tar.gz UniXNU", "exit": 0},
+    {"command": "python -B stages/2k/review.py", "exit": 0},
+    {"command": "python -B stages/2k/test_trace.py -v", "exit": 0, "passed": 8,
+     "cases": ["test_incomplete_branch", "test_no_feedback", "test_patch_context_and_alias",
+               "test_source_bounds", "test_static", "test_statistics_not_geometry",
+               "test_wrong_origin_or_runtime_claim", "test_zero_guard_independent_of_gaps"]},
+    {"command": "python -B stages/2j/review.py", "exit": 0},
+    {"command": "python -B stages/2j/test_memory.py", "exit": 0, "passed": 14},
+    {"command": "python -B stages/review.py", "exit": 0, "passed": 23}
+  ],
+  "line_counts": {
+    "xnu_expanded": 172, "unixnu_expanded": 7,
+    "xnu_pair": 36, "xnu_macro": 19, "xnu_first_pnum": 39,
+    "unixnu_pair_context": 2, "unixnu_pair_added": 1
+  },
+  "input_failure": "Initial archive download timed out after 75 seconds. Incomplete data excluded. Complete replacement matched all four XNU objects pinned in 2J.",
+  "static_only": {"zero_guard_if_called": true, "runtime_ownership": null, "executed_branch": null},
+  "hardware_tested": [],
+  "boot_artifacts_generated": false
+}

@@ -1,0 +1,48 @@
+{
+  "revisions": {
+    "UniXNU/UniXNU": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+    "apple-oss-distributions/xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+  },
+  "xnu": {
+    "count": 6113,
+    "index_sha256": "b396295118308cb07ccc56f856c419af82cecffa40fe7e1924142e5f6ab5636e",
+    "hits": {
+      "osfmk/arm/arm_init.c": [181, 182, 183, 560, 561, 564, 565, 568, 569, 570],
+      "osfmk/arm/io_map.c": [97, 98, 100],
+      "osfmk/arm/pmap/pmap.c": [135, 143, 1915, 1932, 1933, 1936, 1938, 1944, 1945, 1946, 1960, 1963, 1966, 1989, 2031, 2037, 5002, 5966, 5977, 5991, 6006, 6014, 6024, 6031, 6457, 6599, 8140, 8897, 11243, 11245, 11294, 11303],
+      "osfmk/arm/pmap/pmap.h": [556, 557, 558, 559, 560, 561, 563, 564],
+      "osfmk/arm/pmap/pmap_pt_geometry.h": [79],
+      "osfmk/arm64/arm_vm_init.c": [1880],
+      "osfmk/arm64/sptm/arm_init_sptm.c": [215, 216, 217, 1016, 1017, 1020, 1021, 1024, 1025, 1026],
+      "osfmk/arm64/sptm/pmap/pmap.c": [155, 162, 1374, 1394, 1395, 1398, 1400, 1406, 1407, 1408, 1422, 1425, 1428, 1463, 1469, 2363, 2367, 2370, 2379, 2384, 2422, 2435, 2436, 2437, 2438, 2461, 2465, 6501, 6512, 6526, 6541, 6549, 6559, 6566, 6792, 6940, 9321, 10653, 10706],
+      "osfmk/arm64/sptm/pmap/pmap.h": [512, 513, 514, 515, 516, 517, 519, 520],
+      "osfmk/arm64/sptm/pmap/pmap_pt_geometry.h": [79],
+      "osfmk/i386/AT386/model_dep.c": [460],
+      "osfmk/i386/io_map.c": [92],
+      "osfmk/i386/pmap.h": [722],
+      "osfmk/i386/pmap_x86_common.c": [2366, 2403],
+      "osfmk/kdp/kdp_core.c": [382],
+      "osfmk/mach/arm/vm_param.h": [359, 360],
+      "osfmk/vm/pmap.h": [194, 492],
+      "osfmk/vm/vm_mteinfo.c": [151, 680, 1226, 1236, 1593, 1601],
+      "osfmk/vm/vm_page.h": [532],
+      "osfmk/vm/vm_resident.c": [864, 878, 2902, 2965, 2972, 3018, 3047, 3094, 3124, 3126, 3140, 3156, 9638],
+      "tests/unit/ecc/ecc_test_boot_args.c": [151, 202, 203, 204],
+      "tests/unit/ecc/ecc_test_pmap.c": [154, 263],
+      "tests/unit/ecc/ecc_utils.h": [51, 52, 55, 58],
+      "tests/vm/vm_mteinfo.c": [133, 134, 141, 151, 153, 199, 239, 241, 242, 467, 532],
+      "tools/lldbmacros/kmemory/vm.py": [233, 237, 282, 974],
+      "tools/lldbmacros/memory.py": [4406, 4410, 4416, 6013]
+    }
+  },
+  "unixnu": {
+    "count": 284,
+    "index_sha256": "292c1b2e60a5722f5bcd958f85d8b6e659121b8ad28738f56f11fb17f02e8ef0",
+    "hits": {
+      "patches/xnu-12377/zzz-boot-progress.patch": [182, 183],
+      "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/payload-radix-root-at-startup.patch": [30],
+      "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/window-outside-memory-adoption.patch": [376, 398],
+      "scripts/unixnu/devicetree.py": [343, 344]
+    }
+  }
+}

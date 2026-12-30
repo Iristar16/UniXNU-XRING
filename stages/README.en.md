@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2J
+# UniXNU-XRING · Experiment index for 2B–2K
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2K · DRAM consumers](2k/README.en.md)**　Both early mapping paths reject a zero DRAM base if reached. O3 reachability remains unknown.
 
 **[2J · Disjoint memory and ADT](2j/README.en.md)**　Both static samples total 8 GiB over a 65.5 GiB span. Actual memory ownership is unknown.
 

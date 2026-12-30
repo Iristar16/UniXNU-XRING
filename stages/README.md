@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2J 实验索引
+# UniXNU-XRING · 2B–2K 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2K · 物理内存边界的消费者](2k/README.md)**　两条早期映射路径均会拒绝零基址。O3 是否触发仍未验证。
 
 **[2J · 多段内存与 ADT](2j/README.md)**　两板静态 RAM 合计各为 8 GiB，首尾跨度为 65.5 GiB。实际内存归属未知。
 
