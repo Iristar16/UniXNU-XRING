@@ -1,5 +1,7 @@
 # 玄戒 O3 适配 UniXNU 的可行性
 
+**简体中文** · [English](feasibility.en.md) · [项目首页](../README.md)
+
 2026-12-30 · 第一阶段 · 设备为小米 Pad 9 Pro Max（yingtian / Q81A）
 
 ## 决策

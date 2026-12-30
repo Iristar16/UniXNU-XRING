@@ -1,5 +1,7 @@
 # UniXNU-XRING
 
+**简体中文** · [English](README.en.md)
+
 **小米 Pad 9 Pro Max · 玄戒 O3 · Q81A · 原生 macOS 移植可行性研究**
 
 Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnostic runs under QEMU/EDK II. No device boot, UniXNU handoff or macOS result has been demonstrated.

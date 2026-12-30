@@ -1,5 +1,7 @@
 # 第一阶段 · 复现设备树实验
 
+**简体中文** · [English](reproduce.en.md) · [项目首页](../README.md)
+
 第二阶段 A 的 EFI 交叉编译和 QEMU 模拟启动另见 [UEFI 实验](uefi.md)。
 
 ## 两种检查

@@ -1,5 +1,7 @@
 # UniXNU-XRING · 2B–2G 实验索引
 
+**简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
 **研究问题**　Pad 9 Pro Max 和小米 18 Fold 可以共用哪些早期平台描述检查？两份原厂固件的 CPU、PSCI、定时器、GIC 和内存描述一致。身份选择、外设接线和内存所有权必须另行核实。没有运行过 O3 真机，也没有启动 macOS。
 
 在仓库根目录运行 `python -B stages/review.py`。只需 Python 3.11 标准库，无需联网或固件。它检查公开证据间的关系、2E 诊断顺序及 4 个日志反例，运行 2F 的 10 组和 2G 的 13 组测试。它不会重新编译 Zig、提取 OTA 或启动 QEMU。固件身份在这个模式下只比对归档摘要。实际文件重建见[复现步骤](reproduce.md)。
