@@ -1,0 +1,75 @@
+{
+  "stage": "2I",
+  "source_basis": "gitlinks, not catalog fallback",
+  "python": "3.11.9",
+  "host": "Windows x64",
+  "framework_paths": 18,
+  "gitlinks": 4,
+  "catalog_mismatches": 4,
+  "component_file_identities": 4,
+  "offline_plans": 4,
+  "handoff_allowed": false,
+  "hardware_tested": [],
+  "build_performed": false,
+  "checks": [
+    {
+      "command": "python -B stages/2i/plan.py",
+      "exit": 0
+    },
+    {
+      "command": "python -B stages/2i/test_plan.py -v",
+      "exit": 0,
+      "passed": 20,
+      "cases": [
+        "test_archive_ownership",
+        "test_board_identity",
+        "test_common_resources_and_distinct_wiring",
+        "test_component_replacement",
+        "test_diamond_missing_and_cycle",
+        "test_framework_and_os_pins",
+        "test_layer_precedence_and_removal",
+        "test_memory_shape_only",
+        "test_page_precedence",
+        "test_patch_series",
+        "test_peripheral_crossover",
+        "test_prelink_override_conflict",
+        "test_proxy_rejected",
+        "test_review_edges",
+        "test_shared_conflicts",
+        "test_strict_types",
+        "test_synthetic_recipe_conflicts",
+        "test_two_boards_two_pages",
+        "test_uefi_is_unresolved",
+        "test_unreviewed_source_or_catalog_pin"
+      ]
+    },
+    {
+      "command": "python -B stages/2i/upstream.py UNIXNU_SOURCE",
+      "exit": 0
+    },
+    {
+      "command": "python -B stages/2h/pages.py",
+      "exit": 0
+    },
+    {
+      "command": "python -B stages/2h/test_pages.py",
+      "exit": 0,
+      "passed": 12
+    },
+    {
+      "command": "python -B -m unittest",
+      "exit": 0,
+      "passed": 14
+    },
+    {
+      "command": "python -B stages/review.py",
+      "exit": 0,
+      "passed": 23
+    }
+  ],
+  "prior_false_acceptances": [
+    "Empty mapping accepted as archive list",
+    "Integer one accepted as boolean UFS reference"
+  ],
+  "fixed_regression": "test_strict_types"
+}

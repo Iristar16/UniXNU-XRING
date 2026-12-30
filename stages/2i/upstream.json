@@ -1,0 +1,107 @@
+{
+  "framework": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+  "objects": {
+    ".gitmodules": "742fb86bc8fb9fc5462cd4446633172507e921fc",
+    "CONTRIBUTING.md": "72d284b14711d0fcfdf09cab78093a87b8185f19",
+    "LICENSE": "f63d2a6e4c80c3bf8d44b047458468289927593d",
+    "components.toml": "1675ac29823846b2bb27ef90fdc1bd114aef37d7",
+    "devices.toml": "cdecace2427a7057876e46a77b32fadac299d42f",
+    "package/LICENSE": "f63d2a6e4c80c3bf8d44b047458468289927593d",
+    "package/UniXNUPkg/Driver/UniXNURamDiskDxe/LICENSE": "df13dfe48db04be105e3f31219e9e53ff5ba5bcf",
+    "package/UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.c": "fb997cedf15c6d9957dd0a5dc0f698dc69000e45",
+    "package/UniXNUPkg/UniXNUPkg.dsc": "782e9f2c8d1e9372f9d0aba096d504320686424a",
+    "profiles/arch/arm64e/profile.toml": "15e8fd96fdfe873bc6799e092f3e6ffca9292154",
+    "profiles/os/macos-27.3-26C5035r/profile.toml": "9fd2f063654170dd4654e814e6c825e373941175",
+    "scripts/unixnu/components.py": "ece8fc220a0d8a51665956a05d593d18d475bd70",
+    "scripts/unixnu/devicetree.py": "5ce331796d3b0eb1cf859ba86bec005b4d8ca13a",
+    "scripts/unixnu/feeds.py": "10c5d39ef8b86753066500bd38e7ba35449531ad",
+    "scripts/unixnu/firmware.py": "13de1b02069158fc0c2ade833266fac7b14cb641",
+    "scripts/unixnu/kernel.py": "43e7a3dc4329cf656289bf750b5cd58918c81303",
+    "scripts/unixnu/patches.py": "bcd6e6881bc8adff40456ee6de48f5c94acea566",
+    "scripts/unixnu/profiles.py": "6532790259b085ea0fbc65c4bc8dbbac4566a5ea"
+  },
+  "arch": {
+    "name": "arm64e",
+    "page_size": 4096
+  },
+  "include": [
+    "ArmDTPlatform",
+    "ArmCpu",
+    "XnuPrelink"
+  ],
+  "series": [
+    "arch:patches/xnu/series",
+    "os:patches/xnu/series"
+  ],
+  "os": {
+    "name": "macos-27.3-26C5035r",
+    "arch": "arm64e",
+    "target": "macosx",
+    "xnu_version": "12377.121.6",
+    "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+  },
+  "candidates": {
+    "ArmCpu": {
+      "source": "UniXNU/ArmCpu",
+      "path": "drivers/ArmCpu",
+      "catalog": "42c850d574d20ad2f4e0eda483b2238875b57111",
+      "gitlink": "3c8744fc103254033712706f8c45d31d4e386a72",
+      "inspected": "ArmCpu.cpp",
+      "blob": "943bcbf8cd2f4b4dc83eb79aab5545d723f2bad2",
+      "stage": "kernel",
+      "dependencies": [],
+      "declares_profile": true,
+      "recipe": [
+        "build-arm-driver.py",
+        "ArmCpu"
+      ],
+      "outputs": [
+        "build/armcpu/libArmCpu.a"
+      ]
+    },
+    "ArmDTPlatform": {
+      "source": "UniXNU/ArmDTPlatform",
+      "path": "drivers/ArmDTPlatform",
+      "catalog": "e8bd8d5de395c6cbc00d762c1bef57dbd15a448d",
+      "gitlink": "8491e9868afb0571385a875a9c1a4cb3f0dadd18",
+      "inspected": "ArmDTPlatform.cpp",
+      "blob": "c4fbe54841aee2de23b7aef30de598058758f954",
+      "stage": "kernel",
+      "dependencies": [],
+      "declares_profile": true,
+      "recipe": [
+        "build-arm-driver.py",
+        "ArmDTPlatform"
+      ],
+      "outputs": [
+        "build/armdt-platform/libArmDTPlatform.a"
+      ]
+    },
+    "DarwinBoot": {
+      "source": "UniXNU/DarwinBoot",
+      "path": "drivers/DarwinBoot",
+      "catalog": "980cb3c640e5e3945384a42aef4b3e5173acbd07",
+      "gitlink": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "inspected": "README.md",
+      "blob": "29f2a0d8404f34d8fb865abdac792ef4b0b7f391",
+      "stage": "firmware",
+      "dependencies": [],
+      "declares_profile": null,
+      "recipe": [],
+      "outputs": []
+    },
+    "XnuPrelink": {
+      "source": "UniXNU/XnuPrelink",
+      "path": "kits/XnuPrelink",
+      "catalog": "dde468a0dc0b9b876c60a4697f8a761c9fd59ddf",
+      "gitlink": "0ac4483f0ae82dda136c6fb831e43ddeb7924c30",
+      "inspected": "emit_prelink.py",
+      "blob": "69e209c7aac6bb1e184dd13a10758e6878ea5278",
+      "stage": "prelink",
+      "dependencies": [],
+      "declares_profile": null,
+      "recipe": [],
+      "outputs": []
+    }
+  }
+}

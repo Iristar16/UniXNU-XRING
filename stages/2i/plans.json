@@ -1,0 +1,220 @@
+{
+  "Q81A": {
+    "description": {
+      "sample": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562",
+      "peripherals": {
+        "ufs_pin_ref": true,
+        "usb_redriver_ref": true,
+        "extra_dsi_ref": false,
+        "panel_owner": "yingtian",
+        "touch_owner": "yingtian"
+      },
+      "shared": {
+        "cpu_groups": [
+          4,
+          4,
+          2
+        ],
+        "psci": "smc",
+        "timer_ppi": [
+          13,
+          14,
+          11,
+          10
+        ],
+        "gic_stride_bytes": 262144,
+        "gic_slots": 10,
+        "memory_ranges": 3,
+        "reservations": 44
+      },
+      "selected": [
+        "ArmDTPlatform",
+        "ArmCpu",
+        "XnuPrelink"
+      ],
+      "kernel_recipes": [
+        "ArmDTPlatform",
+        "ArmCpu"
+      ],
+      "review_dependencies": {
+        "ArmCpu": [],
+        "ArmDTPlatform": [],
+        "DarwinBoot": [],
+        "XnuPrelink": [],
+        "research.o3": [
+          "arm64e"
+        ],
+        "arm64e": [],
+        "macos-27.3-26C5035r": [
+          "arm64e"
+        ],
+        "board.yingtian": [
+          "research.o3",
+          "macos-27.3-26C5035r"
+        ],
+        "adt.check": [
+          "board.yingtian",
+          "ArmDTPlatform",
+          "ArmCpu"
+        ],
+        "uefi.check": [
+          "board.yingtian",
+          "DarwinBoot"
+        ],
+        "kernel.check": [
+          "macos-27.3-26C5035r",
+          "ArmDTPlatform",
+          "ArmCpu",
+          "XnuPrelink"
+        ],
+        "review": [
+          "adt.check",
+          "uefi.check",
+          "kernel.check"
+        ]
+      },
+      "review_order": [
+        "arm64e",
+        "research.o3",
+        "macos-27.3-26C5035r",
+        "board.yingtian",
+        "ArmDTPlatform",
+        "ArmCpu",
+        "adt.check",
+        "DarwinBoot",
+        "uefi.check",
+        "XnuPrelink",
+        "kernel.check",
+        "review"
+      ],
+      "blockers": [
+        "no board firmware or entry HOB evidence",
+        "no runtime memory ownership",
+        "no O3 translation capability evidence",
+        "no target build or boot",
+        "ADT requires one DRAM range"
+      ],
+      "hardware_tested": false,
+      "handoff_allowed": false
+    },
+    "modes": [
+      {
+        "kernel_page_bytes": 16384,
+        "prelink_page_bytes": 16384
+      },
+      {
+        "kernel_page_bytes": 4096,
+        "prelink_page_bytes": 4096
+      }
+    ]
+  },
+  "Q18": {
+    "description": {
+      "sample": "6ed5808b5daca4ab98b01260f70f3778e0852ac5fcf9b98e66972425f8b284a0",
+      "peripherals": {
+        "ufs_pin_ref": false,
+        "usb_redriver_ref": false,
+        "extra_dsi_ref": true,
+        "panel_owner": "lhasa",
+        "touch_owner": "lhasa"
+      },
+      "shared": {
+        "cpu_groups": [
+          4,
+          4,
+          2
+        ],
+        "psci": "smc",
+        "timer_ppi": [
+          13,
+          14,
+          11,
+          10
+        ],
+        "gic_stride_bytes": 262144,
+        "gic_slots": 10,
+        "memory_ranges": 3,
+        "reservations": 44
+      },
+      "selected": [
+        "ArmDTPlatform",
+        "ArmCpu",
+        "XnuPrelink"
+      ],
+      "kernel_recipes": [
+        "ArmDTPlatform",
+        "ArmCpu"
+      ],
+      "review_dependencies": {
+        "ArmCpu": [],
+        "ArmDTPlatform": [],
+        "DarwinBoot": [],
+        "XnuPrelink": [],
+        "research.o3": [
+          "arm64e"
+        ],
+        "arm64e": [],
+        "macos-27.3-26C5035r": [
+          "arm64e"
+        ],
+        "board.lhasa": [
+          "research.o3",
+          "macos-27.3-26C5035r"
+        ],
+        "adt.check": [
+          "board.lhasa",
+          "ArmDTPlatform",
+          "ArmCpu"
+        ],
+        "uefi.check": [
+          "board.lhasa",
+          "DarwinBoot"
+        ],
+        "kernel.check": [
+          "macos-27.3-26C5035r",
+          "ArmDTPlatform",
+          "ArmCpu",
+          "XnuPrelink"
+        ],
+        "review": [
+          "adt.check",
+          "uefi.check",
+          "kernel.check"
+        ]
+      },
+      "review_order": [
+        "arm64e",
+        "research.o3",
+        "macos-27.3-26C5035r",
+        "board.lhasa",
+        "ArmDTPlatform",
+        "ArmCpu",
+        "adt.check",
+        "DarwinBoot",
+        "uefi.check",
+        "XnuPrelink",
+        "kernel.check",
+        "review"
+      ],
+      "blockers": [
+        "no board firmware or entry HOB evidence",
+        "no runtime memory ownership",
+        "no O3 translation capability evidence",
+        "no target build or boot",
+        "ADT requires one DRAM range"
+      ],
+      "hardware_tested": false,
+      "handoff_allowed": false
+    },
+    "modes": [
+      {
+        "kernel_page_bytes": 16384,
+        "prelink_page_bytes": 16384
+      },
+      {
+        "kernel_page_bytes": 4096,
+        "prelink_page_bytes": 4096
+      }
+    ]
+  }
+}

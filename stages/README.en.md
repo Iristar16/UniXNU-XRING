@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2G
+# UniXNU-XRING · Experiment index for 2B–2I
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2I · Modules and board selection](2i/README.en.md)**　Four offline plans cover Q81A and Q18. The current ADT generator rejects the three static RAM ranges as direct input.
 
 **[2H · ARM64 kernel page configuration](2h/README.en.md)**　The selected UniXNU branches give 16 / 16 and 4 / 4 KiB hardware / VM pairs. O3 support remains unknown.
 

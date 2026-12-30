@@ -64,6 +64,14 @@
       "evidence": ["2h/sources.json", "2h/matrix.json", "2h/checks.json"],
       "scope": "conditional source rules and isolated preprocessing",
       "result": "Native branches agree at 4/4 and 16/16 KiB. No O3 runtime evidence."
+    },
+    {
+      "id": "2I",
+      "uses": ["2C", "2D", "2H"],
+      "code": "2i/plan.py",
+      "evidence": ["2i/upstream.json", "2i/plans.json", "2i/checks.json"],
+      "scope": "offline module dependencies, board bindings and interface checks",
+      "result": "Four plans across two boards. Three static RAM ranges fail the single-range ADT input condition."
     }
   ]
 }

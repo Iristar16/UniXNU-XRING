@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2G 实验索引
+# UniXNU-XRING · 2B–2I 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2I · 模块依赖与板级选择](2i/README.md)**　四份离线配置覆盖 Q81A 与 Q18。两板静态 RAM 均有三段，无法直接作为当前 ADT 生成器的内存输入。
 
 **[2H · ARM64 内核页配置](2h/README.md)**　所选 UniXNU 分支分别得到 16 / 16 和 4 / 4 KiB 硬件页与 VM 页组合。O3 支持情况仍未知。
 
