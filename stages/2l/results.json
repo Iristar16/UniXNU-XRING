@@ -1,0 +1,110 @@
+{
+  "template_files": {
+    "osfmk/arm/pmap/pmap.c": true,
+    "osfmk/arm64/sptm/pmap/pmap.c": false,
+    "osfmk/arm64/sptm/arm_init_sptm.c": false,
+    "osfmk/arm/arm_init.c": true
+  },
+  "local_edges": {
+    "unknown": {
+      "console": null,
+      "controller": null,
+      "cpu_pio": null
+    },
+    "no_properties": {
+      "console": false,
+      "controller": false,
+      "cpu_pio": false
+    },
+    "valid_log": {
+      "console": true,
+      "controller": null,
+      "cpu_pio": null
+    },
+    "secondary": {
+      "console": null,
+      "controller": false,
+      "cpu_pio": null
+    },
+    "matched_controller": {
+      "console": null,
+      "controller": true,
+      "cpu_pio": null
+    }
+  },
+  "synthetic": {
+    "early_zero": {
+      "early_bd": true,
+      "guard": true,
+      "zero_conflict": true
+    },
+    "early_nonzero": {
+      "early_bd": true,
+      "guard": true,
+      "zero_conflict": false
+    },
+    "unknown_base": {
+      "early_bd": true,
+      "guard": true,
+      "zero_conflict": null
+    },
+    "missing_caller": {
+      "early_bd": false,
+      "guard": false,
+      "zero_conflict": false
+    },
+    "unknown_caller": {
+      "early_bd": null,
+      "guard": null,
+      "zero_conflict": null
+    },
+    "kmem_or_later": {
+      "early_bd": false,
+      "guard": false,
+      "zero_conflict": false
+    },
+    "alignment_failure": {
+      "early_bd": true,
+      "guard": false,
+      "zero_conflict": false
+    },
+    "prior_unknown": {
+      "early_bd": null,
+      "guard": null,
+      "zero_conflict": null
+    },
+    "sptm_template": {
+      "early_bd": false,
+      "guard": false,
+      "zero_conflict": false
+    }
+  },
+  "static": {
+    "Q81A": {
+      "4096": {
+        "direct_input": false,
+        "actual_guard": null,
+        "zero_conflict": null
+      },
+      "16384": {
+        "direct_input": false,
+        "actual_guard": null,
+        "zero_conflict": null
+      }
+    },
+    "Q18": {
+      "4096": {
+        "direct_input": false,
+        "actual_guard": null,
+        "zero_conflict": null
+      },
+      "16384": {
+        "direct_input": false,
+        "actual_guard": null,
+        "zero_conflict": null
+      }
+    }
+  },
+  "hardware_tested": [],
+  "handoff_allowed": false
+}

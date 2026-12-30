@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2K 实验索引
+# UniXNU-XRING · 2B–2L 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2L · 早期映射检查能否到达](2l/README.md)**　模板选中普通 ARM64 文件，是否实际触发检查仍未知。
 
 **[2K · 物理内存边界的消费者](2k/README.md)**　两条早期映射路径均会拒绝零基址。O3 是否触发仍未验证。
 

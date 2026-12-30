@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2K
+# UniXNU-XRING · Experiment index for 2B–2L
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2L · Early mapping reachability](2l/README.en.md)**　The template selects regular ARM64 files. Actual guard execution remains unknown.
 
 **[2K · DRAM consumers](2k/README.en.md)**　Both early mapping paths reject a zero DRAM base if reached. O3 reachability remains unknown.
 

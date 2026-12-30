@@ -1,0 +1,23 @@
+{
+  "stage": "2L",
+  "host": "Windows x64",
+  "python": "3.11.9",
+  "checks": [
+    {"command": "python -B stages/2l/evidence.py XNU.tar.gz UniXNU", "exit": 0},
+    {"command": "python -B stages/2l/reach.py", "exit": 0},
+    {"command": "python -B stages/2l/test_reach.py -v", "exit": 0, "passed": 9,
+     "cases": ["test_callers", "test_config", "test_guard_distinct_from_conflict", "test_invalid_facts",
+               "test_log_choices", "test_no_hardware_claim", "test_phase_and_alignment",
+               "test_refinements", "test_reject_inference"]},
+    {"command": "python -B stages/2k/review.py", "exit": 0},
+    {"command": "python -B stages/2k/test_trace.py", "exit": 0, "passed": 8},
+    {"command": "python -B stages/2i/test_plan.py", "exit": 0, "passed": 20},
+    {"command": "python -B stages/2h/test_pages.py", "exit": 0, "passed": 12}
+  ],
+  "ternary_vectors": 729,
+  "negative_results": ["direct multi-bank input rejected", "no SPTM file pair in the template projection",
+                       "the early edge ends at KMEM", "misalignment can precede the zero guard"],
+  "unverified": ["final target files", "effective property matches", "execution", "actual DRAM classification"],
+  "hardware_tested": [],
+  "handoff_allowed": false
+}

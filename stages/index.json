@@ -88,6 +88,14 @@
       "evidence": ["2k/sites.json", "2k/graph.json", "2k/checks.json"],
       "scope": "pinned source dependencies and static counterexamples",
       "result": "Both early mapping guards reject a zero base if reached. Target reachability and ownership unknown."
+    },
+    {
+      "id": "2L",
+      "uses": ["2H", "2I", "2K"],
+      "code": "2l/reach.py",
+      "evidence": ["2l/sources.json", "2l/results.json", "2l/checks.json"],
+      "scope": "template selection and conditional early call paths",
+      "result": "The regular path qualifies in the template. The zero-base guard is conditional before KMEM. Execution remains unknown."
     }
   ]
 }
