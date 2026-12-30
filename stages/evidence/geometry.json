@@ -1,0 +1,253 @@
+{
+  "scope": "offline geometry only",
+  "hardware_tested": [],
+  "handoff_allowed": false,
+  "uefi_page": 4096,
+  "virt": {
+    "4096": {
+      "touched": 147457,
+      "counts": {
+        "mmio": 16385,
+        "efi7": 120705,
+        "efi4": 7643,
+        "efi1": 36,
+        "efi3": 716,
+        "efi6": 832,
+        "efi5": 1072,
+        "efi10": 64,
+        "efi9": 4
+      },
+      "reasons_nonexclusive": {},
+      "efi7_attr8_bytes": 494407680,
+      "whole_uniform_bytes": 494407680,
+      "excluded_edge_bytes": 0
+    },
+    "16384": {
+      "touched": 36865,
+      "counts": {
+        "mmio": 4096,
+        "efi7": 30173,
+        "efi4": 1896,
+        "efi1": 8,
+        "efi3": 164,
+        "efi6": 208,
+        "efi5": 268,
+        "efi10": 16,
+        "efi9": 1,
+        "mixed_or_partial": 35
+      },
+      "reasons_nonexclusive": {
+        "gap": 1,
+        "mmio_edge": 1,
+        "kind": 34,
+        "conventional_edge": 6
+      },
+      "efi7_attr8_bytes": 494407680,
+      "whole_uniform_bytes": 494354432,
+      "excluded_edge_bytes": 53248
+    },
+    "65536": {
+      "touched": 9217,
+      "counts": {
+        "mmio": 1024,
+        "efi7": 7541,
+        "efi4": 466,
+        "efi1": 1,
+        "efi3": 26,
+        "efi6": 52,
+        "efi5": 67,
+        "efi10": 4,
+        "mixed_or_partial": 36
+      },
+      "reasons_nonexclusive": {
+        "gap": 1,
+        "mmio_edge": 1,
+        "kind": 35,
+        "conventional_edge": 6
+      },
+      "efi7_attr8_bytes": 494407680,
+      "whole_uniform_bytes": 494206976,
+      "excluded_edge_bytes": 200704
+    }
+  },
+  "static": {
+    "Q81A": {
+      "sha256": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562",
+      "pending": [
+        "rsv_mem_wifi_misc",
+        "rsv_mem_wifi_reserve",
+        "rsv_mem_wifi_rx",
+        "rsv_mem_wifi_tx",
+        "xring_heap_drm",
+        "xring_isp_faceid",
+        "xring_pvm"
+      ],
+      "unknown": [
+        "pkvm_guest_firmware"
+      ],
+      "pa_min_bits": 37,
+      "exclusive_ram_top": "0x1060000000",
+      "runtime_map": null,
+      "blockers": [
+        "runtime_ownership_unknown",
+        "translation_features_unknown",
+        "actual_attributes_unknown",
+        "unplaced_dynamic",
+        "placeholder"
+      ],
+      "per_granule": {
+        "4096": {
+          "touched": 2097808,
+          "counts": {
+            "fixed": 193584,
+            "unresolved_ram": 1903568,
+            "mmio": 656
+          },
+          "reasons_nonexclusive": {},
+          "misaligned_fixed": [],
+          "pending_nonmultiple_size": [],
+          "pending_without_granule_alignment": [
+            "xring_heap_drm",
+            "xring_isp_faceid",
+            "xring_pvm"
+          ]
+        },
+        "16384": {
+          "touched": 524452,
+          "counts": {
+            "fixed": 48396,
+            "unresolved_ram": 475892,
+            "mmio": 164
+          },
+          "reasons_nonexclusive": {},
+          "misaligned_fixed": [],
+          "pending_nonmultiple_size": [],
+          "pending_without_granule_alignment": [
+            "xring_heap_drm",
+            "xring_isp_faceid",
+            "xring_pvm"
+          ]
+        },
+        "65536": {
+          "touched": 131113,
+          "counts": {
+            "fixed": 12098,
+            "unresolved_ram": 118973,
+            "mmio": 41,
+            "mixed_or_partial": 1
+          },
+          "reasons_nonexclusive": {
+            "owner": 1,
+            "reserved_only": 1
+          },
+          "misaligned_fixed": [
+            "rsv_mem_bl31",
+            "rsv_mem_bl31_nosec"
+          ],
+          "pending_nonmultiple_size": [],
+          "pending_without_granule_alignment": [
+            "xring_heap_drm",
+            "xring_isp_faceid",
+            "xring_pvm"
+          ]
+        }
+      }
+    },
+    "Q18": {
+      "sha256": "6ed5808b5daca4ab98b01260f70f3778e0852ac5fcf9b98e66972425f8b284a0",
+      "pending": [
+        "rsv_mem_wifi_misc",
+        "rsv_mem_wifi_reserve",
+        "rsv_mem_wifi_rx",
+        "rsv_mem_wifi_tx",
+        "xring_heap_drm",
+        "xring_isp_faceid",
+        "xring_pvm"
+      ],
+      "unknown": [
+        "pkvm_guest_firmware"
+      ],
+      "pa_min_bits": 37,
+      "exclusive_ram_top": "0x1060000000",
+      "runtime_map": null,
+      "blockers": [
+        "runtime_ownership_unknown",
+        "translation_features_unknown",
+        "actual_attributes_unknown",
+        "unplaced_dynamic",
+        "placeholder"
+      ],
+      "per_granule": {
+        "4096": {
+          "touched": 2097808,
+          "counts": {
+            "fixed": 193584,
+            "unresolved_ram": 1903568,
+            "mmio": 656
+          },
+          "reasons_nonexclusive": {},
+          "misaligned_fixed": [],
+          "pending_nonmultiple_size": [],
+          "pending_without_granule_alignment": [
+            "xring_heap_drm",
+            "xring_isp_faceid",
+            "xring_pvm"
+          ]
+        },
+        "16384": {
+          "touched": 524452,
+          "counts": {
+            "fixed": 48396,
+            "unresolved_ram": 475892,
+            "mmio": 164
+          },
+          "reasons_nonexclusive": {},
+          "misaligned_fixed": [],
+          "pending_nonmultiple_size": [],
+          "pending_without_granule_alignment": [
+            "xring_heap_drm",
+            "xring_isp_faceid",
+            "xring_pvm"
+          ]
+        },
+        "65536": {
+          "touched": 131113,
+          "counts": {
+            "fixed": 12098,
+            "unresolved_ram": 118973,
+            "mmio": 41,
+            "mixed_or_partial": 1
+          },
+          "reasons_nonexclusive": {
+            "owner": 1,
+            "reserved_only": 1
+          },
+          "misaligned_fixed": [
+            "rsv_mem_bl31",
+            "rsv_mem_bl31_nosec"
+          ],
+          "pending_nonmultiple_size": [],
+          "pending_without_granule_alignment": [
+            "xring_heap_drm",
+            "xring_isp_faceid",
+            "xring_pvm"
+          ]
+        }
+      }
+    }
+  },
+  "independent_vm_page": {
+    "4096": {
+      "4096": 1,
+      "16384": 4
+    },
+    "16384": {
+      "4096": null,
+      "16384": 1
+    },
+    "65536": {
+      "4096": null,
+      "16384": null
+    }
+  }
+}

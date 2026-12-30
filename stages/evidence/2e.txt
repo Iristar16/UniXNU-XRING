@@ -1,0 +1,68 @@
+XR2E virtual_counter_hz=62500000 map_entries=63
+XR2E begin=virt source=firmware
+XR2E cpu=2 clusters=2,0,0 psci=hvc
+XR2E cpu0=0
+XR2E cpu1=1
+XR2E irq0=13,4
+XR2E irq1=14,4
+XR2E irq2=11,4
+XR2E irq3=10,4
+XR2E gic0=8000000,10000
+XR2E gic1=80a0000,f60000
+XR2E stride=0 banks=1
+XR2E ram0=40000000,20000000
+XR2E fixed=0 off=0 dynamic=0 off=0 empty=0
+XR2E nomap=0 reusable=0 requested=0 header=0
+XR2E done=virt
+XR2E begin=Q81A source=static
+XR2E cpu=10 clusters=4,4,2 psci=smc
+XR2E cpu0=0
+XR2E cpu1=100
+XR2E cpu2=200
+XR2E cpu3=300
+XR2E cpu4=400
+XR2E cpu5=500
+XR2E cpu6=600
+XR2E cpu7=700
+XR2E cpu8=800
+XR2E cpu9=900
+XR2E irq0=13,3ff08
+XR2E irq1=14,3ff08
+XR2E irq2=11,3ff08
+XR2E irq3=10,3ff08
+XR2E gic0=ddc00000,10000
+XR2E gic1=ddc80000,280000
+XR2E stride=40000 banks=3
+XR2E ram0=0,a0000000
+XR2E ram1=100000000,100000000
+XR2E ram2=1000000000,60000000
+XR2E fixed=31 off=1 dynamic=12 off=5 empty=1
+XR2E nomap=28 reusable=8 requested=412745728 header=0
+XR2E done=Q81A
+XR2E begin=Q18 source=static
+XR2E cpu=10 clusters=4,4,2 psci=smc
+XR2E cpu0=0
+XR2E cpu1=100
+XR2E cpu2=200
+XR2E cpu3=300
+XR2E cpu4=400
+XR2E cpu5=500
+XR2E cpu6=600
+XR2E cpu7=700
+XR2E cpu8=800
+XR2E cpu9=900
+XR2E irq0=13,3ff08
+XR2E irq1=14,3ff08
+XR2E irq2=11,3ff08
+XR2E irq3=10,3ff08
+XR2E gic0=ddc00000,10000
+XR2E gic1=ddc80000,280000
+XR2E stride=40000 banks=3
+XR2E ram0=0,a0000000
+XR2E ram1=100000000,100000000
+XR2E ram2=1000000000,60000000
+XR2E fixed=31 off=1 dynamic=12 off=5 empty=1
+XR2E nomap=28 reusable=8 requested=412745728 header=0
+XR2E done=Q18
+XR2E handoff=disabled exit=return
+BdsDxe: starting Boot0000 "BootManagerMenuApp"

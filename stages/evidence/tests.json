@@ -1,0 +1,89 @@
+{
+  "passed": {
+    "2B": [
+      "Q81A: identity present, no handoff",
+      "Q18: OtherBoard",
+      "Q1: OtherBoard",
+      "O81A: OtherBoard",
+      "O80: OtherBoard",
+      "model: OtherBoard",
+      "compatible: OtherBoard"
+    ],
+    "2C": [
+      "independent lhasa Q18: OtherBoard"
+    ],
+    "2D": [
+      "test_01_provenance",
+      "test_02_independent_descriptors",
+      "test_03_no_cross_selection",
+      "test_04_non_target",
+      "test_05_identity",
+      "test_06_wrong_source_same_identity",
+      "test_07_damage",
+      "test_08_semantic_errors_without_pin"
+    ],
+    "2E": [
+      "cases.test.both OTA identities and reservations",
+      "cases.test.no cross selection or live fallback",
+      "cases.test.O1, unknown board, bad model or compatible",
+      "cases.test.proxy Q18 fails despite matching identity",
+      "cases.test.damage fails closed",
+      "cases.test.generated virt FDT preflight only",
+      "platform.test.initrd windows and legacy intervals",
+      "platform.test.truncated input and corrupt table offsets fail closed"
+    ],
+    "2F": [
+      "test_candidate_never_mmio_or_boot_services",
+      "test_mock_dynamic_constraints",
+      "test_mock_interface_widths",
+      "test_observed_order_and_partition",
+      "test_page_limits",
+      "test_sort_touch_overlap_and_ordinal",
+      "test_source_gate",
+      "test_static_damage",
+      "test_static_separation",
+      "test_stride_and_length"
+    ],
+    "2G": [
+      "test_01_efi_unit_independent",
+      "test_02_vm_vs_hw",
+      "test_03_qemu_independent_exhaustive",
+      "test_04_granule_crossing_and_gap",
+      "test_05_equal_labels_merge_different_attributes_excluded",
+      "test_06_mmio_and_reserved_never_fill_ram",
+      "test_07_address_windows",
+      "test_08_overflow",
+      "test_09_two_ota_samples",
+      "test_10_high_bank_and_holes",
+      "test_11_unknown_dynamic_blocks_all",
+      "test_12_source_mismatch",
+      "test_13_static_overlap_rejected"
+    ]
+  },
+  "rejected_2e_mutations": [
+    [
+      "Q18 source=static",
+      "Q18 source=firmware"
+    ],
+    [
+      "dynamic=12",
+      "dynamic=7"
+    ],
+    [
+      "psci=hvc",
+      "psci=smc"
+    ],
+    [
+      "BootManagerMenuApp",
+      "missing"
+    ]
+  ],
+  "qemu_exit": {
+    "2E": 0,
+    "2F": 0
+  },
+  "build_exit": {
+    "2E": 0,
+    "2F": 0
+  }
+}

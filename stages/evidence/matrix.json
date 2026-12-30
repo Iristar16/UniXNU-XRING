@@ -1,0 +1,69 @@
+{
+  "basis": "4769345",
+  "hardware_tested": [],
+  "boards": {
+    "Q81A": {
+      "model": "XiaoMi Xring_o3 Q81A PAD",
+      "compatible": "XiaoMi,Xring_o3-q81a-pad",
+      "sha256": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562",
+      "source": "yingtian OTA shared base + Q81A overlay",
+      "different_from_Q81A": []
+    },
+    "O81A": {
+      "model": "XiaoMi Xring_o1 O81A PAD",
+      "compatible": "XiaoMi,Xring_o1-o81a-pad",
+      "sha256": "92286194b97041973106f5df5b6db95288f9a01b2f8959121b9ff9369037b31d",
+      "source": "O1 upstream DTS",
+      "different_from_Q81A": [
+        "model",
+        "compatible",
+        "gic",
+        "dwc3",
+        "ufs",
+        "gpu",
+        "gpu_irq_names",
+        "memory",
+        "panels"
+      ]
+    },
+    "O80": {
+      "model": "XiaoMi Xring_o1 O80 PAD",
+      "compatible": "XiaoMi,Xring_o1-o80-pad",
+      "sha256": "1e3a2ba98de57cc2331bfbb2a4efcaee2a02cf3f7560ee7b631bd5a6d9712171",
+      "source": "O1 upstream DTS",
+      "different_from_Q81A": [
+        "model",
+        "compatible",
+        "gic",
+        "dwc3",
+        "ufs",
+        "gpu",
+        "gpu_irq_names",
+        "memory",
+        "panels"
+      ]
+    },
+    "Q18": {
+      "model": "XiaoMi Xring_o3 Q18 PHONE",
+      "compatible": "XiaoMi,Xring_o3-q18-phone",
+      "sha256": "f96fe726603f73830b4a63a225757b0bcb30647264acf5b687e3f35a31ed5234",
+      "source": "yingtian OTA shared base + Q18 overlay",
+      "different_from_Q81A": [
+        "model",
+        "compatible",
+        "panels"
+      ]
+    },
+    "Q1": {
+      "model": "XiaoMi Xring_o3 Q1 PHONE",
+      "compatible": "XiaoMi,Xring_o3-q1-phone",
+      "sha256": "4d5f47541f74ab136712871fce981a4b35773035e9d9700531c21da56116e3d9",
+      "source": "yingtian OTA shared base + Q1 overlay",
+      "different_from_Q81A": [
+        "model",
+        "compatible",
+        "panels"
+      ]
+    }
+  }
+}

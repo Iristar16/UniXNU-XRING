@@ -1,0 +1,607 @@
+{
+  "boot_tests": [],
+  "common": {
+    "cpu_clusters": [
+      [
+        "0x0",
+        "0x100",
+        "0x200",
+        "0x300"
+      ],
+      [
+        "0x400",
+        "0x500",
+        "0x600",
+        "0x700"
+      ],
+      [
+        "0x800",
+        "0x900"
+      ]
+    ],
+    "gic": [
+      {
+        "size": "0x10000",
+        "start": "0xddc00000"
+      },
+      {
+        "size": "0x280000",
+        "start": "0xddc80000"
+      }
+    ],
+    "memory": [
+      {
+        "size": "0xa0000000",
+        "start": "0x0"
+      },
+      {
+        "size": "0x100000000",
+        "start": "0x100000000"
+      },
+      {
+        "size": "0x60000000",
+        "start": "0x1000000000"
+      }
+    ],
+    "psci": "smc",
+    "redistributor_stride": "0x40000",
+    "reserved": {
+      "adsp_share_gcma": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": false,
+        "regions": [
+          {
+            "size": "0x2800000",
+            "start": "0x3d600000"
+          }
+        ],
+        "reusable": true
+      },
+      "adsp_share_gcma2": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": false,
+        "regions": [
+          {
+            "size": "0xe00000",
+            "start": "0x3fe00000"
+          }
+        ],
+        "reusable": true
+      },
+      "linux,cma": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": false,
+        "regions": [
+          {
+            "size": "0x6c00000",
+            "start": "0x5f800000"
+          }
+        ],
+        "reusable": true
+      },
+      "pkvm_guest_firmware": {
+        "disabled": false,
+        "kind": "placeholder",
+        "no_map": false,
+        "reusable": false
+      },
+      "rsv_mem_adsp_run": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x2500000",
+            "start": "0x370a0000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_adsp_share": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x300000",
+            "start": "0x3d2a0000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_aoc_dump": {
+        "disabled": true,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": false,
+        "size": "0x1000000",
+        "windows": [
+          {
+            "size": "0x80000000",
+            "start": "0x100000000"
+          }
+        ]
+      },
+      "rsv_mem_bl31": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x1f8000",
+            "start": "0x13600000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_bl31_nosec": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x8000",
+            "start": "0x137f8000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_cpu_scandump": {
+        "disabled": true,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x290000",
+            "start": "0x6a000000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_ddr_share": {
+        "disabled": true,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": false,
+        "size": "0x200000",
+        "windows": [
+          {
+            "size": "0x80000000",
+            "start": "0x100000000"
+          }
+        ]
+      },
+      "rsv_mem_ddr_trace": {
+        "disabled": true,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": false,
+        "size": "0x40000000",
+        "windows": [
+          {
+            "size": "0x80000000",
+            "start": "0x100000000"
+          }
+        ]
+      },
+      "rsv_mem_ddr_xctrl": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x50000",
+            "start": "0x59da0000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_dpu_hdcp": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x50000",
+            "start": "0x23000000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_dpu_logo": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": false,
+        "regions": [
+          {
+            "size": "0x10000000",
+            "start": "0x24690000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_isp_aoc": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0xe00000",
+            "start": "0x15c00000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_m85_image": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x200000",
+            "start": "0x14400000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_m85_run": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0xa00000",
+            "start": "0x14600000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_memdump_reserve": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x800000",
+            "start": "0x10000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_ns_sensorhub": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x500000",
+            "start": "0x24190000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_perf": {
+        "disabled": true,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": false,
+        "size": "0x20000000",
+        "windows": [
+          {
+            "size": "0x80000000",
+            "start": "0x100000000"
+          }
+        ]
+      },
+      "rsv_mem_perf_data": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x10000",
+            "start": "0x37090000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_pstore": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": false,
+        "regions": [
+          {
+            "size": "0x200000",
+            "start": "0x810000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_sec_dtb": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x40000",
+            "start": "0x23250000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_sec_isp_load": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0xc00000",
+            "start": "0x15000000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_sec_lpctrl": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x100000",
+            "start": "0x22f00000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_sec_sensorhub": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0xf00000",
+            "start": "0x23290000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_slc_test": {
+        "disabled": true,
+        "kind": "dynamic",
+        "no_map": true,
+        "reusable": false,
+        "size": "0x4000000",
+        "windows": [
+          {
+            "size": "0x104000000",
+            "start": "0x100000000"
+          }
+        ]
+      },
+      "rsv_mem_tee": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": false,
+        "regions": [
+          {
+            "size": "0x400000",
+            "start": "0x22b00000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_teeos": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0xc000000",
+            "start": "0x16a00000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_ufs_param": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x10000",
+            "start": "0x59b90000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_wifi_misc": {
+        "alignment": "0x1000000",
+        "disabled": false,
+        "kind": "dynamic",
+        "no_map": true,
+        "reusable": false,
+        "size": "0xca0000",
+        "windows": [
+          {
+            "size": "0x100000000",
+            "start": "0x0"
+          }
+        ]
+      },
+      "rsv_mem_wifi_reserve": {
+        "alignment": "0x1000000",
+        "disabled": false,
+        "kind": "dynamic",
+        "no_map": true,
+        "reusable": false,
+        "size": "0x1900000",
+        "windows": [
+          {
+            "size": "0x100000000",
+            "start": "0x0"
+          }
+        ]
+      },
+      "rsv_mem_wifi_rx": {
+        "alignment": "0x1000000",
+        "disabled": false,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": true,
+        "size": "0x5400000",
+        "windows": [
+          {
+            "size": "0x100000000",
+            "start": "0x0"
+          }
+        ]
+      },
+      "rsv_mem_wifi_tx": {
+        "alignment": "0x1000000",
+        "disabled": false,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": true,
+        "size": "0x2000000",
+        "windows": [
+          {
+            "size": "0x100000000",
+            "start": "0x0"
+          }
+        ]
+      },
+      "rsv_mem_xhee": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x10000",
+            "start": "0x59e00000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_xhgs": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x10000",
+            "start": "0x59df0000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_xrse_rsv": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x200000",
+            "start": "0x23050000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_xspm": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x1400000",
+            "start": "0x5a000000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_xsps": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x800000",
+            "start": "0x12e00000"
+          }
+        ],
+        "reusable": false
+      },
+      "rsv_mem_zero": {
+        "disabled": false,
+        "kind": "fixed",
+        "no_map": true,
+        "regions": [
+          {
+            "size": "0x10000",
+            "start": "0x0"
+          }
+        ],
+        "reusable": false
+      },
+      "xring_heap_drm": {
+        "disabled": false,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": true,
+        "size": "0x4c00000",
+        "windows": [
+          {
+            "size": "0x840000000",
+            "start": "0x0"
+          }
+        ]
+      },
+      "xring_isp_faceid": {
+        "disabled": false,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": true,
+        "size": "0xa000000",
+        "windows": [
+          {
+            "size": "0x840000000",
+            "start": "0x0"
+          }
+        ]
+      },
+      "xring_pvm": {
+        "disabled": false,
+        "kind": "dynamic",
+        "no_map": false,
+        "reusable": true,
+        "size": "0x400000",
+        "windows": [
+          {
+            "size": "0x840000000",
+            "start": "0x0"
+          }
+        ]
+      }
+    },
+    "timer_flags": [
+      261896,
+      261896,
+      261896,
+      261896
+    ],
+    "timer_ppi": [
+      13,
+      14,
+      11,
+      10
+    ]
+  },
+  "hardware_tested": [],
+  "inputs": {
+    "Q18": "6ed5808b5daca4ab98b01260f70f3778e0852ac5fcf9b98e66972425f8b284a0",
+    "Q81A": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562"
+  },
+  "scope": "offline DTB only"
+}

@@ -1,4 +1,4 @@
-# UniXNU-yingtian
+# UniXNU-XRING
 
 **小米 Pad 9 Pro Max · 玄戒 O3 · Q81A · 原生 macOS 移植可行性研究**
 
@@ -7,6 +7,8 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 [可行性报告](docs/feasibility.md) · [复现实验](docs/reproduce.md) · [实验与失败记录](docs/experiments.md) · [设备证据](docs/devices.md) · [知识图谱](research/graph.json)
 
 ## 当前结论
+
+**[阶段 2B–2G · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
 
 **第二阶段 A · ARM64 UEFI 诊断程序已在 QEMU 中运行并返回固件菜单。** 5 个模拟场景、5 项 Zig 测试通过。Q81A 数据来自嵌入的原厂设备树样本。没有在真机上验证启动、Recovery、桌面或外设。仓库没有刷机包，请勿把中间文件写入设备。
 
@@ -17,6 +19,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 | 设备 | 本项目已完成 | 原生 macOS 真机证据 |
 | --- | --- | --- |
 | Pad 9 Pro Max · yingtian | 原厂 OTA 六分区校验、设备树回编、QEMU 回放 | 无 |
+| Xiaomi 18 Fold · lhasa | 独立 OTA 两分区校验、静态对照与跨板拒绝测试 | 无 |
 | Pad 7S Pro · violin | 编译上游 DTS，比较中断、内存及外设 | 引用版本仅报告 iPadOS 真机进度 |
 | Pad 7 Ultra · jinghu | 编译上游 DTS，核对共享 O1 描述 | 引用版本仅有主机验证 |
 
@@ -25,9 +28,10 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 使用 Python 3.11，克隆后即可在断网环境检查公开数据和解析器。完整设备树构建另需下载约 96 MB 公开输入，见[复现指南](docs/reproduce.md)。
 
 ```sh
-git clone https://github.com/Iristar16/UniXNU-yingtian.git
-cd UniXNU-yingtian
+git clone https://github.com/Iristar16/UniXNU-XRING.git
+cd UniXNU-XRING
 python -m unittest -v
+python -B stages/review.py
 ```
 
 | 入口 | 用途 |

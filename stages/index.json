@@ -1,0 +1,61 @@
+{
+  "project": "UniXNU-XRING",
+  "schema": 1,
+  "code_baseline": "4769345e444bfeb03f8bc48d5fd80f11e80c6868",
+  "archive_parent": "c571aae9e6f86a00e2ef1e39152a2667b9bd3e25",
+  "physical_devices_tested": [],
+  "macos_booted": false,
+  "handoff_performed": false,
+  "stages": [
+    {
+      "id": "2B",
+      "uses": ["2A"],
+      "code": "2b/check.py",
+      "evidence": ["evidence/matrix.json", "evidence/tests.json"],
+      "scope": "host comparison",
+      "inputs": ["yingtian OTA including a proxy Q18", "violin and jinghu reference DTS"],
+      "result": "Only Q81A matched in seven inputs."
+    },
+    {
+      "id": "2C",
+      "uses": ["2B"],
+      "code": "2c/compare.py",
+      "evidence": ["evidence/differences.json", "evidence/tests.json"],
+      "scope": "independent static OTA samples",
+      "inputs": ["OS4.0.100.3.XBMCNXM", "OS4.0.100.1.XPNCNXM"],
+      "result": "Equal base DTB. One of eleven overlays differs between packages."
+    },
+    {
+      "id": "2D",
+      "uses": ["2C"],
+      "code": "2d/o3.py",
+      "evidence": ["evidence/common.json", "evidence/tests.json"],
+      "scope": "host FDT analysis",
+      "result": "Common CPU, PSCI, timer, GIC and memory description. Separate identity checks."
+    },
+    {
+      "id": "2E",
+      "uses": ["2A", "2D"],
+      "code": "2e/reader.zig",
+      "evidence": ["evidence/2e.txt", "evidence/tests.json"],
+      "scope": "QEMU virt firmware table and two separate embedded replays",
+      "result": "67 diagnostic lines, including 23 descriptor lines per replay. Firmware menu resumed."
+    },
+    {
+      "id": "2F",
+      "uses": ["2D", "2E"],
+      "code": "2f/contract.py",
+      "evidence": ["evidence/2f.txt", "evidence/tests.json"],
+      "scope": "separate QEMU snapshot and synthetic handoff constraints",
+      "result": "63 descriptors of 48 bytes. No O3 runtime map."
+    },
+    {
+      "id": "2G",
+      "uses": ["2D", "2F"],
+      "code": "2g/granules.py",
+      "evidence": ["evidence/geometry.json", "evidence/tests.json"],
+      "scope": "offline arithmetic",
+      "result": "All active fixed O3 reservations align at 16 KiB. Actual O3 translation granules unknown."
+    }
+  ]
+}

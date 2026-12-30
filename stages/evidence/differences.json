@@ -1,0 +1,149 @@
+{
+  "base_sha256": "48ad11d4ec312224371f5d0a6e5d4371b39af9ca30adc820940843a973a1f93a",
+  "overlay_count": 11,
+  "changed_overlay": [
+    [
+      "0x19010000",
+      0,
+      "XiaoMi Xring_o3 Q18 PHONE"
+    ]
+  ],
+  "proxy_delta": {
+    "/sensorhub/sensordriver/amg_flip/amg_flip1": [
+      "preset"
+    ]
+  },
+  "added_preset": 4,
+  "profile_differences": [
+    "model",
+    "compatible",
+    "panels",
+    "touch"
+  ],
+  "subtrees": {
+    "/cpus": {
+      "nodes": 36,
+      "delta": {}
+    },
+    "/psci": {
+      "nodes": 15,
+      "delta": {}
+    },
+    "/timer": {
+      "nodes": 1,
+      "delta": {}
+    },
+    "/reserved-memory": {
+      "nodes": 45,
+      "delta": {}
+    },
+    "/soc/interrupt-controller@DDC00000": {
+      "nodes": 2,
+      "delta": {}
+    },
+    "/soc/dwc_ufs@CC340000": {
+      "nodes": 1,
+      "delta": {
+        "/soc/dwc_ufs@CC340000": [
+          "pinctrl-0",
+          "pinctrl-1",
+          "pinctrl-names"
+        ]
+      }
+    },
+    "/soc/xr_usb@CC2B0000": {
+      "nodes": 2,
+      "delta": {
+        "/soc/xr_usb@CC2B0000": [
+          "en-u1u2-at-5g",
+          "ssusb_redriver",
+          "u3-eye-param-host"
+        ]
+      }
+    },
+    "/soc/xr_usb@CC2B0000/dwc3@CC500000": {
+      "nodes": 1,
+      "delta": {}
+    },
+    "/soc/gpu@D2000000": {
+      "nodes": 2,
+      "delta": {}
+    },
+    "/soc/dpu@D0000000": {
+      "nodes": 1,
+      "delta": {
+        "/soc/dpu@D0000000": [
+          "components"
+        ]
+      }
+    }
+  },
+  "changed_paths": 3147,
+  "input_sha256": {
+    "pad": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562",
+    "fold": "6ed5808b5daca4ab98b01260f70f3778e0852ac5fcf9b98e66972425f8b284a0",
+    "proxy": "f96fe726603f73830b4a63a225757b0bcb30647264acf5b687e3f35a31ed5234"
+  },
+  "partitions": {
+    "dtbo": {
+      "zip_offset": 36986298,
+      "compressed_bytes": 208085,
+      "sha256": "59e602f7ecf9f7f35b3c7175400613693436f7c0521432149024f0afdced8739",
+      "operations": 12
+    },
+    "vendor_boot": {
+      "zip_offset": 10312347468,
+      "compressed_bytes": 52673822,
+      "sha256": "6207acd8129b667b5c32db7a919c4a64fa20999b3c8fefb0dac3107d58782750",
+      "operations": 98
+    }
+  },
+  "metadata_sha256": "d46ef62314cf98249ba1cccfe419d2c164778e9a843847f86a07604bcec3fdf6",
+  "selected": {
+    "index": 6,
+    "id": "0x19010000",
+    "model": "XiaoMi Xring_o3 Q18 PHONE",
+    "sha256": "6eea4e252e610a3157afdd382192fb7dffe314a6f96dd07fc18ef5aa86208136"
+  },
+  "wiring": {
+    "pad": {
+      "pinctrl-0": [
+        "/soc/pinctrl@0/pinctrl-configs@0/gpio_066_init"
+      ],
+      "pinctrl-1": [
+        "/soc/pinctrl@0/pinctrl-configs@0/gpio_066_default"
+      ],
+      "pinctrl-names": [
+        "init",
+        "default"
+      ],
+      "en-u1u2-at-5g": true,
+      "ssusb_redriver": [
+        "/soc/i2c@DEA30000/whs3844_i2c@12"
+      ],
+      "components": [
+        "/soc/cmdlist",
+        "/soc/writeback",
+        "/soc/writeback1",
+        "/soc/dsi_display0",
+        "/soc/displayport@CC100000"
+      ]
+    },
+    "fold": {
+      "pinctrl-0": null,
+      "pinctrl-1": null,
+      "pinctrl-names": null,
+      "en-u1u2-at-5g": null,
+      "ssusb_redriver": null,
+      "components": [
+        "/soc/cmdlist",
+        "/soc/writeback",
+        "/soc/writeback1",
+        "/soc/displayport@CC100000",
+        "/soc/dsi_display0",
+        "/soc/dsi_display1"
+      ]
+    }
+  },
+  "usb_tuning_differs": true
+}
