@@ -1,0 +1,29 @@
+{
+  "UniXNU/UniXNU": {
+    "revision": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+    "git_blobs": {
+      "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/window-memory-excluded-ranges.patch": "9c62e90d503f183e67b7613509344add97c3445a",
+      "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/window-outside-memory-adoption.patch": "4839d70767387f2bf211ef26ea28ca0f34d2e0ba",
+      "profiles/os/macos-27.3-26C5035r/patches/xnu/series": "5427a9199590807bc830ad7b5aa5047bade769be",
+      "profiles/os/macos-27.3-26C5035r/profile.toml": "9fd2f063654170dd4654e814e6c825e373941175",
+      "scripts/unixnu/devicetree.py": "5ce331796d3b0eb1cf859ba86bec005b4d8ca13a"
+    }
+  },
+  "UniXNU/DarwinBoot": {
+    "revision": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+    "git_blobs": {
+      "DarwinBootPkg/Driver/DarwinBoot.c": "7cee41fb439d14a3fcd8bfacfd1725aab8d0d812",
+      "DarwinBootPkg/Driver/MemoryWindow.h": "160d7fd2b77a52a2e1324d9bec0241f9c1e657e7",
+      "DarwinBootPkg/Driver/WindowSize.h": "7e722e333f83acf1e9c2ebcc0648f2dea81c718c"
+    }
+  },
+  "apple-oss-distributions/xnu": {
+    "revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+    "git_blobs": {
+      "pexpert/pexpert/device_tree.h": "b35d4d15c21404c00b52ba6691ab13e7c989c3eb",
+      "pexpert/pexpert/arm64/boot.h": "61cd9e7936c62b31f45e07b677c82c7fb76d89aa",
+      "osfmk/arm/arm_init.c": "6690846b06c4fa47da78b2557a9fe41b76200bb5",
+      "osfmk/arm64/arm_vm_init.c": "756af52163a57a83ff61ec1097512eed98e6b660"
+    }
+  }
+}

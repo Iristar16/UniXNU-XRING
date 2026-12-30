@@ -1,0 +1,66 @@
+{
+  "stage": "2J",
+  "python": "3.11.9",
+  "host": "Windows x64",
+  "checks": [
+    {
+      "command": "python -B stages/2j/review.py",
+      "exit": 0
+    },
+    {
+      "command": "python -B stages/2j/test_memory.py -v",
+      "exit": 0,
+      "passed": 14,
+      "cases": [
+        "test_archive_and_boards",
+        "test_virtual_record",
+        "test_wrong_origin",
+        "test_full_scale_independent_scan",
+        "test_invalid_ranges",
+        "test_page_class_oracle",
+        "test_small_domain_oracle",
+        "test_sort_and_adjacent",
+        "test_dynamic_request",
+        "test_head_and_limits",
+        "test_hole_and_false_merging",
+        "test_missing_or_wrong_evidence",
+        "test_mmio_and_fixed",
+        "test_partial_page_and_slots"
+      ]
+    },
+    {
+      "command": "python -B stages/2i/test_plan.py",
+      "exit": 0,
+      "passed": 20
+    },
+    {
+      "command": "python -B stages/2h/test_pages.py",
+      "exit": 0,
+      "passed": 12
+    },
+    {
+      "command": "python -B -m unittest",
+      "exit": 0,
+      "passed": 14
+    },
+    {
+      "command": "python -B stages/review.py",
+      "exit": 0,
+      "passed": 23
+    }
+  ],
+  "prior_failure": {
+    "test": "Window.test_mmio_and_fixed",
+    "exit": 1,
+    "expected": "ownership collision",
+    "observed": "overlap",
+    "correction": "Expect the earlier fixed-range overlap check. No change to rejection logic.",
+    "isolated_retry_exit": 0
+  },
+  "small_domain_bound_cases": 2295,
+  "full_scale_pairs": 8778,
+  "page_masks": 256,
+  "scope": "synthetic arithmetic, static sample summaries and historical virtual snapshot only",
+  "hardware_tested": [],
+  "handoff_allowed": false
+}

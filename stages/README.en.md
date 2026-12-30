@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2I
+# UniXNU-XRING · Experiment index for 2B–2J
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2J · Disjoint memory and ADT](2j/README.en.md)**　Both static samples total 8 GiB over a 65.5 GiB span. Actual memory ownership is unknown.
 
 **[2I · Modules and board selection](2i/README.en.md)**　Four offline plans cover Q81A and Q18. The current ADT generator rejects the three static RAM ranges as direct input.
 

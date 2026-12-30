@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2I 实验索引
+# UniXNU-XRING · 2B–2J 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2J · 多段内存与 ADT](2j/README.md)**　两板静态 RAM 合计各为 8 GiB，首尾跨度为 65.5 GiB。实际内存归属未知。
 
 **[2I · 模块依赖与板级选择](2i/README.md)**　四份离线配置覆盖 Q81A 与 Q18。两板静态 RAM 均有三段，无法直接作为当前 ADT 生成器的内存输入。
 

@@ -72,6 +72,14 @@
       "evidence": ["2i/upstream.json", "2i/plans.json", "2i/checks.json"],
       "scope": "offline module dependencies, board bindings and interface checks",
       "result": "Four plans across two boards. Three static RAM ranges fail the single-range ADT input condition."
+    },
+    {
+      "id": "2J",
+      "uses": ["2D", "2F", "2G", "2I"],
+      "code": "2j/review.py",
+      "evidence": ["2j/sources.json", "2j/results.json", "2j/checks.json"],
+      "scope": "offline interval arithmetic and conditional source constraints",
+      "result": "The selected main and lower windows cannot cover all 8 GiB in either static sample. Usable memory unknown."
     }
   ]
 }

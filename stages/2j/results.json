@@ -1,0 +1,109 @@
+{
+  "static": {
+    "Q18": {
+      "source": "static-ota",
+      "sample": "6ed5808b5daca4ab98b01260f70f3778e0852ac5fcf9b98e66972425f8b284a0",
+      "geometry": {
+        "raw_ranges": 3,
+        "continuous": false,
+        "total_bytes": 8589934592,
+        "span_bytes": 70330089472,
+        "gap_bytes": [
+          1610612736,
+          60129542144
+        ],
+        "false_inclusion_bytes": 1610612736,
+        "omitted_bytes": 1610612736
+      },
+      "raw_coverage_upper_bound": 6979321856,
+      "minimum_raw_shortfall": 1610612736,
+      "fixed_intervals": 30,
+      "fixed_bytes": 792920064,
+      "pending_requests": 7,
+      "requested_bytes": 412745728,
+      "placeholders": 1,
+      "disabled": 6,
+      "runtime_ownership": null,
+      "usable_bytes": null,
+      "handoff_allowed": false
+    },
+    "Q81A": {
+      "source": "static-ota",
+      "sample": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562",
+      "geometry": {
+        "raw_ranges": 3,
+        "continuous": false,
+        "total_bytes": 8589934592,
+        "span_bytes": 70330089472,
+        "gap_bytes": [
+          1610612736,
+          60129542144
+        ],
+        "false_inclusion_bytes": 1610612736,
+        "omitted_bytes": 1610612736
+      },
+      "raw_coverage_upper_bound": 6979321856,
+      "minimum_raw_shortfall": 1610612736,
+      "fixed_intervals": 30,
+      "fixed_bytes": 792920064,
+      "pending_requests": 7,
+      "requested_bytes": 412745728,
+      "placeholders": 1,
+      "disabled": 6,
+      "runtime_ownership": null,
+      "usable_bytes": null,
+      "handoff_allowed": false
+    }
+  },
+  "virtual": {
+    "source": "QEMU-2F-before-console",
+    "descriptors": 63,
+    "mmio_descriptors": 2,
+    "non_mmio": {
+      "raw_ranges": 61,
+      "continuous": true,
+      "total_bytes": 536870912,
+      "span_bytes": 536870912,
+      "gap_bytes": [],
+      "false_inclusion_bytes": 0,
+      "omitted_bytes": 0
+    },
+    "type7_attr8": {
+      "raw_ranges": 6,
+      "continuous": false,
+      "total_bytes": 494407680,
+      "span_bytes": 536862720,
+      "gap_bytes": [
+        131072,
+        147456,
+        8982528,
+        33165312,
+        28672
+      ],
+      "false_inclusion_bytes": 42455040,
+      "omitted_bytes": 42455040
+    },
+    "whole_type7_attr8_bytes": {
+      "4096": 494407680,
+      "16384": 494354432
+    },
+    "ownership": null,
+    "handoff_allowed": false
+  },
+  "synthetic": {
+    "single": {
+      "whole_owned_bytes": 268435456,
+      "excluded_bytes": 0,
+      "exclusion_runs": 0,
+      "handoff_allowed": false
+    },
+    "split": {
+      "whole_owned_bytes": 234881024,
+      "excluded_bytes": 33554432,
+      "exclusion_runs": 1,
+      "handoff_allowed": false
+    }
+  },
+  "hardware_tested": [],
+  "boot_artifacts_generated": false
+}

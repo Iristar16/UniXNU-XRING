@@ -2,6 +2,8 @@
 
 **简体中文** · [English](README.en.md)
 
+**[2J · 多段内存与 ADT](stages/2j/README.md)**　两板静态 RAM 合计各为 8 GiB，首尾跨度为 65.5 GiB。实际内存归属未知。
+
 **[2I · 模块依赖与板级选择](stages/2i/README.md)**　四份离线配置覆盖 Q81A 与 Q18。两板静态 RAM 均有三段，无法直接作为当前 ADT 生成器的内存输入。
 
 **[2H · ARM64 内核页配置](stages/2h/README.md)**　所选 UniXNU 分支分别得到 16 / 16 和 4 / 4 KiB 硬件页与 VM 页组合。O3 支持情况仍未知。
@@ -14,7 +16,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 
 ## 当前结论
 
-**[阶段 2B–2I · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
+**[阶段 2B–2J · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
 
 **第二阶段 A · ARM64 UEFI 诊断程序已在 QEMU 中运行并返回固件菜单。** 5 个模拟场景、5 项 Zig 测试通过。Q81A 数据来自嵌入的原厂设备树样本。没有在真机上验证启动、Recovery、桌面或外设。仓库没有刷机包，请勿把中间文件写入设备。
 
