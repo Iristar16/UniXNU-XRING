@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
+**[2H · ARM64 kernel page configuration](2h/README.en.md)**　The selected UniXNU branches give 16 / 16 and 4 / 4 KiB hardware / VM pairs. O3 support remains unknown.
+
 **Research question**　Which early platform checks can the Pad 9 Pro Max and Xiaomi 18 Fold share? Both stock firmware samples describe the same CPU, PSCI, timer, GIC and memory configuration. Board selection, peripheral wiring and memory ownership require separate verification. We have run neither physical O3 hardware nor macOS.
 
 Run `python -B stages/review.py` from the repository root. It needs only the Python 3.11 standard library and works offline without firmware. It checks relationships among public evidence, the 2E diagnostic sequence and 4 negative log cases, then runs 10 test groups for 2F and 13 for 2G. It skips Zig recompilation, OTA extraction and QEMU startup. In this mode firmware identity checks compare only archived digests. To reconstruct actual files, see the [reproduction steps](reproduce.en.md).

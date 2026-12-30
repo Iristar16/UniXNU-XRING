@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English**
 
+**[2H · ARM64 kernel page configuration](stages/2h/README.en.md)**　The selected UniXNU branches give 16 / 16 and 4 / 4 KiB hardware / VM pairs. O3 support remains unknown.
+
 **Xiaomi Pad 9 Pro Max · XRING O3 · Q81A · Feasibility of a native macOS port**
 
 Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnostic runs under QEMU/EDK II. No device boot, UniXNU handoff or macOS result has been demonstrated.

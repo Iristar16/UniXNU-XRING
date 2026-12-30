@@ -56,6 +56,14 @@
       "evidence": ["evidence/geometry.json", "evidence/tests.json"],
       "scope": "offline arithmetic",
       "result": "All active fixed O3 reservations align at 16 KiB. Actual O3 translation granules unknown."
+    },
+    {
+      "id": "2H",
+      "uses": ["2G"],
+      "code": "2h/pages.py",
+      "evidence": ["2h/sources.json", "2h/matrix.json", "2h/checks.json"],
+      "scope": "conditional source rules and isolated preprocessing",
+      "result": "Native branches agree at 4/4 and 16/16 KiB. No O3 runtime evidence."
     }
   ]
 }

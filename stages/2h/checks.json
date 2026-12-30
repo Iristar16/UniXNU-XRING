@@ -1,0 +1,32 @@
+{
+  "stage": "2H",
+  "scope": "offline model and preprocessing of selected public text",
+  "host": "Windows x64",
+  "python": "3.11.9",
+  "zig": "0.14.1",
+  "sources_checked": {"UniXNU": 19, "XNU": 5},
+  "checks": [
+    {"command": "python -B stages/2h/pages.py", "exit": 0, "rows": 4},
+    {"command": "python -B stages/2h/test_pages.py -v", "exit": 0, "passed": 12},
+    {"command": "python -B -m unittest", "exit": 0, "passed": 14},
+    {"command": "python -B stages/review.py", "exit": 0, "passed": 23, "rejected_log_mutations": 4},
+    {"command": "python -B stages/2h/probe.py ZIG_EXECUTABLE UNIXNU_SOURCE XNU_SOURCE", "exit": 0}
+  ],
+  "preprocessing": [
+    {"mode": "n", "context": "C", "shift": 12, "tg_bytes": [4096, 4096], "vm": "PAGE_SHIFT_CONST", "exit": 0},
+    {"mode": "n", "context": "assembly macros", "shift": 12, "tg_bytes": [4096, 4096], "exit": 0},
+    {"mode": "y", "context": "C", "shift": 14, "tg_bytes": [16384, 16384], "vm": "14", "exit": 0},
+    {"mode": "y", "context": "assembly macros", "shift": 14, "tg_bytes": [16384, 16384], "exit": 0},
+    {"control": "internal macro defined as zero", "shift": 14, "tg_bytes": [4096, 4096], "consistent": false, "exit": 0},
+    {"control": "mixed without parameterized pmap", "exit": 1},
+    {"control": "mixed with parameterized pmap", "exit": 0},
+    {"control": "mixed with parameterized pmap and kernel protect", "exit": 1}
+  ],
+  "prior_failures": [
+    {"step": "stdin tool check", "exit": 1, "resolution": "temporary file worked, cause unresolved"},
+    {"step": "initial parser", "exit": 1, "resolution": "strip indentation and check all assignments"}
+  ],
+  "full_build": false,
+  "physical_devices_tested": [],
+  "macos_booted": false
+}

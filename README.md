@@ -2,6 +2,8 @@
 
 **简体中文** · [English](README.en.md)
 
+**[2H · ARM64 内核页配置](stages/2h/README.md)**　所选 UniXNU 分支分别得到 16 / 16 和 4 / 4 KiB 硬件页与 VM 页组合。O3 支持情况仍未知。
+
 **小米 Pad 9 Pro Max · 玄戒 O3 · Q81A · 原生 macOS 移植可行性研究**
 
 Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnostic runs under QEMU/EDK II. No device boot, UniXNU handoff or macOS result has been demonstrated.

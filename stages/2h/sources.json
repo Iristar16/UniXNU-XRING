@@ -1,0 +1,36 @@
+{
+  "UniXNU/UniXNU": {
+    "revision": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+    "sha256_lf": {
+      "docs/porting/arm64e.md": "f0bef747422720ebfa9763d51ef98d67828d1d3cfab594fccaf2a84a39083d7e",
+      "examples/device/board.toml": "24f3297e17ae30aa36bf55e16507c5edaa44ebbbe57b3a2b2ff9d98099b53302",
+      "examples/device/configs/example_4k_defconfig": "57abef91c0fe42c66b69a1f29acf9d8f7e915edc8a27c55d235481607cd64ffc",
+      "examples/device/configs/example_defconfig": "2fc4c6f1f4aca134b68480fdeb4a57815cb623a5149d5958572cb1a35722658c",
+      "examples/device/scripts/package.sh": "3b49935c769353aaf96c3b5ccd1109b5959125deae80f77e0759d8ced76c13d6",
+      "patches/xnu-12377/arm64-bcm2837-16k-option.patch": "d6ab791cd08ecdb320fd5ed2b6aef235dabe73fdbb8d24f5705da751f4bb28f9",
+      "patches/xnu-12377/bcm2837-machine-config.patch": "aee609b3a399a34aecd1fdff8a96622ab520b531bc981a9bd8e1f45c458e3adf",
+      "patches/xnu-12377/native-4k-user-abi.patch": "878c05a48cf1d1579e87630897fbb74814f9aef1e6974ba16879f171c147ec59",
+      "profiles/arch/arm64e/patches/xnu/series": "c891a476d8b18697dd915b9583b941720f87d7fb48165ec7d4713f951db1402c",
+      "profiles/arch/arm64e/profile.toml": "32407d50a9d202e80783ac6bb78cb33a37379688fce916fe07e4d063691e7ef8",
+      "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-droidvm-k27-parity.patch": "6f1cd7711aefa6afec92650c3e84199df1f1018ac5ea5c6c1dd8549812fc528c",
+      "profiles/os/macos-27.3-26C5035r/patches/xnu/series": "47372e2d471b4a05de9bc248b59f354692a7f41795aba1b2ddf7d961c6496b0e",
+      "profiles/os/macos-27.3-26C5035r/profile.toml": "6b1c6b053d768fb5a7d992f713fe115195f7d6cc4eb6bb922802fe423bfbbe80",
+      "scripts/build-xnu-4k-baseline.sh": "22330b49e5c9e5d36f22a5779bc5a19ec177b2796fba56d373863b43e409765e",
+      "scripts/unixnu/cli.py": "4520c14b94137ef637a9178468f950d6ed079ebcc903e7f9dee79c957ff07a0b",
+      "scripts/unixnu/config.py": "63ae3037d5bc38b491ee9eec278c9d8f932476b7a17ad52a74bbc1f9bdc94c7a",
+      "scripts/unixnu/kernel.py": "4c961b98e8afa67f88bf55f231924902db606240b28042f15de573bd16f9323c",
+      "scripts/unixnu/patches.py": "e6c768618a784c7e7ce36c710afcd83b4d35e8b19c252e830ac0085b0b55d6b2",
+      "scripts/unixnu/profiles.py": "76629cd86a26e199d38a6b982bda42bee80229bca5992484128adb2f85c3f028"
+    }
+  },
+  "apple-oss-distributions/xnu": {
+    "revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+    "sha256_lf": {
+      "makedefs/MakeInc.def": "36f6f4ed246da4d26bb4ffb6935de6160a276561c87a7cb8e19aaacc494eb29f",
+      "osfmk/arm/arm_init.c": "14006b33b9b508d3579010ec2d3427c3d9255b8d59917cfa8b7826d3b71c60c0",
+      "osfmk/arm64/proc_reg.h": "fcbead4162ad09d0f51be9ce88e5f2d6d89e89e58934975ee1aa23e506485055",
+      "osfmk/mach/arm/vm_param.h": "26187787a868e33b75c2a5e5e289166ccf442589eac163f7d3e18954bfcf5d36",
+      "pexpert/pexpert/arm64/board_config.h": "147ea1c2e2e23b7844dcebe3ae099f1443505997acb8063da309827b2fb299be"
+    }
+  }
+}

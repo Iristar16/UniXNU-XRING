@@ -1,0 +1,56 @@
+{
+  "scope": "single fixed kernel granule and advertised kernel VM page",
+  "revisions": {
+    "UniXNU/UniXNU": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+    "apple-oss-distributions/xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+  },
+  "geometry_sha256": "5b7ae0ed0414bd566ad4f14f923b95cc1ab7bcd66b3225f31f8ba824671dfcf9",
+  "boards": {
+    "Q81A": "f5894fa7ebdbe5e6974165e42caa1ebfa0460e43ce169094a1fa0fb0fbe6f562",
+    "Q18": "6ed5808b5daca4ab98b01260f70f3778e0852ac5fcf9b98e66972425f8b284a0"
+  },
+  "hardware_tested": [],
+  "handoff_allowed": false,
+  "rows": [
+    {
+      "hw": 4096,
+      "vm": 4096,
+      "units": 1,
+      "base_at_1GiB": true,
+      "base_above_1GiB": false,
+      "base_unknown_memory": null,
+      "native": true,
+      "O3": null
+    },
+    {
+      "hw": 4096,
+      "vm": 16384,
+      "units": 4,
+      "base_at_1GiB": false,
+      "base_above_1GiB": true,
+      "base_unknown_memory": null,
+      "native": false,
+      "O3": null
+    },
+    {
+      "hw": 16384,
+      "vm": 4096,
+      "units": null,
+      "base_at_1GiB": false,
+      "base_above_1GiB": false,
+      "base_unknown_memory": false,
+      "native": false,
+      "O3": false
+    },
+    {
+      "hw": 16384,
+      "vm": 16384,
+      "units": 1,
+      "base_at_1GiB": true,
+      "base_above_1GiB": true,
+      "base_unknown_memory": true,
+      "native": true,
+      "O3": null
+    }
+  ]
+}
