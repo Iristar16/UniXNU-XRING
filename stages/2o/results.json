@@ -1,0 +1,12 @@
+{
+  "aarch64-linux-gnu": {
+    "bytes": 1064,
+    "file": "ELF 64-bit LSB relocatable, ARM aarch64, version 1 (SYSV), not stripped",
+    "kind": "aarch64-elf-relocatable"
+  },
+  "arm64-apple-macos11": {
+    "bytes": 536,
+    "file": "Mach-O 64-bit arm64 object, flags:<|SUBSECTIONS_VIA_SYMBOLS>",
+    "kind": "arm64-mach-o-relocatable"
+  }
+}

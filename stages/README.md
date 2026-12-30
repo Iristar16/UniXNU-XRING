@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2N 实验索引
+# UniXNU-XRING · 2B–2O 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2O · 通用对象格式与工具链准备](2o/README.md)**　现有通用 Clang 可生成 Mach-O 可重定位对象；完整 UniXNU 专用工具链未安装，安全隔离与峰值资源仍待验证。
 
 **[2N · 公开板型与内存容量证据](2n/README.md)**　公开源码与此前静态样本均合计8 GiB，官方RAM SKU及真机运行时仍未知。
 

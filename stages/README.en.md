@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2N
+# UniXNU-XRING · Experiment index for 2B–2O
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2O · Ordinary object-format and toolchain readiness](2o/README.en.md)**　Stock Clang emits Mach-O relocatable objects; the full UniXNU-specific toolchain is not installed, and isolated setup and peak resource needs remain unverified.
 
 **[2N · Public board and memory-capacity evidence](2n/README.en.md)**　Public source and prior static samples each total 8 GiB; official RAM SKUs and target runtime remain unknown.
 
