@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2M 实验索引
+# UniXNU-XRING · 2B–2N 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2N · 公开板型与内存容量证据](2n/README.md)**　公开源码与此前静态样本均合计8 GiB，官方RAM SKU及真机运行时仍未知。
 
 **[2M · 实际配置文本生成](2m/README.md)**　原始 doconf 已生成通用模板选项；O3 目标配置及运行时仍未知。
 

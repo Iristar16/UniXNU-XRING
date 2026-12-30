@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2M
+# UniXNU-XRING · Experiment index for 2B–2N
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2N · Public board and memory-capacity evidence](2n/README.en.md)**　Public source and prior static samples each total 8 GiB; official RAM SKUs and target runtime remain unknown.
 
 **[2M · Actual config-text generation](2m/README.en.md)**　Original doconf emitted the public template options; actual O3 configuration and runtime remain unknown.
 

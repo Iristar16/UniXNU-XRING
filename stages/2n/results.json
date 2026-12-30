@@ -1,0 +1,94 @@
+{
+  "address_values_exported": false,
+  "handoff_allowed": false,
+  "hardware_accessed": false,
+  "official_branch_groups_retail_names": [
+    "Xiaomi 18 Fold",
+    "Xiaomi Pad 9 Pro Max"
+  ],
+  "official_product_listing": {
+    "accessible_page_ram_options": null,
+    "interactive_render_available": false,
+    "interpretation": "Product identity and specification link confirmed; multiple-price flag does not establish distinct RAM capacities. Dynamic details were unavailable; no access-control bypass attempted.",
+    "official_product_listing_id": "25324",
+    "official_product_name": "Xiaomi Pad 9 Pro Max",
+    "product_page_http": 200,
+    "product_url": "https://www.mi.com/shop/buy?product_id=25324",
+    "public_frontend_detail_request_http": 406,
+    "public_product_info_multi_price": true,
+    "regulatory_model_mapping": null,
+    "shop_search_url": "https://www.mi.com/shop/search?keyword=%E5%B0%8F%E7%B1%B3%E5%B9%B3%E6%9D%BF9%20Pro%20Max",
+    "specification_page_http": 200,
+    "specification_url": "https://www.mi.com/prod/xiaomi-pad-9-pro-max/specs",
+    "verified_ram_skus": null
+  },
+  "prior_reserved_node_count": 44,
+  "prior_static_ota_snapshots": {
+    "Q18": {
+      "handoff_allowed": false,
+      "region_count": 3,
+      "runtime_ownership": null,
+      "runtime_usable_bytes": null,
+      "scope": "static OTA sample",
+      "total_bytes": 8589934592
+    },
+    "Q81A": {
+      "handoff_allowed": false,
+      "region_count": 3,
+      "runtime_ownership": null,
+      "runtime_usable_bytes": null,
+      "scope": "static OTA sample",
+      "total_bytes": 8589934592
+    }
+  },
+  "public_board_markers": {
+    "Q18": {
+      "public_board_kind": "phone",
+      "public_touch_codename": "lhasa"
+    },
+    "Q81A": {
+      "public_board_kind": "pad",
+      "public_touch_codename": "yingtian"
+    }
+  },
+  "public_common_source_memory": {
+    "address_cell_count": 2,
+    "region_count": 3,
+    "size_cell_count": 2,
+    "total_bytes": 8589934592
+  },
+  "public_ddr_info_node_is_not_a_verified_sku_list": true,
+  "schema": "unixnu-xring-capacity-evidence-v1",
+  "scope": "public board-family and aggregate static memory evidence only",
+  "specific_unit_board_binding": null,
+  "synthetic_examples": {
+    "equal_sum_different_region_count": [
+      {
+        "region_count": 1,
+        "total_gib": 8
+      },
+      {
+        "region_count": 3,
+        "total_gib": 8
+      }
+    ],
+    "equal_visible_different_nominal": [
+      {
+        "illustrative_visible_gib": 6,
+        "nominal_gib": 8,
+        "not_counted_gib": 2,
+        "same_hypothetical_static_description_gib": 8
+      },
+      {
+        "illustrative_visible_gib": 6,
+        "nominal_gib": 16,
+        "not_counted_gib": 10,
+        "same_hypothetical_static_description_gib": 8
+      }
+    ],
+    "scope": "invented arithmetic, not product evidence"
+  },
+  "target_runtime_ram_map": null,
+  "target_runtime_usable_bytes": null,
+  "verified_nominal_ram_skus": null
+}

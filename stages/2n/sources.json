@@ -1,0 +1,90 @@
+{
+  "schema": "unixnu-xring-capacity-evidence-v1",
+  "public_source_inputs": {
+    "branch-readme.md": {
+      "repository": "MiCode/Xiaomi_Kernel_OpenSource",
+      "revision": "f5a2b56a8734c73bbf1b0992445f05997643a923",
+      "path": "README.md",
+      "git_blob": "c9ffbe5c310ccc7fdb3f4b51855633610896a21d",
+      "sha256": "d509a60c09441d36ffb6e9c47bbc97e0e9badf4761edb86fe5b09ee2db55348b"
+    },
+    "dtbo.layout": {
+      "repository": "MiCode/Xiaomi_Kernel_OpenSource",
+      "revision": "b0fd01e5735d1c276e360a7b68480d9f4309d43c",
+      "path": "xring-dts/xring_o3/dtbo.layout",
+      "git_blob": "7aa5eaf3127e8cbeda9e7754ec190f2bfde51366",
+      "sha256": "41ecbe479b11841ef5b1c099c16757f7bb7e79229bb5dc8265979c92820da539"
+    },
+    "q81a-pad.dtsi": {
+      "repository": "MiCode/Xiaomi_Kernel_OpenSource",
+      "revision": "b0fd01e5735d1c276e360a7b68480d9f4309d43c",
+      "path": "xring-dts/xring_o3/overlay/product/pad/pad_q81a/xring_o3_q81a_pad.dtsi",
+      "git_blob": "10de1824af05fb65c994266a7d1b31a28051a09e",
+      "sha256": "3551eee9dc60624acfc44b7eb036b13c6c734404157bfb748f6399eb0483ce3a"
+    },
+    "q81a-overlay.dtso": {
+      "repository": "MiCode/Xiaomi_Kernel_OpenSource",
+      "revision": "b0fd01e5735d1c276e360a7b68480d9f4309d43c",
+      "path": "xring-dts/xring_o3/overlay/product/pad/pad_q81a/xring_o3_q81a_pad_overlay.dtso",
+      "git_blob": "29ed96ecc458eec2e82574aa4f1fc0346652a9bc",
+      "sha256": "dd15f0caf2ba717351acd0d391932391aca0556fe57f7cfdc60f70e3582e4d72"
+    },
+    "q18-phone.dtsi": {
+      "repository": "MiCode/Xiaomi_Kernel_OpenSource",
+      "revision": "b0fd01e5735d1c276e360a7b68480d9f4309d43c",
+      "path": "xring-dts/xring_o3/overlay/product/phone/phone_q18/xring_o3_q18_phone.dtsi",
+      "git_blob": "caa55d2cd6f8327667eb06e05fd11685a19ea98d",
+      "sha256": "c4107c0ca7681631cef564be29dbd7c926ad07f0f9dcf768d75c6619baae1ba0"
+    },
+    "q18-overlay.dtso": {
+      "repository": "MiCode/Xiaomi_Kernel_OpenSource",
+      "revision": "b0fd01e5735d1c276e360a7b68480d9f4309d43c",
+      "path": "xring-dts/xring_o3/overlay/product/phone/phone_q18/xring_o3_q18_phone_overlay.dtso",
+      "git_blob": "836192ed1c355d75578458818aa5785c93dbeddb",
+      "sha256": "09afa1c678c866a4e91df142fbeb523688d0fcd3c8825d2ae75a3f5310ddb8bb"
+    },
+    "xring-o3-basic.dts": {
+      "repository": "MiCode/Xiaomi_Kernel_OpenSource",
+      "revision": "b0fd01e5735d1c276e360a7b68480d9f4309d43c",
+      "path": "xring-dts/xring_o3/soc/xring_o3_basic.dts",
+      "git_blob": "2318e0cbfb58dbe0d6cdaaa1e2c704078074a459",
+      "sha256": "aaacbce22b07277f8c98f1c6f4014df14cb69a7eb6c1d2878e1140efb8a73507"
+    },
+    "ddr-info.dtsi": {
+      "repository": "MiCode/Xiaomi_Kernel_OpenSource",
+      "revision": "b0fd01e5735d1c276e360a7b68480d9f4309d43c",
+      "path": "xring-dts/xring_o3/soc/xring_o3_ddr_info.dtsi",
+      "git_blob": "cdf0f524ac5012b49d44767634035dd03c23ccc1",
+      "sha256": "4c1e3db84205edafaeec0743e5120924bcd8d20524115d53945204963ab56b39"
+    }
+  },
+  "prior_project": {
+    "revision": "cb20fd072cecc629aa7758e49a15dd4f5a16e706",
+    "required_sha256": {
+      "stages/2j/results.json": "98502f90ee9b60fbd4dafc9be2eae0f675588bed544a5246aae4df724db08388",
+      "stages/evidence/common.json": "5f304535ccddc6325a73a39a0a572a8e0dd93a7f0596a05b84422f299a25e57b"
+    }
+  },
+  "web_observation": {
+    "official_product_name": "Xiaomi Pad 9 Pro Max",
+    "official_product_listing_id": "25324",
+    "shop_search_url": "https://www.mi.com/shop/search?keyword=%E5%B0%8F%E7%B1%B3%E5%B9%B3%E6%9D%BF9%20Pro%20Max",
+    "product_url": "https://www.mi.com/shop/buy?product_id=25324",
+    "specification_url": "https://www.mi.com/prod/xiaomi-pad-9-pro-max/specs",
+    "product_page_http": 200,
+    "specification_page_http": 200,
+    "public_product_info_multi_price": true,
+    "accessible_page_ram_options": null,
+    "public_frontend_detail_request_http": 406,
+    "interactive_render_available": false,
+    "verified_ram_skus": null,
+    "regulatory_model_mapping": null,
+    "interpretation": "Product identity and specification link confirmed; multiple-price flag does not establish distinct RAM capacities. Dynamic details were unavailable; no access-control bypass attempted."
+  },
+  "reference_docs": {
+    "linux_memtotal": "https://github.com/torvalds/linux/blob/v6.18/Documentation/filesystems/proc.rst#L1101-L1103",
+    "linux_runtime_dt": "https://github.com/torvalds/linux/blob/v6.18/Documentation/devicetree/usage-model.rst#L183-L214",
+    "devicetree_memory": "https://github.com/devicetree-org/devicetree-specification/blob/v0.4/source/chapter3-devicenodes.rst#L119-L157",
+    "devicetree_reservations": "https://github.com/devicetree-org/devicetree-specification/blob/v0.4/source/chapter3-devicenodes.rst#L264-L276"
+  }
+}

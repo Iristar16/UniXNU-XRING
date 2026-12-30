@@ -1,0 +1,25 @@
+{
+  "scope": "public fixed-source and aggregate evidence, no device access",
+  "public_source_verified_count": 8,
+  "prior_public_files_verified_count": 2,
+  "official_product_page_http": 200,
+  "official_specification_page_http": 200,
+  "public_frontend_detail_request_http": 406,
+  "verified_ram_skus": null,
+  "aggregate_experiment_exit": 0,
+  "rerun_byte_identical": true,
+  "new_offline_tests": {
+    "count": 13,
+    "exit_code": 0
+  },
+  "prior_offline_tests": {
+    "count": 114,
+    "exit_code": 0
+  },
+  "prior_evidence_index_exit": 0,
+  "raw_addresses_exported": false,
+  "raw_third_party_inputs_in_repository": false,
+  "device_accessed": false,
+  "target_runtime_map_generated": false,
+  "handoff_allowed": false
+}

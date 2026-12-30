@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English**
 
+**[2N · Public board and memory-capacity evidence](stages/2n/README.en.md)**　Public source and prior static samples each total 8 GiB; official RAM SKUs and target runtime remain unknown.
+
 **[2M · Actual config-text generation](stages/2m/README.en.md)**　Original doconf emitted the public template options; actual O3 configuration and runtime remain unknown.
 
 **[2L · Early mapping reachability](stages/2l/README.en.md)**　The template selects regular ARM64 files. Actual guard execution remains unknown.
@@ -22,7 +24,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 
 ## Current findings
 
-**[Stages 2B–2M · Research index and review](stages/README.en.md)** We compared independent firmware samples from the Pad 9 Pro Max and Xiaomi 18 Fold, ran read-only diagnostics, modeled memory handoff and analyzed page granularity. Live observations in QEMU describe a generic ARM64 VM. Both boards are represented by static samples only. Neither has boot evidence from physical hardware. [Offline checks](stages/review.py) · [Stage relationships and evidence](stages/index.json)
+**[Stages 2B–2N · Research index and review](stages/README.en.md)** We compared independent firmware samples from the Pad 9 Pro Max and Xiaomi 18 Fold, ran read-only diagnostics, modeled memory handoff and analyzed page granularity. Live observations in QEMU describe a generic ARM64 VM. Both boards are represented by static samples only. Neither has boot evidence from physical hardware. [Offline checks](stages/review.py) · [Stage relationships and evidence](stages/index.json)
 
 **Stage 2A · The ARM64 UEFI diagnostic ran in QEMU and returned to the firmware menu.** All 5 emulated scenarios and 5 Zig tests passed. Q81A data came from an embedded stock device tree sample. Boot, Recovery, desktop access and peripherals remain unverified on hardware. This repository has no flashable package. Never write intermediate files to a device.
 
