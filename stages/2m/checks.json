@@ -1,0 +1,47 @@
+{
+  "host": {
+    "operating_system": "Ubuntu 24.04.5 LTS",
+    "environment": "WSL2",
+    "architecture": "x86_64",
+    "python": "3.12.3",
+    "git": "2.43.0",
+    "sed": "GNU 4.9",
+    "awk": "GNU awk 5.2.1"
+  },
+  "config_only_experiment": {
+    "public_sources_verified": 4,
+    "verified_public_package_count": 1,
+    "generator_success_cases": 4,
+    "negative_fixture_rejected": 1,
+    "first_run_exit": 0,
+    "full_rerun_exit": 0,
+    "byte_identical_result": true,
+    "raw_baseline_line_count": 188,
+    "directory_directives_excluded": 2,
+    "raw_baseline_option_directive_count": 166,
+    "unrecognized_baseline_option_count": 0
+  },
+  "regressions": {
+    "new_offline_tests": {
+      "count": 14,
+      "exit_code": 0
+    },
+    "prior_offline_tests": {
+      "count": 100,
+      "exit_code": 0
+    },
+    "prior_evidence_index": {
+      "exit_code": 0
+    }
+  },
+  "constraints": {
+    "third_party_source_copied_into_repository": false,
+    "raw_generated_config_published": false,
+    "private_device_data_accessed": false,
+    "real_target_build_artifacts_created": false,
+    "real_device_connected": false,
+    "firmware_or_os_downloaded": false,
+    "system_csh_installed": false
+  },
+  "remaining_evidence": "Actual target configuration provenance, generated file or compiler record, and separate existing authorized read-only runtime evidence remain absent."
+}

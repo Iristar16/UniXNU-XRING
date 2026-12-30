@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2L 实验索引
+# UniXNU-XRING · 2B–2M 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2M · 实际配置文本生成](2m/README.md)**　原始 doconf 已生成通用模板选项；O3 目标配置及运行时仍未知。
 
 **[2L · 早期映射检查能否到达](2l/README.md)**　模板选中普通 ARM64 文件，是否实际触发检查仍未知。
 

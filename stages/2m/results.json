@@ -1,0 +1,126 @@
+{
+  "actual_final_file_list_generated": false,
+  "architecture": "ARM64",
+  "cases": {
+    "baseline_development": {
+      "distinct_option_count": 166,
+      "emitted_options": {
+        "CONFIG_PMAP_PPL": true,
+        "CONFIG_SPTM": false,
+        "NOS_ARM_ASM": true,
+        "NOS_ARM_PMAP": true
+      },
+      "exit_code": 0,
+      "generated": true,
+      "normalized_directive_count": 186,
+      "normalized_sha256": "01d31a2e7a1567367a24076bb8f2ae96ed9c202442cfd41e46393c149fcf77ae",
+      "projected_file_selection": {
+        "osfmk/arm/arm_init.c": true,
+        "osfmk/arm/pmap/pmap.c": true,
+        "osfmk/arm64/sptm/arm_init_sptm.c": false,
+        "osfmk/arm64/sptm/pmap/pmap.c": false
+      },
+      "selected_master": "MASTER.arm64.bcm2837",
+      "synthetic_marker_present": false
+    },
+    "missing_machine_and_fallback_fixture": {
+      "exit_code": 1,
+      "generated": false
+    },
+    "public_release_comparison": {
+      "distinct_option_count": 138,
+      "emitted_options": {
+        "CONFIG_PMAP_PPL": true,
+        "CONFIG_SPTM": false,
+        "NOS_ARM_ASM": true,
+        "NOS_ARM_PMAP": true
+      },
+      "exit_code": 0,
+      "generated": true,
+      "normalized_directive_count": 150,
+      "normalized_sha256": "a5e0f7b9ca018ac84a72b089bdd7de6bc1e4d804953369b4e5dcd18273dee96a",
+      "projected_file_selection": {
+        "osfmk/arm/arm_init.c": true,
+        "osfmk/arm/pmap/pmap.c": true,
+        "osfmk/arm64/sptm/arm_init_sptm.c": false,
+        "osfmk/arm64/sptm/pmap/pmap.c": false
+      },
+      "selected_master": "MASTER.arm64.bcm2837",
+      "synthetic_marker_present": false
+    },
+    "repeat_development": {
+      "distinct_option_count": 166,
+      "emitted_options": {
+        "CONFIG_PMAP_PPL": true,
+        "CONFIG_SPTM": false,
+        "NOS_ARM_ASM": true,
+        "NOS_ARM_PMAP": true
+      },
+      "exit_code": 0,
+      "generated": true,
+      "normalized_directive_count": 186,
+      "normalized_sha256": "01d31a2e7a1567367a24076bb8f2ae96ed9c202442cfd41e46393c149fcf77ae",
+      "projected_file_selection": {
+        "osfmk/arm/arm_init.c": true,
+        "osfmk/arm/pmap/pmap.c": true,
+        "osfmk/arm64/sptm/arm_init_sptm.c": false,
+        "osfmk/arm64/sptm/pmap/pmap.c": false
+      },
+      "selected_master": "MASTER.arm64.bcm2837",
+      "synthetic_marker_present": false
+    },
+    "synthetic_precedence_marker": {
+      "distinct_option_count": 167,
+      "emitted_options": {
+        "CONFIG_PMAP_PPL": true,
+        "CONFIG_SPTM": false,
+        "NOS_ARM_ASM": true,
+        "NOS_ARM_PMAP": true
+      },
+      "exit_code": 0,
+      "generated": true,
+      "normalized_directive_count": 187,
+      "normalized_sha256": "7898ff18df31d0216a9d31a5f149201c1213050c8221e9916ffdc15ca27e86d0",
+      "projected_file_selection": {
+        "osfmk/arm/arm_init.c": true,
+        "osfmk/arm/pmap/pmap.c": true,
+        "osfmk/arm64/sptm/arm_init_sptm.c": false,
+        "osfmk/arm64/sptm/pmap/pmap.c": false
+      },
+      "selected_master": "MASTER.arm64.bcm2837.iPhoneOS",
+      "synthetic_marker_present": true
+    }
+  },
+  "csh_package_sha256": "d4abaec001768c9fd2a86ceb7fb9ad62f0b1fc3291478841057662f13620a44d",
+  "doconf_config_binary_invoked": false,
+  "input_source_sha256": {
+    "MASTER": "13e798255556e07e07b438a9e71a559c34e2bc35c5602655319a6c28fc6e9845",
+    "doconf": "e56adddb1011213afd1328a782a5df517f1a42a2e9bc8aadd8ffa7220b3550e6",
+    "files.arm64": "50baa4125c35578069773388c95aafbce60479a2c1ebf44b82c64db034fa51ad",
+    "machine.patch": "aee609b3a399a34aecd1fdff8a96622ab520b531bc981a9bd8e1f45c458e3adf"
+  },
+  "kernel_compiled": false,
+  "machine": "BCM2837 template, not XRING O3",
+  "machine_file_git_blob": "b1674966cc4705c76f0e5795ca51b236c2d5baa3",
+  "platform": "iPhoneOS",
+  "positive_requirements": {
+    "osfmk/arm/arm_init.c": [
+      "config_pmap_ppl"
+    ],
+    "osfmk/arm/pmap/pmap.c": [
+      "nos_arm_pmap"
+    ],
+    "osfmk/arm64/sptm/arm_init_sptm.c": [
+      "config_sptm"
+    ],
+    "osfmk/arm64/sptm/pmap/pmap.c": [
+      "nos_arm_asm",
+      "config_sptm"
+    ]
+  },
+  "raw_generated_config_published": false,
+  "runtime_call_evidence": null,
+  "schema": "unixnu-xring-config-only-v1",
+  "scope": "public generic template, configuration text only",
+  "target_config_evidence": null
+}

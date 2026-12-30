@@ -1,0 +1,42 @@
+{
+  "schema": "unixnu-xring-config-only-v1",
+  "revisions": {
+    "UniXNU/UniXNU": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+    "apple-oss-distributions/xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+  },
+  "inputs": {
+    "doconf": {
+      "repository": "apple-oss-distributions/xnu",
+      "path": "SETUP/config/doconf",
+      "git_blob": "296699b38ac9892323066758dedae7b0fa5d9a07",
+      "sha256": "e56adddb1011213afd1328a782a5df517f1a42a2e9bc8aadd8ffa7220b3550e6"
+    },
+    "MASTER": {
+      "repository": "apple-oss-distributions/xnu",
+      "path": "config/MASTER",
+      "git_blob": "1b9748006b765703f098fa5a87b1533a95a70852",
+      "sha256": "13e798255556e07e07b438a9e71a559c34e2bc35c5602655319a6c28fc6e9845"
+    },
+    "machine.patch": {
+      "repository": "UniXNU/UniXNU",
+      "path": "patches/xnu-12377/bcm2837-machine-config.patch",
+      "git_blob": "9b057e66542097d4be9c546408dafebcd3c42a4f",
+      "sha256": "aee609b3a399a34aecd1fdff8a96622ab520b531bc981a9bd8e1f45c458e3adf"
+    },
+    "files.arm64": {
+      "repository": "apple-oss-distributions/xnu",
+      "path": "osfmk/conf/files.arm64",
+      "git_blob": "878b5154e7044006ff31563dfb5fcab6056af963",
+      "sha256": "50baa4125c35578069773388c95aafbce60479a2c1ebf44b82c64db034fa51ad"
+    }
+  },
+  "machine_file_blob": "b1674966cc4705c76f0e5795ca51b236c2d5baa3",
+  "csh_package": {
+    "distribution": "Ubuntu 24.04 noble/universe",
+    "package": "csh",
+    "version": "20230828-1",
+    "architecture": "amd64",
+    "size_bytes": 244082,
+    "sha256": "d4abaec001768c9fd2a86ceb7fb9ad62f0b1fc3291478841057662f13620a44d"
+  }
+}

@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2L
+# UniXNU-XRING · Experiment index for 2B–2M
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2M · Actual config-text generation](2m/README.en.md)**　Original doconf emitted the public template options; actual O3 configuration and runtime remain unknown.
 
 **[2L · Early mapping reachability](2l/README.en.md)**　The template selects regular ARM64 files. Actual guard execution remains unknown.
 
