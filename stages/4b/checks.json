@@ -1,0 +1,62 @@
+{
+  "apple_linked_or_executed": false,
+  "cases_per_build": 20004,
+  "input_sha256": "eb9a9ea08311703130ac94dedcf0131b15885a7536c59d6e3bd447a061b2b8d0",
+  "native_expected_sha256": "e14fc707c8dec354a5538afe409562439e663abbea662ba5485eb43b1333a307",
+  "negative_links": {
+    "duplicate_provider": {
+      "exit_nonzero": true,
+      "expected_diagnostic": "multiple definition"
+    },
+    "missing_provider": {
+      "exit_nonzero": true,
+      "expected_diagnostic": "undefined reference"
+    },
+    "wrong_object_format": {
+      "exit_nonzero": true,
+      "expected_diagnostic": "file format not recognized"
+    }
+  },
+  "physical_device_tested": false,
+  "source_blobs": [
+    {
+      "name": "provider.c",
+      "sha": "dcff9f65937c6d51016b6328b8d88445144b85eb"
+    },
+    {
+      "name": "consumer.c",
+      "sha": "217abd70eee2ee3300071eae29e9ed4915df5efd"
+    }
+  ],
+  "target_os_tested": false,
+  "variants": {
+    "nonpic/dynamic": {
+      "cases": 20004,
+      "elf_type": 2,
+      "interpreter": true,
+      "machine": 183,
+      "output_sha256": "e14fc707c8dec354a5538afe409562439e663abbea662ba5485eb43b1333a307"
+    },
+    "nonpic/static": {
+      "cases": 20004,
+      "elf_type": 2,
+      "interpreter": false,
+      "machine": 183,
+      "output_sha256": "e14fc707c8dec354a5538afe409562439e663abbea662ba5485eb43b1333a307"
+    },
+    "pic/dynamic": {
+      "cases": 20004,
+      "elf_type": 3,
+      "interpreter": true,
+      "machine": 183,
+      "output_sha256": "e14fc707c8dec354a5538afe409562439e663abbea662ba5485eb43b1333a307"
+    },
+    "pic/static": {
+      "cases": 20004,
+      "elf_type": 2,
+      "interpreter": false,
+      "machine": 183,
+      "output_sha256": "e14fc707c8dec354a5538afe409562439e663abbea662ba5485eb43b1333a307"
+    }
+  }
+}

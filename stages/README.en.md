@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–4A
+# UniXNU-XRING · Experiment index for 2B–4B
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -33,6 +33,8 @@
 **[3Z · Static call ABI comparison](3z/README.en.md)**　Three compiler targets; variadic layout and narrow argument differences observed directly.
 
 **[4A · Cross-target relocatable-object comparison](4a/README.en.md)**　Eight ordinary objects, 68 relocation entries and two actual invalid format controls.
+
+**[4B · Actual AArch64 Linux ordinary linkage](4b/README.en.md)**　80,016 case executions, exact match and three negative links.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 

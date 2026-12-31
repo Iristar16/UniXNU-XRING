@@ -685,6 +685,20 @@
       ],
       "scope": "Ordinary relocatable ELF/Mach-O symbol and relocation metadata comparison",
       "result": "Eight objects, 68 relocation entries; symbols match the expected provider set. Two actual invalid object format controls reject. No link or execution."
+    },
+    {
+      "id": "4B",
+      "uses": [
+        "3T",
+        "3Y",
+        "4A"
+      ],
+      "code": "4b/probe.py",
+      "evidence": [
+        "4b/checks.json"
+      ],
+      "scope": "Ordinary AArch64 Linux ELF linkage and QEMU user execution",
+      "result": "Four configurations execute 20,004 cases each and match native/reference. Missing, duplicate and wrong-format object link controls reject."
     }
   ]
 }
