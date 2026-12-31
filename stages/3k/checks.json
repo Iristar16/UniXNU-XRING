@@ -1,0 +1,45 @@
+{
+  "stage": "3K",
+  "sources": {
+    "Libc": {
+      "rev": "71bbe350ab79eef58113991d817ccc6165061a64",
+      "blobs": 1497,
+      "files": {
+        "include/string.h": "f1a4deae626c68a8b01862a8c3f261a75f349d5a",
+        "include/_string.h": "7d048a1ebef45443c0ee70f25c25e7819256d928",
+        "include/sys/cdefs.h": "b6c7681d1b34b7428be6b4d310d2aebc383e402f"
+      }
+    },
+    "xnu": {
+      "rev": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "blobs": 6113,
+      "files": {
+        "iokit/DriverKit/IORPC.h": "7ffc6b73e32ba98616e35c999945d367d2b8751d",
+        "iokit/IOKit/IORPC.h": "7ffc6b73e32ba98616e35c999945d367d2b8751d",
+        "iokit/DriverKit/OSObject.iig": "cb6b015eb63e9d64fa0e122d21472739deb8fbe6",
+        "bsd/sys/_types/_size_t.h": "2ecb927a2fecdedcd0c2cf1e833466f28c871bfc",
+        "bsd/sys/_types/_null.h": "e1c146b8ce3690ed8b69d966dc9190720adcc14d"
+      }
+    },
+    "IOKitUser": {
+      "rev": "323ead896d04424f87184d8f6ff0cce811aab106",
+      "blobs": 334,
+      "files": {}
+    }
+  },
+  "absent_suffixes": [
+    "DriverKit/OSMetaClass.h",
+    "DriverKit/OSMetaClass.iig"
+  ],
+  "iorpc_candidates": [
+    "IORPCMessage",
+    "OSObjectRef",
+    "IORPCMessageMach",
+    "IORPC",
+    "OSClassDescription",
+    "kOSClassCanRemote"
+  ],
+  "target": "arm64-apple-macos13.0",
+  "closure_verified": false,
+  "compile_attempted": false
+}

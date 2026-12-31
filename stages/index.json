@@ -265,6 +265,14 @@
       "evidence": ["3j/checks.json"],
       "scope": "Isolated ld64 synthetic stub recognition",
       "result": "Valid stub linked, 3 negative cases rejected. No target execution."
+    },
+    {
+      "id": "3K",
+      "uses": ["3G"],
+      "code": "3k/probe.py",
+      "evidence": ["3k/checks.json"],
+      "scope": "Public header dependency evidence",
+      "result": "3 pinned trees yielded partial declarations. Compilation paused for missing dependencies."
     }
   ]
 }

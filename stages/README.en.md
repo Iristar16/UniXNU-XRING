@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3J
+# UniXNU-XRING · Experiment index for 2B–3K
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 
 **[3J · TAPI-enabled ld64](3j/README.en.md)**　Valid stub linked, 3 negative cases rejected. No target execution.
 

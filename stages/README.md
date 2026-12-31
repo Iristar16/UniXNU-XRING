@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3J 实验索引
+# UniXNU-XRING · 2B–3K 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3K · 公开头文件](3k/README.md)**　3 个固定源码树中找到部分声明，依赖不完整，暂停编译。
 
 **[3J · 启用 TAPI 的 ld64](3j/README.md)**　有效桩链接成功，3 组错误桩被拒，未运行产物。
 
