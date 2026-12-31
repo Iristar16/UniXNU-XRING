@@ -1,0 +1,51 @@
+{
+  "stage": "3G",
+  "target": "arm64-apple-macos13.0",
+  "generator_exits": [
+    0,
+    0
+  ],
+  "digests_checked": 5,
+  "mig": {
+    "unit": "ToyUser.c",
+    "syntax_exit": 1,
+    "literal_includes": [
+      "Toy.h",
+      "mach/boolean.h",
+      "mach/kern_return.h",
+      "mach/mach_types.h",
+      "mach/message.h",
+      "mach/mig_errors.h",
+      "mach/ndr.h",
+      "mach/notify.h",
+      "mach/port.h",
+      "string.h",
+      "sys/cdefs.h"
+    ],
+    "absent": [
+      "string.h"
+    ]
+  },
+  "iig": {
+    "unit": "Math.cpp",
+    "syntax_exit": 1,
+    "literal_includes": [],
+    "unknown_types": [
+      "IORPCMessage",
+      "OSObjectRef",
+      "IORPCMessageMach",
+      "mach_msg_port_descriptor_t",
+      "IORPC",
+      "uint32_t",
+      "OSClassDescription",
+      "uint64_t",
+      "OSMetaClass"
+    ],
+    "undeclared": [
+      "kOSClassCanRemote"
+    ],
+    "diagnostic_limit_reached": true
+  },
+  "probe_exit": 1,
+  "object_emitted": false
+}

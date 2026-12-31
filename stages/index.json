@@ -233,6 +233,14 @@
       "evidence": ["3f/checks.json"],
       "scope": "Temporary host prefix include order",
       "result": "Temporary prefix resolved 2 diagnostics and preserved 2 passing cases."
+    },
+    {
+      "id": "3G",
+      "uses": ["2U", "2W", "2Z", "3A", "3B", "3E"],
+      "code": "3g/probe.py",
+      "evidence": ["3g/checks.json"],
+      "scope": "User syntax checks with isolated public headers",
+      "result": "MIG and IIG generated text. The 2 syntax checks failed due to missing headers or declarations."
     }
   ]
 }

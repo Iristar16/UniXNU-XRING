@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3F 实验索引
+# UniXNU-XRING · 2B–3G 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3G · 生成接口](3g/README.md)**　MIG 和 IIG 生成成功，2 组语法检查均因缺少头文件或声明而失败。
 
 **[3F · 宿主头文件](3f/README.md)**　临时副本消除 2 项诊断，保留 2 项通过结果。
 

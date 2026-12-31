@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3F
+# UniXNU-XRING · Experiment index for 2B–3G
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3G · Generated interfaces](3g/README.en.md)**　MIG and IIG generated text. The 2 syntax checks failed due to missing headers or declarations.
 
 **[3F · Host headers](3f/README.en.md)**　Temporary prefix resolved 2 diagnostics and preserved 2 passing cases.
 
