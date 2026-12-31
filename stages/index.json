@@ -129,6 +129,14 @@
       "evidence": ["2s/checks.json", "2s/blobs.json"],
       "scope": "Git tree identity after verified archive line ending restoration",
       "result": "Six CRLF files accounted for the entire root mismatch. No compiler build."
+    },
+    {
+      "id": "2T",
+      "uses": ["2Q", "2S"],
+      "code": "2t/configure.py",
+      "evidence": ["2t/checks.json"],
+      "scope": "Isolated frontend patch, CMake cache and Ninja build plan",
+      "result": "The 3136-step dry run passed. One limited build started. Compiler verification pending."
     }
   ]
 }

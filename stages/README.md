@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2S 实验索引
+# UniXNU-XRING · 2B–2T 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2T · Clang 配置](2t/README.md)**　3136 步空跑通过，已启动一次受限编译，尚未验收编译器。
 
 **[2S · LLVM 源码核验](2s/README.md)**　还原 6 份文件的 Git 行尾后，完整根树匹配。尚未编译。
 

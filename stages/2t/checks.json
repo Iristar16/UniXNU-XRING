@@ -1,0 +1,49 @@
+{
+  "stage": "2T",
+  "root": "90f22889f593fcc84ad57017d2bd2ea80b64441b",
+  "inputs": "../2q/sources.json",
+  "patch": {
+    "input_matches": 7,
+    "added": 2,
+    "output_matches": 9,
+    "original_rechecked": true,
+    "git_check_apply_reverse_check": [
+      0,
+      0,
+      0
+    ]
+  },
+  "cmake": {
+    "exit": 0,
+    "cache_checks": 14,
+    "objc_rewriter": "OFF",
+    "deprecated_option": "CLANG_ENABLE_ARCMT"
+  },
+  "dry_run": {
+    "exit": 0,
+    "visible_rows": 2959,
+    "first_validator_exit": 1,
+    "first_finished_counter": 3135,
+    "planned": 3136,
+    "commands": 3136,
+    "final_started_counter": 3136,
+    "corrected_validator_exit": 0,
+    "frontend_unit": "XnuTypeSignature.cpp"
+  },
+  "controls": {
+    "passed": 3,
+    "exit": 0
+  },
+  "build_checkpoint": {
+    "starts": 1,
+    "jobs": 2,
+    "nice": 15,
+    "limit_mib": 2048,
+    "ninja_step": 113,
+    "object_entries": 111,
+    "first_object": "ELF x86-64 relocatable",
+    "status": "active at sample",
+    "compiler_verified": false,
+    "feature_check_run": false
+  }
+}
