@@ -1,0 +1,27 @@
+{
+  "cases": 162817,
+  "clock_rate_measured": false,
+  "device_tested": false,
+  "input_sha256": "6ac36088e16bffe6c6248ec0e2938cc893000cf31a65c8c276fcc9e53fc9d906",
+  "mismatches": 0,
+  "output_sha256": "c00cb9f0fb289de84f1340abec57f55b8e4586571291b02f00924c42ad87620e",
+  "seed": 317,
+  "stats": {
+    "c": {
+      "accepted": 15021,
+      "cases": 25158,
+      "rejected": 10137
+    },
+    "d": {
+      "accepted": 56276,
+      "cases": 112501,
+      "rejected": 56225
+    },
+    "f": {
+      "accepted": 21998,
+      "cases": 25158,
+      "rejected": 3160
+    }
+  },
+  "system_code": false
+}

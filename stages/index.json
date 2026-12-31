@@ -519,6 +519,18 @@
       ],
       "scope": "Release-aligned public DriverKit source-tree metadata",
       "result": "10 metadata checks passed; 332 unchanged IOKitUser blobs and two unrelated changes. Missing DriverKit headers remain unverified; no compilation."
+    },
+    {
+      "id": "3P",
+      "uses": [
+        "2D"
+      ],
+      "code": "3p/probe.py",
+      "evidence": [
+        "3p/checks.json"
+      ],
+      "scope": "Independent synthetic counter arithmetic, host user-space only",
+      "result": "162,817 cases matched an arbitrary-precision oracle; optimized and sanitized outputs identical. No native clock measurement."
     }
   ]
 }

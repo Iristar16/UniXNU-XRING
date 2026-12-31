@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–3O
+# UniXNU-XRING · Experiment index for 2B–3P
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -9,6 +9,8 @@
 **[3N · Official distribution provenance](3n/README.en.md)**　Same release provenance and six unchanged inputs; target compatibility unverified.
 
 **[3O · Release-aligned DriverKit dependency review](3o/README.en.md)**　10 metadata checks; no matching missing headers, dependency gap remains.
+
+**[3P · Independent counter arithmetic](3p/README.en.md)**　162,817 synthetic host cases, zero mismatches; no hardware measurement.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 
