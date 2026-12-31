@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3B 实验索引
+# UniXNU-XRING · 2B–3C 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3C · LZFSE](3c/README.md)**　3 组往返一致。原样块单比特变化未被检测。
 
 **[3B · IIG 方法选择](3b/README.md)**　仅 remote 组在实现文件中出现 Sum_Invoke，未执行生成代码。
 

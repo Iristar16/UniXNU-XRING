@@ -1,0 +1,30 @@
+{
+  "stage": "3C",
+  "source": "e634ca58b4821d9f3d560cdc6df5dec02ffc93fd",
+  "tree": "6283a5291a5fa3b6eb8384bdd254b0a27a90f062",
+  "binary_sha256": "ce611895bae2e77fbebbf695927445b3eff80aba1730ed1fa0e9bc11cb897e08",
+  "initial_probe_exit": 1,
+  "final_probe_exit": 0,
+  "results": {
+    "text": {
+      "size": 65536,
+      "packed": 212,
+      "equal": true,
+      "truncated_exit": 1,
+      "malloc": true,
+      "no_output": true
+    },
+    "noise": {
+      "size": 65536,
+      "packed": 66309,
+      "equal": true
+    },
+    "stored": {
+      "size": 1024,
+      "packed": 1036,
+      "equal": true,
+      "changed_exit": 0,
+      "changed_equal": false
+    }
+  }
+}
