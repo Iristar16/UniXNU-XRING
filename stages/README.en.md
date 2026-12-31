@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2R
+# UniXNU-XRING · Experiment index for 2B–2S
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2S · LLVM source identity](2s/README.en.md)**　Restoring Git line endings in 6 files reproduced the pinned root tree. No compiler build.
 
 **[2R · LLVM archive range check](2r/README.en.md)**　The new archive passed gzip validation. A Git tree mismatch stopped preparation before patching.
 

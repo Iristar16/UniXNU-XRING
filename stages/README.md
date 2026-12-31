@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2R 实验索引
+# UniXNU-XRING · 2B–2S 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2S · LLVM 源码核验](2s/README.md)**　还原 6 份文件的 Git 行尾后，完整根树匹配。尚未编译。
 
 **[2R · LLVM 归档续传检查](2r/README.md)**　新归档通过 gzip 检查，Git 根树不匹配，已在应用补丁前停止。
 

@@ -121,6 +121,14 @@
       "evidence": ["2r/probe.json"],
       "scope": "Archive range probe, offline replay and pre-patch source verification",
       "result": "HTTP 200 without Content-Range. Separate transfer passed gzip. Source tree mismatch stopped preparation before patching."
+    },
+    {
+      "id": "2S",
+      "uses": ["2Q", "2R"],
+      "code": "2s/restore.py",
+      "evidence": ["2s/checks.json", "2s/blobs.json"],
+      "scope": "Git tree identity after verified archive line ending restoration",
+      "result": "Six CRLF files accounted for the entire root mismatch. No compiler build."
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "lld/test/wasm/Inputs/libstub.so": [
+    "99783d72f26bdc2900d3c2ae748ed9cc7265deae",
+    "70f6648c60eeea02540b18e0d6accc54c5b677bb"
+  ],
+  "llvm/test/MC/AsmParser/preserve-comments-crlf.s": [
+    "8bf094b73ef96aaf874bf3644274cb5e92d73401",
+    "27c5b2e070719e34eaba9eadc007ed1ed54376a0"
+  ],
+  "llvm/test/tools/split-file/basic.crlf.test": [
+    "6d89c69064e5e9a89db3ff2b0dc5f4ff2090f309",
+    "f01074a87963028ea5fe008ea6452c06b8dd644b"
+  ],
+  "llvm/test/tools/llvm-mca/X86/directives-handle-crlf.s": [
+    "67821474be72a9f142d4ddbc2f1ed9820924700f",
+    "db797a75c2617e4152cd8d06a45a8d69a1c91270"
+  ],
+  "llvm/test/tools/split-file/Inputs/basic-aa.crlf": [
+    "aa8822c8e1453543a4c9a1b012e8865b2fb2f7d8",
+    "0b9ddeb2fc12a1405569a5269f37d4c41f4b4654"
+  ],
+  "llvm/test/tools/split-file/Inputs/basic-bb.crlf": [
+    "3c765c42c01271a3a3ceaa92e8bf5e0d44c4153e",
+    "b6c3c808ec62fd7b693e657312037160695bbfda"
+  ]
+}
