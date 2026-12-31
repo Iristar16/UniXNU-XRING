@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2X
+# UniXNU-XRING · Experiment index for 2B–2Y
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2Y · Archive replay](2y/README.en.md)**　All 3 archive cases passed. Dynamic linking remains blocked.
 
 **[2X · cctools build](2x/README.en.md)**　Archive checks passed. ld64 requires libSystem.
 

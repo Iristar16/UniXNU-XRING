@@ -1,0 +1,11 @@
+# 2Y · Static archives and SDK dependencies
+
+[简体中文](README.md) · **English** · [Stage index](../README.en.md)
+
+The [2X dynamic library experiment](../2x/README.en.md) remains blocked. [Apple's build overview](https://developer.apple.com/videos/play/wwdc2018/415/?time=934) distinguishes SDK link stubs from runtime implementations. The [pinned linker diagnostic](https://github.com/tpoechtrager/cctools-port/blob/627072c3720a03efd0ce061161c10b0ca09b8fc7/cctools/ld64/src/ld/InputFiles.cpp#L1652) requires linking libSystem. [Upstream documentation](https://github.com/tpoechtrager/cctools-port/blob/627072c3720a03efd0ce061161c10b0ca09b8fc7/README.md#L38-L39) identifies TAPI as a dependency for text stubs. The current configuration log explicitly reports no TAPI support.
+
+A name search in the isolated 2Q, 2R, 2S, 2T, 2W and 2X directories found only LLVM test inputs matching SDK names or `libSystem.tbd`. No authorized compatible link input was established. We neither substituted fixtures nor downloaded an SDK or retried linking. This finding is specific to the user-space experiment and does not establish SDK requirements for other builds.
+
+Run `python3 -B probe.py "$CLANG" "$CONFIG"` here with the [2U compiler](../2u/README.en.md) and the built tools' configuration directory. Following `/potato-verify`, compare the [probe](probe.py) with the [record](checks.json). The initial list check omitted `__.SYMDEF SORTED` and exited 1. Requiring this index first passed all 3 cases with exit 0, covering forward order, reverse order and omission of the second member. All 5 extractions matched byte for byte. Symbol `_second` disappeared in the omission case. No object was run or linker selection established.
+
+The [tool recipe](https://github.com/UniXNU/UniXNU/blob/bd69c18a676cbd106c6b0ec2ca0903cbbac884a1/scripts/linux/setup-toolchain.py#L283-L317) calls for mig, migcom and iig. These, the host wrapper and lzfse were absent on PATH. We found flex, bison, the public Mach message header and libclang. A candidate next step is a dependency check for the MIG generator in `bootstrap_cmds-138`, independent of this dynamic library input. The iig source pin and upstream patch also need verification. Neither task was started. Original work retains the [project license](../../LICENSE). Upstream licenses are unchanged.

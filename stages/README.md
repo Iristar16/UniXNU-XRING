@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2X 实验索引
+# UniXNU-XRING · 2B–2Y 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2Y · 归档复核](2y/README.md)**　3 组静态实验通过，动态链接仍受阻。
 
 **[2X · cctools 构建](2x/README.md)**　归档通过，ld64 要求链接 libSystem。
 

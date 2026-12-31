@@ -169,6 +169,14 @@
       "evidence": ["2x/checks.json"],
       "scope": "Local cctools and synthetic Darwin archive checks",
       "result": "Archive checks passed. ld64 requires libSystem."
+    },
+    {
+      "id": "2Y",
+      "uses": ["2U", "2X"],
+      "code": "2y/probe.py",
+      "evidence": ["2y/checks.json"],
+      "scope": "Archive extraction and dependency inventory",
+      "result": "All 3 archive cases passed. Dynamic linking remains blocked."
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "stage": "2Y",
+  "archive": {
+    "initial_exit": 1,
+    "index": "__.SYMDEF SORTED",
+    "final_exit": 0,
+    "cases": 3,
+    "byte_matches": 5,
+    "missing_symbol": "_second"
+  },
+  "diagnosis": {
+    "sdk_candidates": "LLVM test inputs only",
+    "tapi_configured": false,
+    "link_attempted": false
+  },
+  "absent_on_path": [
+    "mig",
+    "migcom",
+    "iig",
+    "xnu-host-cc",
+    "lzfse"
+  ],
+  "available": [
+    "flex",
+    "bison",
+    "foreign/mach/message.h",
+    "libclang.so"
+  ],
+  "mig_tag": "bootstrap_cmds-138",
+  "iig_commit": "ea6d147d668ca15d490da638012243fcd705f30d"
+}
