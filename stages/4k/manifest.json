@@ -1,0 +1,14 @@
+{
+  "index_sha256": "5b9a010e6730e4019e90fcb81c92ad59f061955890d691b7d111637d3f8d3dab",
+  "packages": [
+    {
+      "Package": "libclang-rt-19-dev",
+      "Version": "1:19.1.7-3+b1",
+      "Architecture": "arm64",
+      "Filename": "pool/main/l/llvm-toolchain-19/libclang-rt-19-dev_19.1.7-3+b1_arm64.deb",
+      "Size": "2023796",
+      "SHA256": "fbf03af1959c43c92d990fe48a6bee9ac9f946b96641e84e693ede5ef9698f77"
+    }
+  ],
+  "total_bytes": 2023796
+}

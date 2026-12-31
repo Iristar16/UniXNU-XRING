@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–4J
+# UniXNU-XRING · Experiment index for 2B–4K
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -47,6 +47,8 @@
 **[4G · Ordinary fixed-byte ABI boundary](4g/README.en.md)**　168,000 input executions; canonical outputs unaffected by differing internal layouts.
 
 **[4H · Evidence gate](4h/README.en.md)**　30 exact evidence blobs, 18 rejection controls and explicit target readiness boundaries.
+
+**[4K · Cross-architecture coverage](${p}README.en.md)**　Ordinary AArch64 Linux static/dynamic profiles, native comparison and five-run merge; no target system execution.
 
 **[4J · Ordinary user-space coverage](${p}README.en.md)**　Verified public Clang 19 profile runtime; two runs, exact counters, missing and corrupt input rejections.
 

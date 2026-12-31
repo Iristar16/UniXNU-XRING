@@ -826,6 +826,22 @@
       ],
       "scope": "Independent ordinary x86_64 Linux user-space coverage runtime verification",
       "result": "Signed package verified; missing runtime link refused, two observed runs exact sum and branch counters, invalid and missing profile rejected. No target system link or execution."
+    },
+    {
+      "id": "4K",
+      "uses": [
+        "3T",
+        "3Y",
+        "4A",
+        "4J"
+      ],
+      "code": "4k/probe.py",
+      "evidence": [
+        "4k/manifest.json",
+        "4k/checks.json"
+      ],
+      "scope": "Ordinary native x86_64 and emulated AArch64 Linux user-space source coverage",
+      "result": "19 AArch64 runtime archive members; dynamic and native branch counts match, static agrees after scaling, five-run cross-architecture merge exact; wrong-architecture archive refused. No target system execution."
     }
   ]
 }
