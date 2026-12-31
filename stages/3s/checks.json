@@ -1,0 +1,32 @@
+{
+  "actual_hardware_format": false,
+  "counts": {
+    "clock_rejected": 7663,
+    "clock_valid": 16913,
+    "delivered": 7116,
+    "queue_accepted": 7116,
+    "queue_backpressure": 9797,
+    "queue_operations": 24125,
+    "record_accepted": 920,
+    "record_cases": 1840,
+    "record_rejected": 920
+  },
+  "delivery_order_sha256": "c5df7f907ef03a71695ab66583032c78b75e51633bf660103af9b9aff02e74ff",
+  "device_tested": false,
+  "input_events": 24576,
+  "mismatches": 0,
+  "record_cases": {
+    "duplicate": 460,
+    "end_to_end_valid": 460,
+    "truncation": 460,
+    "valid_mutation": 460
+  },
+  "record_output_sha256": "ebb8aba1ba830161fee737619ff43a9a4d9e30ba98fa01205e0e5ca27350096c",
+  "scenarios": 96,
+  "seed": 320,
+  "source_blobs": {
+    "event_queue.c": "6f45e9cfdd9a4226a1b0dbf2dbcdcac756ae2b3d",
+    "record.c": "2a5ad337a9c0b74b1599afc78e39213e0b3f7912",
+    "tick_math.c": "9eeca6218632732d95d8054e68d2139d657b8ce6"
+  }
+}

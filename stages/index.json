@@ -558,6 +558,20 @@
       ],
       "scope": "Synthetic application record parsing, encoding and independent oracle",
       "result": "121,000 input decisions/digests matched; 6,000 endian pairs. Format validity is not content integrity."
+    },
+    {
+      "id": "3S",
+      "uses": [
+        "3P",
+        "3Q",
+        "3R"
+      ],
+      "code": "3s/probe.py",
+      "evidence": [
+        "3s/checks.json"
+      ],
+      "scope": "Original standalone user-space three-stage synthetic pipeline",
+      "result": "24,576 events conserved; 7,116 uniquely delivered, 1,840 record cases matched. Same outputs in optimized/UBSan host builds; no hardware."
     }
   ]
 }

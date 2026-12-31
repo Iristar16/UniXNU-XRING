@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–3R
+# UniXNU-XRING · Experiment index for 2B–3S
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -15,6 +15,8 @@
 **[3Q · Bounded event queue fairness](3q/README.en.md)**　255,212 synthetic sequential operations, zero mismatches; priority-starvation counterexample.
 
 **[3R · Generic robust record parsing](3r/README.en.md)**　121,000 synthetic inputs, zero mismatches; 6,000 endian pairs.
+
+**[3S · End-to-end standalone pipeline](3s/README.en.md)**　24,576 synthetic events, exact conservation and zero mismatches.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 
