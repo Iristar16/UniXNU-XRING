@@ -754,6 +754,21 @@
       ],
       "scope": "Independent ordinary C++ class/virtual ABI comparison and generic Linux arithmetic execution",
       "result": "Three target class/thunk layouts and six disabled-mode rejections; enabled static probes expose runtime dependencies. 30,012 ordinary executions match. Apple static only."
+    },
+    {
+      "id": "4G",
+      "uses": [
+        "3R",
+        "3Y",
+        "3Z",
+        "4F"
+      ],
+      "code": "4g/probe.py",
+      "evidence": [
+        "4g/checks.json"
+      ],
+      "scope": "Generic fixed-byte ordinary C/C++ interface and differential user-space experiment",
+      "result": "168,000 case executions match; 24,000 accepted and 32,000 rejected per build, output mutation checks passed. Apple static only."
     }
   ]
 }

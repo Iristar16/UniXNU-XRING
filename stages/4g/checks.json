@@ -1,0 +1,67 @@
+{
+  "aarch64": {
+    "dynamic": {
+      "cases": 56000,
+      "sha256": "6b02820287a3f34b221cbfa14d9968b8e291dc6fa59d9ca8c8693536c59eef42"
+    },
+    "static": {
+      "cases": 56000,
+      "sha256": "6b02820287a3f34b221cbfa14d9968b8e291dc6fa59d9ca8c8693536c59eef42"
+    }
+  },
+  "apple_linked_or_executed": false,
+  "cases_per_configuration": 56000,
+  "endian_pairs": 12000,
+  "expected_counts": {
+    "E1": 13953,
+    "E2": 12047,
+    "E3": 6000,
+    "OK": 24000
+  },
+  "input_sha256": "76b3f6807afe86c0cf757cb6be19b6b78d775d0901071b2a27fb95b2e39f83ca",
+  "mismatches": 0,
+  "native_reference_match": true,
+  "physical_device_tested": false,
+  "sdk_used": false,
+  "static_layouts": {
+    "aarch64-linux-gnu": {
+      "external_parameter_types": [
+        "ptr",
+        "i32",
+        "ptr",
+        "i32"
+      ],
+      "external_return_type": "i32",
+      "internal_class_size_align": [
+        32,
+        16
+      ]
+    },
+    "arm64-apple-macos13.0": {
+      "external_parameter_types": [
+        "ptr",
+        "i32",
+        "ptr",
+        "i32"
+      ],
+      "external_return_type": "i32",
+      "internal_class_size_align": [
+        16,
+        8
+      ]
+    },
+    "x86_64-linux-gnu": {
+      "external_parameter_types": [
+        "ptr",
+        "i32",
+        "ptr",
+        "i32"
+      ],
+      "external_return_type": "i32",
+      "internal_class_size_align": [
+        32,
+        16
+      ]
+    }
+  }
+}
