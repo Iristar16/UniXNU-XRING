@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–3W
+# UniXNU-XRING · Experiment index for 2B–3X
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -25,6 +25,8 @@
 **[3V · Concurrent SPSC user-space queue](3v/README.en.md)**　2,052,000 synthetic threaded events, three builds, zero mismatches.
 
 **[3W · Atomic feature differential](3w/README.en.md)**　Actual LL/SC vs LSE code generation and lower-feature emulated illegal-instruction counterexample.
+
+**[3X · Optional feature selection](3x/README.en.md)**　16 actual generic emulated runs; 10 successes and six intentional rejections.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 

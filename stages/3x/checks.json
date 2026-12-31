@@ -1,0 +1,128 @@
+{
+  "baseline_instructions": [
+    "ldaxr",
+    "stlxr"
+  ],
+  "cases": [
+    {
+      "emulator_model": "cortex-a53",
+      "mode": "auto",
+      "output": "baseline 0 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "static"
+    },
+    {
+      "emulator_model": "cortex-a53",
+      "mode": "baseline",
+      "output": "baseline 0 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "static"
+    },
+    {
+      "emulator_model": "cortex-a53",
+      "mode": "optional",
+      "output": "UNSUPPORTED",
+      "returncode": 3,
+      "variant": "static"
+    },
+    {
+      "emulator_model": "cortex-a53",
+      "mode": "unknown",
+      "output": "",
+      "returncode": 2,
+      "variant": "static"
+    },
+    {
+      "emulator_model": "max",
+      "mode": "auto",
+      "output": "optional 1 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "static"
+    },
+    {
+      "emulator_model": "max",
+      "mode": "baseline",
+      "output": "baseline 1 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "static"
+    },
+    {
+      "emulator_model": "max",
+      "mode": "optional",
+      "output": "optional 1 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "static"
+    },
+    {
+      "emulator_model": "max",
+      "mode": "unknown",
+      "output": "",
+      "returncode": 2,
+      "variant": "static"
+    },
+    {
+      "emulator_model": "cortex-a53",
+      "mode": "auto",
+      "output": "baseline 0 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "dynamic"
+    },
+    {
+      "emulator_model": "cortex-a53",
+      "mode": "baseline",
+      "output": "baseline 0 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "dynamic"
+    },
+    {
+      "emulator_model": "cortex-a53",
+      "mode": "optional",
+      "output": "UNSUPPORTED",
+      "returncode": 3,
+      "variant": "dynamic"
+    },
+    {
+      "emulator_model": "cortex-a53",
+      "mode": "unknown",
+      "output": "",
+      "returncode": 2,
+      "variant": "dynamic"
+    },
+    {
+      "emulator_model": "max",
+      "mode": "auto",
+      "output": "optional 1 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "dynamic"
+    },
+    {
+      "emulator_model": "max",
+      "mode": "baseline",
+      "output": "baseline 1 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "dynamic"
+    },
+    {
+      "emulator_model": "max",
+      "mode": "optional",
+      "output": "optional 1 00000026ce1adfe8 0000000002fb0404",
+      "returncode": 0,
+      "variant": "dynamic"
+    },
+    {
+      "emulator_model": "max",
+      "mode": "unknown",
+      "output": "",
+      "returncode": 2,
+      "variant": "dynamic"
+    }
+  ],
+  "emulated_only": true,
+  "guarded_rejections": 2,
+  "invalid_mode_rejections": 4,
+  "optional_instructions": [
+    "ldaddal"
+  ],
+  "physical_device_tested": false,
+  "successful_runs": 10
+}

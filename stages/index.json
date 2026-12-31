@@ -629,6 +629,19 @@
       ],
       "scope": "Independent ordinary atomic code generation and generic emulator feature differential",
       "result": "Eight functions inspected in three builds; valid variants match arithmetic; LSE execution rejected with signal 4 on lower-feature generic emulator. No physical feature evidence."
+    },
+    {
+      "id": "3X",
+      "uses": [
+        "3T",
+        "3W"
+      ],
+      "code": "3x/probe.py",
+      "evidence": [
+        "3x/checks.json"
+      ],
+      "scope": "Ordinary optional-feature selection using emulated Linux user-space capability information",
+      "result": "16 cases: ten success and six intentional rejections. Baseline fallback and optional path matched arithmetic; unsupported path explicitly refused."
     }
   ]
 }
