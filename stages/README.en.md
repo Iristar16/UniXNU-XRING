@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–4H
+# UniXNU-XRING · Experiment index for 2B–4I
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -47,6 +47,8 @@
 **[4G · Ordinary fixed-byte ABI boundary](4g/README.en.md)**　168,000 input executions; canonical outputs unaffected by differing internal layouts.
 
 **[4H · Evidence gate](4h/README.en.md)**　30 exact evidence blobs, 18 rejection controls and explicit target readiness boundaries.
+
+**[4I · Upstream update review](4i/README.en.md)**　Two upstream commits, 129 docs/catalog changes; no observed new build source or target evidence.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 

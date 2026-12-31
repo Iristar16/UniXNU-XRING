@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "complete metadata trees": true,
+    "no changed path exact model names": true,
+    "no new target dependency or physical evidence claimed": true,
+    "no public releases returned": true,
+    "path count conservation": true,
+    "root catalog target patterns absent": true,
+    "title catalog exact match absent": true,
+    "upstream two ahead and no behind": true,
+    "zero other paths": true
+  },
+  "count": 9,
+  "scope": "offline metadata consistency only"
+}

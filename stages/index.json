@@ -797,6 +797,20 @@
       ],
       "scope": "Pinned recorded-evidence acceptance gate and explicit claim limits",
       "result": "30 exact evidence blobs, 18 rejection controls, four supported recorded-evidence categories, six unsupported target claims. No system or device verification created."
+    },
+    {
+      "id": "4I",
+      "uses": [
+        "3O",
+        "4H"
+      ],
+      "code": "4i/probe.py",
+      "evidence": [
+        "4i/evidence.json",
+        "4i/checks.json"
+      ],
+      "scope": "Public upstream metadata delta and catalog pattern review",
+      "result": "Two upstream commits, 129 docs/catalog path changes, zero outside docs/catalog. No new target dependency or physical evidence observed."
     }
   ]
 }

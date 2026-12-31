@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/UniXNU/UniXNU",
+  "baseline": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+  "head": "061e9f2b7545d7fbe5771ced7fb11b8daef902b6",
+  "compare": {
+    "status": "ahead",
+    "ahead": 2,
+    "behind": 0,
+    "commits": [
+      {
+        "sha": "ae0b6c4f0b57503eeafd2d796ca98abb81c5342a",
+        "subject": "docs: refresh device records"
+      },
+      {
+        "sha": "061e9f2b7545d7fbe5771ced7fb11b8daef902b6",
+        "subject": "docs: refresh device records"
+      }
+    ]
+  },
+  "trees": [
+    {
+      "commit": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+      "tree": "691c607575fd9c90583f3cd7dff46040525873af",
+      "entries": 3072,
+      "truncated": false
+    },
+    {
+      "commit": "061e9f2b7545d7fbe5771ced7fb11b8daef902b6",
+      "tree": "40d911f5b8d163321094d20ef858bbe292fd1e31",
+      "entries": 3093,
+      "truncated": false
+    }
+  ],
+  "changed_paths": 129,
+  "change_class_counts": {
+    "root device catalog": 1,
+    "documentation catalog": 30,
+    "device documentation": 49,
+    "other documentation": 49
+  },
+  "non_documentation_or_catalog_changes": 0,
+  "model_named_changed_paths": 0,
+  "root_catalog": [
+    {
+      "ref": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+      "sha": "cdecace2427a7057876e46a77b32fadac299d42f",
+      "counts": {
+        "o3": 0,
+        "target_model": 0,
+        "board": 0,
+        "o1": 4
+      }
+    },
+    {
+      "ref": "061e9f2b7545d7fbe5771ced7fb11b8daef902b6",
+      "sha": "b148872363c79011444203a9e3bff4ca193e6b6e",
+      "counts": {
+        "o3": 0,
+        "target_model": 0,
+        "board": 0,
+        "o1": 4
+      }
+    }
+  ],
+  "title_catalog": {
+    "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1": {
+      "records": 231,
+      "exact_matches": 0,
+      "sha": "16190bfe23a0b631cb571618abbc069c67bd6cd2"
+    },
+    "061e9f2b7545d7fbe5771ced7fb11b8daef902b6": {
+      "records": 234,
+      "exact_matches": 0,
+      "sha": "212fb320659d2e206a097100edfdf913e92465fa"
+    }
+  },
+  "public_releases_count": 0,
+  "physical_device_tested": false,
+  "checks": [
+    {
+      "name": "two upstream commits",
+      "passed": true
+    },
+    {
+      "name": "trees complete",
+      "passed": true
+    },
+    {
+      "name": "changes confined to docs/catalog",
+      "passed": true
+    },
+    {
+      "name": "129 changes accounted",
+      "passed": true
+    },
+    {
+      "name": "no O3/board names in changed paths",
+      "passed": true
+    },
+    {
+      "name": "no exact target model in root catalog at both refs",
+      "passed": true
+    },
+    {
+      "name": "no exact target model title",
+      "passed": true
+    },
+    {
+      "name": "no public release returned",
+      "passed": true
+    }
+  ],
+  "build_source_paths_changed": false,
+  "new_target_dependency_evidence_observed": false,
+  "other_routing_scope": "Only named-path and public catalog text comparisons; no exhaustive claim about all device support",
+  "o1_document": {
+    "path": "docs/devices/violin.md",
+    "both_blob": "5f02d73c1b491825e03b3421a32100339b47fe93",
+    "public_model": "Xiaomi Pad 7S Pro (XRING O1)",
+    "not_target_model": true
+  }
+}
