@@ -1,0 +1,33 @@
+{
+  "index_sha256": "be3d7d96a040eda0505c1808cccc67f183bbc05dff0842c50f88e6c396557412",
+  "packages": [
+    {
+      "Package": "llvm-19",
+      "Version": "1:19.1.7-3+b1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/l/llvm-toolchain-19/llvm-19_19.1.7-3+b1_amd64.deb",
+      "Size": "16385748",
+      "SHA256": "0b1b7263f4f45e261099240fdbf00fc14b42b88410fd829e041bf83ea45866cb"
+    },
+    {
+      "Package": "llvm-19-runtime",
+      "Version": "1:19.1.7-3+b1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/l/llvm-toolchain-19/llvm-19-runtime_19.1.7-3+b1_amd64.deb",
+      "Size": "550636",
+      "SHA256": "84a9dfc277f0914cb84e6cb3d139d3eb3dfe19f06670bbdea4241e8e3d921a4e"
+    },
+    {
+      "Package": "libpfm4",
+      "Version": "4.13.0+git99-gc5587f9-1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/libp/libpfm4/libpfm4_4.13.0+git99-gc5587f9-1_amd64.deb",
+      "Size": "371144",
+      "SHA256": "55f0d470f5bdd63061593180c5b34bcb9cefdb09b4cfc9c67b3cb170b0162525"
+    }
+  ],
+  "total_bytes": 17307528,
+  "signed_index_reference": "3Y exact authenticated Debian trixie index",
+  "extraction_only": true,
+  "initial_fetch_retry": "libpfm4 official HTTP 503; one retry on same URL verified"
+}

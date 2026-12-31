@@ -670,6 +670,21 @@
       ],
       "scope": "Generic compiler static ordinary call ABI comparison",
       "result": "Three target signatures and stack/variadic differences observed; three correct va_list size assertions and six rejections. No SDK, target linking or execution."
+    },
+    {
+      "id": "4A",
+      "uses": [
+        "2O",
+        "3Y",
+        "3Z"
+      ],
+      "code": "4a/probe.py",
+      "evidence": [
+        "4a/manifest.json",
+        "4a/checks.json"
+      ],
+      "scope": "Ordinary relocatable ELF/Mach-O symbol and relocation metadata comparison",
+      "result": "Eight objects, 68 relocation entries; symbols match the expected provider set. Two actual invalid object format controls reject. No link or execution."
     }
   ]
 }

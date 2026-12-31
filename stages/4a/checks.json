@@ -1,0 +1,933 @@
+{
+  "apple_consumer_pic_modes_identical_relocations": true,
+  "compiler": "Debian clang version 19.1.7 (3+b1)",
+  "executed": false,
+  "linked": false,
+  "negative_controls": {
+    "elf_reader_rejects_macho": true,
+    "truncated_object": true
+  },
+  "objects": {
+    "aarch64-linux-gnu/nonpic": {
+      "abstract_missing_provider_control": [
+        "public_value"
+      ],
+      "consumer": {
+        "bytes": 1552,
+        "relocations": [
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_CALL26",
+            "offset": "0x8",
+            "section": "(3) .rela.text",
+            "symbol": "public_add"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0xC",
+            "section": "(3) .rela.text",
+            "symbol": "public_value"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x10",
+            "section": "(3) .rela.text",
+            "symbol": "public_pointer"
+          },
+          {
+            "addend": "0x8",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x14",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_LDST32_ABS_LO12_NC",
+            "offset": "0x18",
+            "section": "(3) .rela.text",
+            "symbol": "public_value"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_LDST64_ABS_LO12_NC",
+            "offset": "0x1C",
+            "section": "(3) .rela.text",
+            "symbol": "public_pointer"
+          },
+          {
+            "addend": "0x8",
+            "kind": "R_AARCH64_LDST32_ABS_LO12_NC",
+            "offset": "0x20",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x8",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x3C",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x8",
+            "kind": "R_AARCH64_ADD_ABS_LO12_NC",
+            "offset": "0x40",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ABS64",
+            "offset": "0x0",
+            "section": "(5) .rela.data",
+            "symbol": "public_value"
+          }
+        ],
+        "symbols": {
+          "bias": {
+            "external": false,
+            "raw": "bias",
+            "section": ".data",
+            "undefined": false
+          },
+          "bias_address": {
+            "external": true,
+            "raw": "bias_address",
+            "section": ".text",
+            "undefined": false
+          },
+          "calc": {
+            "external": true,
+            "raw": "calc",
+            "section": ".text",
+            "undefined": false
+          },
+          "external_pointer": {
+            "external": true,
+            "raw": "external_pointer",
+            "section": ".data",
+            "undefined": false
+          },
+          "public_add": {
+            "external": true,
+            "raw": "public_add",
+            "section": "Undefined",
+            "undefined": true
+          },
+          "public_pointer": {
+            "external": true,
+            "raw": "public_pointer",
+            "section": "Undefined",
+            "undefined": true
+          },
+          "public_value": {
+            "external": true,
+            "raw": "public_value",
+            "section": "Undefined",
+            "undefined": true
+          }
+        }
+      },
+      "provider": {
+        "bytes": 1496,
+        "relocations": [
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x0",
+            "section": "(3) .rela.text",
+            "symbol": "public_value"
+          },
+          {
+            "addend": "0x4",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x4",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_LDST32_ABS_LO12_NC",
+            "offset": "0x8",
+            "section": "(3) .rela.text",
+            "symbol": "public_value"
+          },
+          {
+            "addend": "0x4",
+            "kind": "R_AARCH64_LDST32_ABS_LO12_NC",
+            "offset": "0xC",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x4",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x1C",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x4",
+            "kind": "R_AARCH64_ADD_ABS_LO12_NC",
+            "offset": "0x20",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ABS64",
+            "offset": "0x0",
+            "section": "(6) .rela.rodata",
+            "symbol": "public_value"
+          }
+        ],
+        "symbols": {
+          "local_address": {
+            "external": true,
+            "raw": "local_address",
+            "section": ".text",
+            "undefined": false
+          },
+          "local_value": {
+            "external": false,
+            "raw": "local_value",
+            "section": ".data",
+            "undefined": false
+          },
+          "public_add": {
+            "external": true,
+            "raw": "public_add",
+            "section": ".text",
+            "undefined": false
+          },
+          "public_pointer": {
+            "external": true,
+            "raw": "public_pointer",
+            "section": ".rodata",
+            "undefined": false
+          },
+          "public_value": {
+            "external": true,
+            "raw": "public_value",
+            "section": ".data",
+            "undefined": false
+          }
+        }
+      },
+      "provider_names": [
+        "local_address",
+        "public_add",
+        "public_pointer",
+        "public_value"
+      ],
+      "unresolved_names": [
+        "public_add",
+        "public_pointer",
+        "public_value"
+      ]
+    },
+    "aarch64-linux-gnu/pic": {
+      "abstract_missing_provider_control": [
+        "public_value"
+      ],
+      "consumer": {
+        "bytes": 1560,
+        "relocations": [
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_CALL26",
+            "offset": "0x8",
+            "section": "(3) .rela.text",
+            "symbol": "public_add"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ADR_GOT_PAGE",
+            "offset": "0xC",
+            "section": "(3) .rela.text",
+            "symbol": "public_value"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ADR_GOT_PAGE",
+            "offset": "0x10",
+            "section": "(3) .rela.text",
+            "symbol": "public_pointer"
+          },
+          {
+            "addend": "0x8",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x14",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_LD64_GOT_LO12_NC",
+            "offset": "0x18",
+            "section": "(3) .rela.text",
+            "symbol": "public_value"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_LD64_GOT_LO12_NC",
+            "offset": "0x1C",
+            "section": "(3) .rela.text",
+            "symbol": "public_pointer"
+          },
+          {
+            "addend": "0x8",
+            "kind": "R_AARCH64_LDST32_ABS_LO12_NC",
+            "offset": "0x20",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x8",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x44",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x8",
+            "kind": "R_AARCH64_ADD_ABS_LO12_NC",
+            "offset": "0x48",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ABS64",
+            "offset": "0x0",
+            "section": "(5) .rela.data",
+            "symbol": "public_value"
+          }
+        ],
+        "symbols": {
+          "bias": {
+            "external": false,
+            "raw": "bias",
+            "section": ".data",
+            "undefined": false
+          },
+          "bias_address": {
+            "external": true,
+            "raw": "bias_address",
+            "section": ".text",
+            "undefined": false
+          },
+          "calc": {
+            "external": true,
+            "raw": "calc",
+            "section": ".text",
+            "undefined": false
+          },
+          "external_pointer": {
+            "external": true,
+            "raw": "external_pointer",
+            "section": ".data",
+            "undefined": false
+          },
+          "public_add": {
+            "external": true,
+            "raw": "public_add",
+            "section": "Undefined",
+            "undefined": true
+          },
+          "public_pointer": {
+            "external": true,
+            "raw": "public_pointer",
+            "section": "Undefined",
+            "undefined": true
+          },
+          "public_value": {
+            "external": true,
+            "raw": "public_value",
+            "section": "Undefined",
+            "undefined": true
+          }
+        }
+      },
+      "provider": {
+        "bytes": 1504,
+        "relocations": [
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ADR_GOT_PAGE",
+            "offset": "0x0",
+            "section": "(3) .rela.text",
+            "symbol": "public_value"
+          },
+          {
+            "addend": "0x4",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x4",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_LD64_GOT_LO12_NC",
+            "offset": "0x8",
+            "section": "(3) .rela.text",
+            "symbol": "public_value"
+          },
+          {
+            "addend": "0x4",
+            "kind": "R_AARCH64_LDST32_ABS_LO12_NC",
+            "offset": "0xC",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x4",
+            "kind": "R_AARCH64_ADR_PREL_PG_HI21",
+            "offset": "0x20",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x4",
+            "kind": "R_AARCH64_ADD_ABS_LO12_NC",
+            "offset": "0x24",
+            "section": "(3) .rela.text",
+            "symbol": ".data"
+          },
+          {
+            "addend": "0x0",
+            "kind": "R_AARCH64_ABS64",
+            "offset": "0x0",
+            "section": "(6) .rela.data.rel.ro",
+            "symbol": "public_value"
+          }
+        ],
+        "symbols": {
+          "local_address": {
+            "external": true,
+            "raw": "local_address",
+            "section": ".text",
+            "undefined": false
+          },
+          "local_value": {
+            "external": false,
+            "raw": "local_value",
+            "section": ".data",
+            "undefined": false
+          },
+          "public_add": {
+            "external": true,
+            "raw": "public_add",
+            "section": ".text",
+            "undefined": false
+          },
+          "public_pointer": {
+            "external": true,
+            "raw": "public_pointer",
+            "section": ".data.rel.ro",
+            "undefined": false
+          },
+          "public_value": {
+            "external": true,
+            "raw": "public_value",
+            "section": ".data",
+            "undefined": false
+          }
+        }
+      },
+      "provider_names": [
+        "local_address",
+        "public_add",
+        "public_pointer",
+        "public_value"
+      ],
+      "unresolved_names": [
+        "public_add",
+        "public_pointer",
+        "public_value"
+      ]
+    },
+    "arm64-apple-macos13.0/nonpic": {
+      "abstract_missing_provider_control": [
+        "public_value"
+      ],
+      "consumer": {
+        "bytes": 856,
+        "relocations": [
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0x48",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_bias",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x44",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_bias",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0x2C",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_bias",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x28",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_bias",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_GOT_LOAD_PAGEOFF12",
+            "offset": "0x1C",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_public_pointer",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_GOT_LOAD_PAGE21",
+            "offset": "0x18",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_public_pointer",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_GOT_LOAD_PAGEOFF12",
+            "offset": "0x10",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_public_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_GOT_LOAD_PAGE21",
+            "offset": "0xC",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_public_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_BRANCH26",
+            "offset": "0x8",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_public_add",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_UNSIGNED",
+            "offset": "0x0",
+            "pcrel": false,
+            "section": "__data",
+            "symbol": "_public_value",
+            "width_bytes": 8
+          }
+        ],
+        "symbols": {
+          "bias": {
+            "external": false,
+            "raw": "_bias",
+            "section": "__data",
+            "undefined": false
+          },
+          "bias_address": {
+            "external": true,
+            "raw": "_bias_address",
+            "section": "__text",
+            "undefined": false
+          },
+          "calc": {
+            "external": true,
+            "raw": "_calc",
+            "section": "__text",
+            "undefined": false
+          },
+          "external_pointer": {
+            "external": true,
+            "raw": "_external_pointer",
+            "section": "__data",
+            "undefined": false
+          },
+          "public_add": {
+            "external": true,
+            "raw": "_public_add",
+            "section": "",
+            "undefined": true
+          },
+          "public_pointer": {
+            "external": true,
+            "raw": "_public_pointer",
+            "section": "",
+            "undefined": true
+          },
+          "public_value": {
+            "external": true,
+            "raw": "_public_value",
+            "section": "",
+            "undefined": true
+          }
+        }
+      },
+      "provider": {
+        "bytes": 840,
+        "relocations": [
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0x20",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_local_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x1C",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_local_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0xC",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_local_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x8",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_local_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0x4",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_public_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x0",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_public_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_UNSIGNED",
+            "offset": "0x0",
+            "pcrel": false,
+            "section": "__const",
+            "symbol": "_public_value",
+            "width_bytes": 8
+          }
+        ],
+        "symbols": {
+          "local_address": {
+            "external": true,
+            "raw": "_local_address",
+            "section": "__text",
+            "undefined": false
+          },
+          "local_value": {
+            "external": false,
+            "raw": "_local_value",
+            "section": "__data",
+            "undefined": false
+          },
+          "public_add": {
+            "external": true,
+            "raw": "_public_add",
+            "section": "__text",
+            "undefined": false
+          },
+          "public_pointer": {
+            "external": true,
+            "raw": "_public_pointer",
+            "section": "__const",
+            "undefined": false
+          },
+          "public_value": {
+            "external": true,
+            "raw": "_public_value",
+            "section": "__data",
+            "undefined": false
+          }
+        }
+      },
+      "provider_names": [
+        "local_address",
+        "public_add",
+        "public_pointer",
+        "public_value"
+      ],
+      "unresolved_names": [
+        "public_add",
+        "public_pointer",
+        "public_value"
+      ]
+    },
+    "arm64-apple-macos13.0/pic": {
+      "abstract_missing_provider_control": [
+        "public_value"
+      ],
+      "consumer": {
+        "bytes": 856,
+        "relocations": [
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0x48",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_bias",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x44",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_bias",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0x2C",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_bias",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x28",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_bias",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_GOT_LOAD_PAGEOFF12",
+            "offset": "0x1C",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_public_pointer",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_GOT_LOAD_PAGE21",
+            "offset": "0x18",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_public_pointer",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_GOT_LOAD_PAGEOFF12",
+            "offset": "0x10",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_public_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_GOT_LOAD_PAGE21",
+            "offset": "0xC",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_public_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_BRANCH26",
+            "offset": "0x8",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_public_add",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_UNSIGNED",
+            "offset": "0x0",
+            "pcrel": false,
+            "section": "__data",
+            "symbol": "_public_value",
+            "width_bytes": 8
+          }
+        ],
+        "symbols": {
+          "bias": {
+            "external": false,
+            "raw": "_bias",
+            "section": "__data",
+            "undefined": false
+          },
+          "bias_address": {
+            "external": true,
+            "raw": "_bias_address",
+            "section": "__text",
+            "undefined": false
+          },
+          "calc": {
+            "external": true,
+            "raw": "_calc",
+            "section": "__text",
+            "undefined": false
+          },
+          "external_pointer": {
+            "external": true,
+            "raw": "_external_pointer",
+            "section": "__data",
+            "undefined": false
+          },
+          "public_add": {
+            "external": true,
+            "raw": "_public_add",
+            "section": "",
+            "undefined": true
+          },
+          "public_pointer": {
+            "external": true,
+            "raw": "_public_pointer",
+            "section": "",
+            "undefined": true
+          },
+          "public_value": {
+            "external": true,
+            "raw": "_public_value",
+            "section": "",
+            "undefined": true
+          }
+        }
+      },
+      "provider": {
+        "bytes": 840,
+        "relocations": [
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0x20",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_local_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x1C",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_local_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0xC",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_local_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x8",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_local_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGEOFF12",
+            "offset": "0x4",
+            "pcrel": false,
+            "section": "__text",
+            "symbol": "_public_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_PAGE21",
+            "offset": "0x0",
+            "pcrel": true,
+            "section": "__text",
+            "symbol": "_public_value",
+            "width_bytes": 4
+          },
+          {
+            "kind": "ARM64_RELOC_UNSIGNED",
+            "offset": "0x0",
+            "pcrel": false,
+            "section": "__const",
+            "symbol": "_public_value",
+            "width_bytes": 8
+          }
+        ],
+        "symbols": {
+          "local_address": {
+            "external": true,
+            "raw": "_local_address",
+            "section": "__text",
+            "undefined": false
+          },
+          "local_value": {
+            "external": false,
+            "raw": "_local_value",
+            "section": "__data",
+            "undefined": false
+          },
+          "public_add": {
+            "external": true,
+            "raw": "_public_add",
+            "section": "__text",
+            "undefined": false
+          },
+          "public_pointer": {
+            "external": true,
+            "raw": "_public_pointer",
+            "section": "__const",
+            "undefined": false
+          },
+          "public_value": {
+            "external": true,
+            "raw": "_public_value",
+            "section": "__data",
+            "undefined": false
+          }
+        }
+      },
+      "provider_names": [
+        "local_address",
+        "public_add",
+        "public_pointer",
+        "public_value"
+      ],
+      "unresolved_names": [
+        "public_add",
+        "public_pointer",
+        "public_value"
+      ]
+    }
+  },
+  "physical_device_tested": false,
+  "reader": "Debian LLVM version 19.1.7",
+  "sdk_used": false
+}
