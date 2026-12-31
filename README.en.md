@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English**
 
+**[2R · LLVM archive range check](stages/2r/README.en.md)**　The new archive passed gzip validation. A Git tree mismatch stopped preparation before patching.
+
 **[2Q · Clang source and patch round trip](stages/2q/README.en.md)**　The Clang subtree matched. All 7 original files were restored after testing the patch. The full LLVM transfer timed out before compilation.
 
 **[2P · Darwin archive indexes on Windows](stages/2p/README.en.md)**　The ARM64 reference resolves in both archive orders. All four XNU feature queries returned false.
@@ -30,7 +32,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 
 ## Current findings
 
-**[Stages 2B–2Q · Research index and review](stages/README.en.md)** We compared independent firmware samples from the Pad 9 Pro Max and Xiaomi 18 Fold, ran read-only diagnostics, modeled memory handoff and analyzed page granularity. Live observations in QEMU describe a generic ARM64 VM. Both boards are represented by static samples only. Neither has boot evidence from physical hardware. [Offline checks](stages/review.py) · [Stage relationships and evidence](stages/index.json)
+**[Stages 2B–2R · Research index and review](stages/README.en.md)** We compared independent firmware samples from the Pad 9 Pro Max and Xiaomi 18 Fold, ran read-only diagnostics, modeled memory handoff and analyzed page granularity. Live observations in QEMU describe a generic ARM64 VM. Both boards are represented by static samples only. Neither has boot evidence from physical hardware. [Offline checks](stages/review.py) · [Stage relationships and evidence](stages/index.json)
 
 **Stage 2A · The ARM64 UEFI diagnostic ran in QEMU and returned to the firmware menu.** All 5 emulated scenarios and 5 Zig tests passed. Q81A data came from an embedded stock device tree sample. Boot, Recovery, desktop access and peripherals remain unverified on hardware. This repository has no flashable package. Never write intermediate files to a device.
 

@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2Q 实验索引
+# UniXNU-XRING · 2B–2R 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2R · LLVM 归档续传检查](2r/README.md)**　新归档通过 gzip 检查，Git 根树不匹配，已在应用补丁前停止。
 
 **[2Q · Clang 源码与补丁往返验证](2q/README.md)**　Clang 子树与固定版本一致，补丁实验结束后 7 份原文件均完整恢复。LLVM 完整源码下载超时，尚未编译。
 

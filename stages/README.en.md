@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2Q
+# UniXNU-XRING · Experiment index for 2B–2R
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2R · LLVM archive range check](2r/README.en.md)**　The new archive passed gzip validation. A Git tree mismatch stopped preparation before patching.
 
 **[2Q · Clang source and patch round trip](2q/README.en.md)**　The Clang subtree matched. All 7 original files were restored after testing the patch. The full LLVM transfer timed out before compilation.
 

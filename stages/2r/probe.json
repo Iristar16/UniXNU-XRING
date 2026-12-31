@@ -1,0 +1,41 @@
+{
+  "stage": "2R",
+  "source": "../2q/sources.json",
+  "revision": "58c46bae21181fb4240cf964461bea738d96d50e",
+  "retained_bytes": 255290861,
+  "requested_range": "bytes=255290861-255290861",
+  "curl_version": "8.5.0",
+  "probe": {
+    "http": 200,
+    "content_range": null,
+    "received_bytes": 1,
+    "curl_exit": 63
+  },
+  "appended_bytes": 0,
+  "new_transfer": {
+    "http": 200,
+    "separate_file": true,
+    "attempts_started": 1,
+    "timeout_seconds": 3600,
+    "retries": 0
+  },
+  "scope": "Transfer and pre-patch source verification only.",
+  "archive": {
+    "received_bytes": 280629267,
+    "curl_exit": 0,
+    "gzip_test_exit": 0,
+    "sha256": "ffc45a85bb69ea5dfb91034f87a0d1f99a971e181d24cf6cff88bdab4fea2cf3",
+    "previous_file_unchanged": true
+  },
+  "verification": {
+    "expected_tree": "90f22889f593fcc84ad57017d2bd2ea80b64441b",
+    "root_entry_names_matched": 41,
+    "observed_tree_recorded": false,
+    "prepare_exit": 1,
+    "reason": "source tree mismatch",
+    "patch_applied": false,
+    "cmake_started": false,
+    "ninja_started": false,
+    "compile_started": false
+  }
+}
