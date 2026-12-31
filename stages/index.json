@@ -193,6 +193,14 @@
       "evidence": ["3a/checks.json"],
       "scope": "Synthetic IIG header and parse diagnostics",
       "result": "Declaration and parse checks passed. Method implementation unverified."
+    },
+    {
+      "id": "3B",
+      "uses": ["3A"],
+      "code": "3b/probe.py",
+      "evidence": ["3b/checks.json"],
+      "scope": "Static IIG method selection",
+      "result": "Only the remote case emitted Sum_Invoke in the implementation. Generated code was not executed."
     }
   ]
 }

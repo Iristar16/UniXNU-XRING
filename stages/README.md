@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3A 实验索引
+# UniXNU-XRING · 2B–3B 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3B · IIG 方法选择](3b/README.md)**　仅 remote 组在实现文件中出现 Sum_Invoke，未执行生成代码。
 
 **[3A · IIG 宿主生成器](3a/README.md)**　声明和解析日志通过，未验证方法实现。
 

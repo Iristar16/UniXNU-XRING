@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3A
+# UniXNU-XRING · Experiment index for 2B–3B
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3B · IIG method selection](3b/README.en.md)**　Only the remote case emitted Sum_Invoke in the implementation. Generated code was not executed.
 
 **[3A · IIG host generator](3a/README.en.md)**　Declaration and parse checks passed. Method implementation unverified.
 

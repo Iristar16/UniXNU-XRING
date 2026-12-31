@@ -1,0 +1,28 @@
+{
+  "stage": "3B",
+  "generator": "../3a/checks.json",
+  "same_binary": true,
+  "plain": {
+    "exit": 0,
+    "impl_Sum": false
+  },
+  "localonly": {
+    "exit": 0,
+    "header_Sum_Call": true,
+    "impl_Sum": false
+  },
+  "remote": {
+    "exit": 0,
+    "impl_Sum": true,
+    "markers": [
+      "Math_Sum_Msg",
+      "Math_Sum_Rpl",
+      "Sum_Invoke"
+    ]
+  },
+  "invalid": {
+    "exit": 1,
+    "unknown_type": "AbsentType"
+  },
+  "generated_code_executed": false
+}
