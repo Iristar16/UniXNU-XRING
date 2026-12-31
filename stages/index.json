@@ -504,6 +504,21 @@
       ],
       "scope": "Official distribution provenance and fixed-source metadata only",
       "result": "7 release manifests, two exact source tags, six unchanged inputs; 20 offline assertions passed. No CLI or target compatibility tested."
+    },
+    {
+      "id": "3O",
+      "uses": [
+        "3G",
+        "3K",
+        "3N"
+      ],
+      "code": "3o/probe.py",
+      "evidence": [
+        "3o/evidence.json",
+        "3o/checks.json"
+      ],
+      "scope": "Release-aligned public DriverKit source-tree metadata",
+      "result": "10 metadata checks passed; 332 unchanged IOKitUser blobs and two unrelated changes. Missing DriverKit headers remain unverified; no compilation."
     }
   ]
 }

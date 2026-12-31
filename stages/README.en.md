@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–3N
+# UniXNU-XRING · Experiment index for 2B–3O
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -7,6 +7,8 @@
 **[3M · Public header generation and provenance](3m/README.en.md)**　33/33 isolated checks; complete SDK still unverified.
 
 **[3N · Official distribution provenance](3n/README.en.md)**　Same release provenance and six unchanged inputs; target compatibility unverified.
+
+**[3O · Release-aligned DriverKit dependency review](3o/README.en.md)**　10 metadata checks; no matching missing headers, dependency gap remains.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 

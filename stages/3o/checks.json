@@ -1,0 +1,29 @@
+{
+  "scope": "public metadata only",
+  "count": 10,
+  "checks": {
+    "exact release pair": true,
+    "manifest count": true,
+    "no DriverKit-named gitlink": true,
+    "both untruncated": true,
+    "blob counts": true,
+    "same path set": true,
+    "two changes": true,
+    "only power-management changes": true,
+    "no matching filenames": true,
+    "same license blob": true
+  },
+  "unchanged_blobs": 332,
+  "changes": [
+    {
+      "path": "pwr_mgt.subproj/IOPMEnergyPrefs.c",
+      "before": "465bc4ee56fbed2b42d9d195701621ec7fb1040a",
+      "after": "e99830a02a21aed04bee528392547c9013e11d87"
+    },
+    {
+      "path": "pwr_mgt.subproj/IOPMLibPrivate.h",
+      "before": "c5120ae8f1184987911600c81d94ad3d10d6d498",
+      "after": "a2d8439c54d6953abd81423e27f5d2e9e8308aa0"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "distribution": {
+    "release": "macOS 26.5",
+    "commit": "83390100289cedfe669c31a96c94326d31afa1ed",
+    "tree": "5d01aa8dad6d80529d54d7c8b3c86a5509c22357",
+    "gitlinks": 171,
+    "driverkit_named_gitlinks": [],
+    "selected": [
+      {
+        "path": "IOKitUser",
+        "type": "commit",
+        "mode": "160000",
+        "sha": "23a611d9d194b63465f6df2abfdda63d71c87e97"
+      },
+      {
+        "path": "xnu",
+        "type": "commit",
+        "mode": "160000",
+        "sha": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+      }
+    ]
+  },
+  "iokituser": [
+    {
+      "commit": "23a611d9d194b63465f6df2abfdda63d71c87e97",
+      "tree": "3745878f6b38d2a387e05e78db6d95ef7fc4b0ee",
+      "truncated": false,
+      "blob_count": 334,
+      "relevant_paths": [],
+      "license_blob": "71fe6fd79ce1fcf95157b4627fd864de0ae17897"
+    },
+    {
+      "commit": "323ead896d04424f87184d8f6ff0cce811aab106",
+      "tree": "8f6f27a5acd99ef637b615a303e9fb727feaa15c",
+      "truncated": false,
+      "blob_count": 334,
+      "relevant_paths": [],
+      "license_blob": "71fe6fd79ce1fcf95157b4627fd864de0ae17897"
+    }
+  ],
+  "changed_blobs": [
+    {
+      "path": "pwr_mgt.subproj/IOPMEnergyPrefs.c",
+      "before": "465bc4ee56fbed2b42d9d195701621ec7fb1040a",
+      "after": "e99830a02a21aed04bee528392547c9013e11d87"
+    },
+    {
+      "path": "pwr_mgt.subproj/IOPMLibPrivate.h",
+      "before": "c5120ae8f1184987911600c81d94ad3d10d6d498",
+      "after": "a2d8439c54d6953abd81423e27f5d2e9e8308aa0"
+    }
+  ],
+  "unchanged_blobs": 332,
+  "xnu_sources": [
+    {
+      "path": "iokit/DriverKit/Makefile",
+      "sha": "d456318f0308c5199bb523e4f5b6d1f328cf1eb3",
+      "finding": "references an SDK and generated header install rules"
+    },
+    {
+      "path": "iokit/DriverKit/OSObject.iig",
+      "sha": "cb6b015eb63e9d64fa0e122d21472739deb8fbe6",
+      "finding": "includes DriverKit OSMetaClass.h outside kernel/IIG processing"
+    },
+    {
+      "path": "iokit/DriverKit/IORPC.h",
+      "sha": "7ffc6b73e32ba98616e35c999945d367d2b8751d",
+      "finding": "contains candidate declarations, not proof of compatible target headers"
+    },
+    {
+      "path": "libkern/libkern/c++/OSMetaClass.h",
+      "sha": "b3704c411ec59a7fd40773f27fdb1b737bc7f92e",
+      "finding": "kernel-specific counterpart; not a substitute"
+    }
+  ],
+  "target_headers_complete": false,
+  "compilation_attempted": false,
+  "sdk_assembled": false,
+  "physical_device_tested": false,
+  "metadata_checks": [
+    {
+      "name": "manifest maps exact revisions",
+      "pass": true
+    },
+    {
+      "name": "manifest contains 171 gitlinks",
+      "pass": true
+    },
+    {
+      "name": "no separately named DriverKit gitlink",
+      "pass": true
+    },
+    {
+      "name": "both trees untruncated",
+      "pass": true
+    },
+    {
+      "name": "both trees contain 334 blobs",
+      "pass": true
+    },
+    {
+      "name": "identical path sets",
+      "pass": true
+    },
+    {
+      "name": "only two changed blobs",
+      "pass": true
+    },
+    {
+      "name": "changes limited to power-management paths",
+      "pass": true
+    },
+    {
+      "name": "no expected DriverKit filename in either tree",
+      "pass": true
+    },
+    {
+      "name": "license blob unchanged",
+      "pass": true
+    }
+  ]
+}

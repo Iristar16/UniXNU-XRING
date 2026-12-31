@@ -1,0 +1,13 @@
+# 3O · Release-aligned DriverKit dependency review
+
+**10/10 metadata checks passed; target declarations remain incomplete.** Stage 3N identified Apple's official [macOS 26.5 manifest](https://github.com/apple-oss-distributions/distribution-macOS/tree/83390100289cedfe669c31a96c94326d31afa1ed). This stage reviewed the 3G/3K gaps against the pinned manifest rather than an unaligned source release.
+
+- The matching [IOKitUser 26.5 source](https://github.com/apple-oss-distributions/IOKitUser/tree/23a611d9d194b63465f6df2abfdda63d71c87e97) and [26.4 source](https://github.com/apple-oss-distributions/IOKitUser/tree/323ead896d04424f87184d8f6ff0cce811aab106) each contain 334 blobs, with untruncated trees and identical path sets. 332 blobs are unchanged; the two changes concern power management. Neither tree has the expected DriverKit, OSMetaClass, IORPC or iig filenames. The APSL 2.0 license blob is unchanged.
+- The same 26.5 manifest specifies 171 submodules; none has DriverKit in its name. This is an observation about the named entries of this public manifest, not proof of absence from all possible sources.
+- Pinned [XNU DriverKit Makefile](https://github.com/apple-oss-distributions/xnu/blob/ac9718fb1af618d5ce8678d0dc6e8a58f252216f/iokit/DriverKit/Makefile) refers to a target SDK and generated-header installation rules. [OSObject.iig](https://github.com/apple-oss-distributions/xnu/blob/ac9718fb1af618d5ce8678d0dc6e8a58f252216f/iokit/DriverKit/OSObject.iig) requires DriverKit/OSMetaClass.h outside kernel and IIG processing. [IORPC.h](https://github.com/apple-oss-distributions/xnu/blob/ac9718fb1af618d5ce8678d0dc6e8a58f252216f/iokit/DriverKit/IORPC.h) has candidate declarations; the [libkern counterpart](https://github.com/apple-oss-distributions/xnu/blob/ac9718fb1af618d5ce8678d0dc6e8a58f252216f/libkern/libkern/c%2B%2B/OSMetaClass.h) has a different context and is not a replacement based on a name match.
+
+[Evidence](evidence.json) · [Offline probe](probe.py) · [Checks](checks.json). Independent checks compare public GitHub tree metadata, with byte-identical repeated results. No compilation, SDK assembly, target execution, device access or upstream source redistribution.
+
+## Current research boundary
+
+3L–3O narrow uncertainties around public feature generation, POSIX macros and release provenance. Remaining blockers include a lawful compatible complete target header set, real system libraries, applicable AvailabilityVersions permission and independent tool validation. The generated-code compilation failure from 3G is unresolved. This stage does not establish a macOS build or boot on any board. Wait for verifiable new inputs rather than repeating the same public tree searches.
