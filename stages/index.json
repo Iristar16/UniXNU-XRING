@@ -658,6 +658,18 @@
       ],
       "scope": "Generic compiler static freestanding ABI layout across three targets",
       "result": "81 layout observations, three correct static assertions and six rejected assumptions; Linux ELF and Apple Mach-O ordinary relocatable objects. No SDK/link/execution."
+    },
+    {
+      "id": "3Z",
+      "uses": [
+        "3Y"
+      ],
+      "code": "3z/probe.py",
+      "evidence": [
+        "3z/checks.json"
+      ],
+      "scope": "Generic compiler static ordinary call ABI comparison",
+      "result": "Three target signatures and stack/variadic differences observed; three correct va_list size assertions and six rejections. No SDK, target linking or execution."
     }
   ]
 }
