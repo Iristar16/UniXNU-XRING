@@ -209,6 +209,14 @@
       "evidence": ["3c/checks.json"],
       "scope": "Standalone LZFSE CLI with synthetic inputs",
       "result": "3 exact round trips. A stored block bit change went undetected."
+    },
+    {
+      "id": "3D",
+      "uses": ["2X"],
+      "code": "3d/probe.py",
+      "evidence": ["3d/checks.json"],
+      "scope": "Linux host compiler wrapper",
+      "result": "2 synthetic host links succeeded with 4 diagnostic cases retained."
     }
   ]
 }

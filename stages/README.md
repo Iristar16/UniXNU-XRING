@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3C 实验索引
+# UniXNU-XRING · 2B–3D 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3D · 宿主包装器](3d/README.md)**　2 组合成宿主链接成功，保留 4 组诊断。
 
 **[3C · LZFSE](3c/README.md)**　3 组往返一致。原样块单比特变化未被检测。
 

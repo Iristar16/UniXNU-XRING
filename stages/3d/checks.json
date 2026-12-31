@@ -1,0 +1,23 @@
+{
+  "stage": "3D",
+  "recipe_sha256": "82a4bae15dfaa680c081e32ca3143d593abe9b9be307a5a498e39ed19f0c5415",
+  "host": "x86_64 Linux",
+  "gnu11": {
+    "compile": 0,
+    "link": 0,
+    "copyfile": true
+  },
+  "cpp17": {
+    "compile": 0,
+    "link": 0,
+    "copyfile": false
+  },
+  "negative_exit": {
+    "strict_c11_mode_t": 1,
+    "cpp17_copyfile_linkage": 1,
+    "missing_define": 1,
+    "bad_option": 1
+  },
+  "probe_exit": 0,
+  "executed_outputs": false
+}

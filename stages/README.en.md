@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3C
+# UniXNU-XRING · Experiment index for 2B–3D
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3D · Host wrapper](3d/README.en.md)**　2 synthetic host links succeeded with 4 diagnostic cases retained.
 
 **[3C · LZFSE](3c/README.en.md)**　3 exact round trips. A stored block bit change went undetected.
 
