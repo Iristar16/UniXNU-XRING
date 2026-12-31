@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2T
+# UniXNU-XRING · Experiment index for 2B–2U
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2U · Patched Clang verification](2u/README.en.md)**　All 4 features passed. Full toolchain verification pending.
 
 **[2T · Clang configuration](2t/README.en.md)**　The 3136-step dry run passed. One limited build started. Compiler verification pending.
 

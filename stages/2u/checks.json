@@ -1,0 +1,30 @@
+{
+  "stage": "2U",
+  "build": {
+    "seconds": 2015,
+    "peak_mib": 1537,
+    "jobs": 2,
+    "exits": [
+      0,
+      0
+    ]
+  },
+  "probe": {
+    "version": "24.0.0git",
+    "compiler_sha256": "bd3b17b544f7f51444d5214894e229b4eb21d3feb076e10e5818997e3212734c",
+    "target": "arm64e-apple-macos26.0",
+    "exits": [
+      0,
+      0,
+      1
+    ],
+    "features": 4,
+    "object_bytes": 552,
+    "object_sha256": "fbeaa00a6a5242a630cec5bc9a87e4cff3f6e357c400aa4900052cd30521681a",
+    "format": "Mach-O arm64e MH_OBJECT",
+    "rejected_headers": 5
+  },
+  "linked": false,
+  "executed_object": false,
+  "full_toolchain_verified": false
+}

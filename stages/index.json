@@ -137,6 +137,14 @@
       "evidence": ["2t/checks.json"],
       "scope": "Isolated frontend patch, CMake cache and Ninja build plan",
       "result": "The 3136-step dry run passed. One limited build started. Compiler verification pending."
+    },
+    {
+      "id": "2U",
+      "uses": ["2Q", "2T"],
+      "code": "2u/probe.py",
+      "evidence": ["2u/checks.json"],
+      "scope": "Patched compiler and synthetic object header checks",
+      "result": "All 4 features passed. Full toolchain verification pending."
     }
   ]
 }

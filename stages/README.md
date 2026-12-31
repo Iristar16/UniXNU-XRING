@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2T 实验索引
+# UniXNU-XRING · 2B–2U 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2U · 专用 Clang 验收](2u/README.md)**　4 项专用特性通过，完整工具链尚未验收。
 
 **[2T · Clang 配置](2t/README.md)**　3136 步空跑通过，已启动一次受限编译，尚未验收编译器。
 
