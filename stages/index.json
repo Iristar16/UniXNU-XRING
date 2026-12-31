@@ -241,6 +241,14 @@
       "evidence": ["3g/checks.json"],
       "scope": "User syntax checks with isolated public headers",
       "result": "MIG and IIG generated text. The 2 syntax checks failed due to missing headers or declarations."
+    },
+    {
+      "id": "3H",
+      "uses": ["2T", "2X"],
+      "code": "3h/probe.py",
+      "evidence": ["3h/checks.json"],
+      "scope": "Standalone synthetic TBD reader",
+      "result": "6 stub cases matched expectations. ld64 compatibility remains unverified."
     }
   ]
 }

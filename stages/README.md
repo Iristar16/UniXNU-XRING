@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3G 实验索引
+# UniXNU-XRING · 2B–3H 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3H · LLVM TextAPI](3h/README.md)**　6 组文本桩对照符合预期，ld64 兼容性未验收。
 
 **[3G · 生成接口](3g/README.md)**　MIG 和 IIG 生成成功，2 组语法检查均因缺少头文件或声明而失败。
 

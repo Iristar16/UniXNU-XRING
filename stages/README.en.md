@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3G
+# UniXNU-XRING · Experiment index for 2B–3H
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3H · LLVM TextAPI](3h/README.en.md)**　6 stub cases matched expectations. ld64 compatibility remains unverified.
 
 **[3G · Generated interfaces](3g/README.en.md)**　MIG and IIG generated text. The 2 syntax checks failed due to missing headers or declarations.
 

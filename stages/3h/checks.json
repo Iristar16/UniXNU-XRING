@@ -1,0 +1,22 @@
+{
+  "stage": "3H",
+  "llvm": "58c46bae21181fb4240cf964461bea738d96d50e",
+  "archive_sha256": "f8f91485a8cba868157fc3b2f9527c87f6bc515e3b07fe5c35f9806e7edf3244",
+  "apple": "b824911e1ab708202a6bc1291b9e9941946db371",
+  "port": "2a5705470a92691520fa2ff589482ea6c4039740",
+  "expected_tree": "163f4badec8828ede98de969a01ccc6755515040",
+  "cctools": "627072c3720a03efd0ce061161c10b0ca09b8fc7",
+  "initial_link_exit": 1,
+  "probe_exit": 0,
+  "reader_exits": {
+    "valid": 0,
+    "bad_yaml": 2,
+    "identity": 3,
+    "arch": 4,
+    "absent": 5,
+    "wrong_slice": 5
+  },
+  "git_fetch_exit": 128,
+  "libtapi_verified": false,
+  "ld64_text_stub_verified": false
+}
