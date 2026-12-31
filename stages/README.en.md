@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–3P
+# UniXNU-XRING · Experiment index for 2B–3Q
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -11,6 +11,8 @@
 **[3O · Release-aligned DriverKit dependency review](3o/README.en.md)**　10 metadata checks; no matching missing headers, dependency gap remains.
 
 **[3P · Independent counter arithmetic](3p/README.en.md)**　162,817 synthetic host cases, zero mismatches; no hardware measurement.
+
+**[3Q · Bounded event queue fairness](3q/README.en.md)**　255,212 synthetic sequential operations, zero mismatches; priority-starvation counterexample.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 

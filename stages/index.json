@@ -531,6 +531,18 @@
       ],
       "scope": "Independent synthetic counter arithmetic, host user-space only",
       "result": "162,817 cases matched an arbitrary-precision oracle; optimized and sanitized outputs identical. No native clock measurement."
+    },
+    {
+      "id": "3Q",
+      "uses": [
+        "3P"
+      ],
+      "code": "3q/probe.py",
+      "evidence": [
+        "3q/checks.json"
+      ],
+      "scope": "Independent bounded event-queue fairness model with synthetic sequential traces",
+      "result": "255,212 operations match reference; 100,262 accepted records delivered once; strict-priority starvation reproduced. Concurrent execution and hardware not tested."
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "bounded_burst_low_served_at": 4,
+  "concurrent_execution_tested": false,
+  "counts": {
+    "A": 100262,
+    "EMPTY": 14485,
+    "FULL": 33633,
+    "H": 56143,
+    "INVALID": 4,
+    "L": 44119,
+    "OK": 6566,
+    "accepted": 100262,
+    "delivered": 100262
+  },
+  "device_tested": false,
+  "input_sha256": "fa1023e287751931ae9f6714c452482e733683d5816a7ec3a16d96ffa915e658",
+  "max_consecutive_high_while_low_waits": 8,
+  "mismatches": 0,
+  "operations": 255212,
+  "output_sha256": "67de66cff0432f8c0cf85c06c52d683b3a8b6b3a5615cf36475fbe379a537c36",
+  "seed": 318,
+  "strict_priority_counterexample": {
+    "low_delivered_after_100_competing_services": false
+  }
+}
