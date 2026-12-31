@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2P 实验索引
+# UniXNU-XRING · 2B–2Q 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2Q · Clang 源码与补丁往返验证](2q/README.md)**　Clang 子树与固定版本一致，补丁实验结束后 7 份原文件均完整恢复。LLVM 完整源码下载超时，尚未编译。
 
 **[2P · 在 Windows 核验 Darwin 静态库索引](2p/README.md)**　两种成员顺序下均能找到 ARM64 引用的定义。四项 XNU 专用特性查询均返回假。
 

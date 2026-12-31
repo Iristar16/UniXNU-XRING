@@ -105,6 +105,14 @@
       "evidence": ["2p/sources.json", "2p/results.json", "2p/checks.json"],
       "scope": "host-only Mach-O object references, Darwin archive index and frontend queries",
       "result": "One provider found in both orders. Four XNU-specific features absent on both targets. No linking."
+    },
+    {
+      "id": "2Q",
+      "uses": ["2P"],
+      "code": "2q/check_patch.py",
+      "evidence": ["2q/sources.json", "2q/patch-result.json", "2q/checks.json"],
+      "scope": "Clang subtree identity and reversible frontend patch experiment",
+      "result": "Verified the Clang subtree and 9 patched file identities. The full archive transfer timed out before configuration."
     }
   ]
 }

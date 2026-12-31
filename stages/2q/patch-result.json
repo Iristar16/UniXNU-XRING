@@ -1,0 +1,24 @@
+{
+  "input_files": 7,
+  "new_files": 2,
+  "observed_blobs": {
+    "clang/include/clang/AST/XnuTypeSignature.h": "e0a3c85c84890f3f8e75e61990285fcfd2a78252",
+    "clang/include/clang/Basic/Attr.td": "8c6730e68c9ac8bd15415ad9bca1bf7942824b7f",
+    "clang/include/clang/Basic/BuiltinTraits.td": "9a1b10555670256690ee465bb005fd517d0782a0",
+    "clang/include/clang/Basic/DiagnosticSemaKinds.td": "aac9b473d0b69715c5590ce8eede587a2edd705b",
+    "clang/lib/AST/CMakeLists.txt": "ee5f3699c20cb5756bc93f1f234f560316fe0c45",
+    "clang/lib/AST/XnuTypeSignature.cpp": "6e0ad52f4a052e1e38de1ed3aa89c82176e3b8a5",
+    "clang/lib/Parse/ParseExprCXX.cpp": "702a03f43458cb273dd7ff81551d8359ecbebb4c",
+    "clang/lib/Sema/SemaDeclAttr.cpp": "d7c50b8fa954bf039182890804ed92fc7bbeb956",
+    "clang/lib/Sema/SemaTypeTraits.cpp": "d52fc4711197a42c636bcd71089bbb5c30dfa130"
+  },
+  "git_exits": {
+    "check": 0,
+    "apply": 0,
+    "second_check": 1,
+    "reverse_check": 0,
+    "reverse": 0
+  },
+  "restored": true,
+  "scope": "isolated patch only"
+}
