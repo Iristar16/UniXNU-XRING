@@ -1,8 +1,10 @@
-# UniXNU-XRING · 2B–3L 实验索引
+# UniXNU-XRING · 2B–3M 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
 
 **[3L · Libc 特性头生成](3l/README.md)**　三种配置可复现，15 组宏对照与缺失平台反例通过，未验证完整 SDK。
+
+**[3M · 公开头文件生成与来源核验](3m/README.md)**　33/33 独立检查通过，完整 SDK 仍未验证。
 
 **[3K · 公开头文件](3k/README.md)**　3 个固定源码树中找到部分声明，依赖不完整，暂停编译。
 
