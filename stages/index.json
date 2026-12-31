@@ -225,6 +225,14 @@
       "evidence": ["3e/checks.json"],
       "scope": "Synthetic archive and generator checks",
       "result": "13 digests matched, archive round trip exact, 3 invalid inputs rejected."
+    },
+    {
+      "id": "3F",
+      "uses": ["3D"],
+      "code": "3f/probe.py",
+      "evidence": ["3f/checks.json"],
+      "scope": "Temporary host prefix include order",
+      "result": "Temporary prefix resolved 2 diagnostics and preserved 2 passing cases."
     }
   ]
 }

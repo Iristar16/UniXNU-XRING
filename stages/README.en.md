@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3E
+# UniXNU-XRING · Experiment index for 2B–3F
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3F · Host headers](3f/README.en.md)**　Temporary prefix resolved 2 diagnostics and preserved 2 passing cases.
 
 **[3E · Synthetic pipeline](3e/README.en.md)**　13 digests matched, archive round trip exact, 3 invalid inputs rejected.
 

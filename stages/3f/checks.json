@@ -1,0 +1,29 @@
+{
+  "stage": "3F",
+  "recipe_sha256": "82a4bae15dfaa680c081e32ca3143d593abe9b9be307a5a498e39ed19f0c5415",
+  "prefix_sha256": "a9ea947ffbeb4f32316f3f8586eb1129f0faf987083b16f9f82f0bf3d98dd64b",
+  "copyfile_sha256": "cdf60410b6045f5a8472034e8b193334458d4e812343496c43663c771d174f26",
+  "temporary_sha256": "320406a6f29b6c297c442ea8dd4dbbbdcda8a003c80d442039c990f0e5b87c41",
+  "prior_probe_sha256": "859e7cd6452037d31e066b4a329da3660f2b7c00bcb6c18b42ba09eda46eaa49",
+  "cases": [
+    "c11_copy",
+    "gnu11_copy",
+    "cpp17_plain",
+    "cpp17_copy"
+  ],
+  "before": [
+    1,
+    0,
+    0,
+    1
+  ],
+  "after": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "initial_observer_exit": 1,
+  "final_probe_exit": 0,
+  "executed_outputs": false
+}

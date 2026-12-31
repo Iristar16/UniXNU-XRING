@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3E 实验索引
+# UniXNU-XRING · 2B–3F 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3F · 宿主头文件](3f/README.md)**　临时副本消除 2 项诊断，保留 2 项通过结果。
 
 **[3E · 合成数据流水线](3e/README.md)**　13 项摘要匹配，归档往返一致，3 个错误输入被拒绝。
 
