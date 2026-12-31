@@ -1,0 +1,32 @@
+{
+  "cases_per_successful_run": 20004,
+  "elf_machines": {
+    "aarch64_client": 183,
+    "aarch64_library": 183,
+    "native_library": 62
+  },
+  "exported_api": [
+    "toy_abi_version",
+    "toy_mix"
+  ],
+  "input_sha256": "b8c66aa6eb9bc4a7ffb0a2c30814e526e57697665a8a9e1a9ddd75b5992a5fad",
+  "needed": "libarithfixture.so.1",
+  "negative": {
+    "hidden_symbol_link_rejected": true,
+    "interface_version_mismatch": true,
+    "missing_library": true,
+    "missing_symbol": true,
+    "wrong_architecture_library": true
+  },
+  "output_sha256": "a1d6e0a711b60cc5a94c63a1d29c5b2f5bdd2bb402d57eb0c7245f6f47a6f2b0",
+  "physical_device_tested": false,
+  "positive": {
+    "aarch64_moved_directory": true,
+    "aarch64_private": true,
+    "native": true
+  },
+  "runpath": "$ORIGIN",
+  "soname": "libarithfixture.so.1",
+  "system_installed": false,
+  "target_os_tested": false
+}
