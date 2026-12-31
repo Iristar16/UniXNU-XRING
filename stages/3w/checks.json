@@ -1,0 +1,199 @@
+{
+  "independent_expected": "18446744073709551613 18446744073709551613 2 1 0 11 11 17 19",
+  "memory_model_proof": false,
+  "physical_device_tested": false,
+  "variants": {
+    "armv81_lse": {
+      "executions": {
+        "generic_baseline_model": {
+          "pass": false,
+          "returncode": -4
+        },
+        "generic_max": {
+          "output": "18446744073709551613 18446744073709551613 2 1 0 11 11 17 19",
+          "pass": true
+        }
+      },
+      "machine": 183,
+      "opcodes": {
+        "acq_load": [
+          "ldar",
+          "ret"
+        ],
+        "ar_add": [
+          "ldaddal",
+          "ret",
+          "nop",
+          "nop"
+        ],
+        "ar_cas": [
+          "ldr",
+          "mov",
+          "casal",
+          "cmp",
+          "cset",
+          "b.eq",
+          "str",
+          "ret"
+        ],
+        "rel_store": [
+          "stlr",
+          "ret"
+        ],
+        "relax_add": [
+          "ldadd",
+          "ret"
+        ],
+        "relax_load": [
+          "ldr",
+          "ret"
+        ],
+        "relax_store": [
+          "str",
+          "ret",
+          "nop",
+          "nop"
+        ],
+        "seq_exchange": [
+          "swpal",
+          "ret"
+        ]
+      }
+    },
+    "armv8a": {
+      "executions": {
+        "generic_baseline_model": {
+          "pass": true,
+          "returncode": 0
+        },
+        "generic_max": {
+          "output": "18446744073709551613 18446744073709551613 2 1 0 11 11 17 19",
+          "pass": true
+        }
+      },
+      "machine": 183,
+      "opcodes": {
+        "acq_load": [
+          "ldar",
+          "ret"
+        ],
+        "ar_add": [
+          "mov",
+          "ldaxr",
+          "add",
+          "stlxr",
+          "cbnz",
+          "ret",
+          "nop",
+          "nop"
+        ],
+        "ar_cas": [
+          "ldr",
+          "ldaxr",
+          "cmp",
+          "b.ne",
+          "stlxr",
+          "cbnz",
+          "cset",
+          "b.eq",
+          "str",
+          "ret"
+        ],
+        "rel_store": [
+          "stlr",
+          "ret"
+        ],
+        "relax_add": [
+          "mov",
+          "ldxr",
+          "add",
+          "stxr",
+          "cbnz",
+          "ret"
+        ],
+        "relax_load": [
+          "ldr",
+          "ret"
+        ],
+        "relax_store": [
+          "str",
+          "ret",
+          "nop",
+          "nop"
+        ],
+        "seq_exchange": [
+          "mov",
+          "ldaxr",
+          "stlxr",
+          "cbnz",
+          "ret",
+          "nop",
+          "nop",
+          "nop"
+        ]
+      }
+    },
+    "host": {
+      "executions": {
+        "native": {
+          "output": "18446744073709551613 18446744073709551613 2 1 0 11 11 17 19",
+          "pass": true
+        }
+      },
+      "machine": 62,
+      "opcodes": {
+        "acq_load": [
+          "mov",
+          "ret",
+          "data16",
+          "nop"
+        ],
+        "ar_add": [
+          "mov",
+          "lock xadd",
+          "ret",
+          "nopl"
+        ],
+        "ar_cas": [
+          "mov",
+          "lock cmpxchg",
+          "sete",
+          "je",
+          "mov",
+          "movzbl",
+          "ret"
+        ],
+        "rel_store": [
+          "mov",
+          "ret",
+          "data16",
+          "nop"
+        ],
+        "relax_add": [
+          "mov",
+          "lock xadd",
+          "ret",
+          "nopl"
+        ],
+        "relax_load": [
+          "mov",
+          "ret",
+          "data16",
+          "nop"
+        ],
+        "relax_store": [
+          "mov",
+          "ret",
+          "data16",
+          "nop"
+        ],
+        "seq_exchange": [
+          "mov",
+          "xchg",
+          "ret",
+          "nopw"
+        ]
+      }
+    }
+  }
+}
