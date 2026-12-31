@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2Z 实验索引
+# UniXNU-XRING · 2B–3A 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3A · IIG 宿主生成器](3a/README.md)**　声明和解析日志通过，未验证方法实现。
 
 **[2Z · MIG 生成](2z/README.md)**　加法接口生成成功，未知类型被拒绝。
 

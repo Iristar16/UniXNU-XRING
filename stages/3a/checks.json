@@ -1,0 +1,20 @@
+{
+  "stage": "3A",
+  "source": "ea6d147d668ca15d490da638012243fcd705f30d",
+  "tree": "ffd5229d139adfe03145c9df52161c292016deac",
+  "patch_sha256": "aa63f66fdf5422a0af9158734a231852c03fe0c86c4adc09c9bd2eeded9ebf4f",
+  "patched_cpp_sha256": "a72e6a52959afc8533d5aeea25eb73ca2a6096600e795fb336dd60f04fa4c75a",
+  "binary_sha256": "91c4a68b54a967c1ad3f49daae907418d903665ed78157e40e988562356d851d",
+  "version_banner": "DriverKit-440",
+  "library": "libclang-18.so.18",
+  "build_exit": 0,
+  "probe_exit": 0,
+  "generator_exits": [
+    0,
+    1
+  ],
+  "header_has_sum": true,
+  "logged_int_parameters": 2,
+  "implementation_has_sum": false,
+  "generated_code_compiled": false
+}

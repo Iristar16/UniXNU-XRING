@@ -185,6 +185,14 @@
       "evidence": ["2z/checks.json"],
       "scope": "Synthetic MIG text generation",
       "result": "Sum interface generated. Unknown type rejected."
+    },
+    {
+      "id": "3A",
+      "uses": ["2Q"],
+      "code": "3a/build.sh",
+      "evidence": ["3a/checks.json"],
+      "scope": "Synthetic IIG header and parse diagnostics",
+      "result": "Declaration and parse checks passed. Method implementation unverified."
     }
   ]
 }
