@@ -712,6 +712,20 @@
       ],
       "scope": "Ordinary Linux user-space shared library version and visibility controls",
       "result": "60,012 input executions match; five real negative loading/link/API cases reject. No target OS or hardware."
+    },
+    {
+      "id": "4D",
+      "uses": [
+        "4A",
+        "4B",
+        "4C"
+      ],
+      "code": "4d/probe.py",
+      "evidence": [
+        "4d/checks.json"
+      ],
+      "scope": "Generic static weak-symbol metadata and ordinary AArch64 Linux linkage",
+      "result": "80,032 cases match absence/weak/strong scenarios; two real link rejections. Apple objects inspected only."
     }
   ]
 }

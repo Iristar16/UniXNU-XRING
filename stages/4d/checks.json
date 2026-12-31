@@ -1,0 +1,167 @@
+{
+  "apple_executed": false,
+  "apple_linked": false,
+  "cases_per_variant": 10004,
+  "linux_executions": {
+    "missing_optional/dynamic": {
+      "cases": 10004,
+      "delta": 8,
+      "machine": 183,
+      "sha256": "22ec3e2880a96a7bcc97c77ed9219348d19b10be3390e7a1eef0a0b9047d04d9"
+    },
+    "missing_optional/static": {
+      "cases": 10004,
+      "delta": 8,
+      "machine": 183,
+      "sha256": "22ec3e2880a96a7bcc97c77ed9219348d19b10be3390e7a1eef0a0b9047d04d9"
+    },
+    "strong_then_weak/dynamic": {
+      "cases": 10004,
+      "delta": 30,
+      "machine": 183,
+      "sha256": "92580449fcbe00c2226399d84452279b0a1c5a15665762e96f9724aa037ebf7d"
+    },
+    "strong_then_weak/static": {
+      "cases": 10004,
+      "delta": 30,
+      "machine": 183,
+      "sha256": "92580449fcbe00c2226399d84452279b0a1c5a15665762e96f9724aa037ebf7d"
+    },
+    "weak_only/dynamic": {
+      "cases": 10004,
+      "delta": 18,
+      "machine": 183,
+      "sha256": "4822c43c2b1d154e504fdae0a0d94b149c9a161b2c89301766051921035aaed0"
+    },
+    "weak_only/static": {
+      "cases": 10004,
+      "delta": 18,
+      "machine": 183,
+      "sha256": "4822c43c2b1d154e504fdae0a0d94b149c9a161b2c89301766051921035aaed0"
+    },
+    "weak_then_strong/dynamic": {
+      "cases": 10004,
+      "delta": 30,
+      "machine": 183,
+      "sha256": "92580449fcbe00c2226399d84452279b0a1c5a15665762e96f9724aa037ebf7d"
+    },
+    "weak_then_strong/static": {
+      "cases": 10004,
+      "delta": 30,
+      "machine": 183,
+      "sha256": "92580449fcbe00c2226399d84452279b0a1c5a15665762e96f9724aa037ebf7d"
+    }
+  },
+  "negative_links": {
+    "duplicate_strong": true,
+    "missing_required": true
+  },
+  "physical_device_tested": false,
+  "static_symbols": {
+    "aarch64-linux-gnu": {
+      "consumer": {
+        "calculate": {
+          "name": "calculate",
+          "undefined": false,
+          "weak": false,
+          "weak_definition": false,
+          "weak_reference": false
+        },
+        "optional_add": {
+          "name": "optional_add",
+          "undefined": true,
+          "weak": true,
+          "weak_definition": false,
+          "weak_reference": true
+        },
+        "required_add": {
+          "name": "required_add",
+          "undefined": true,
+          "weak": false,
+          "weak_definition": false,
+          "weak_reference": false
+        }
+      },
+      "optional_strong": {
+        "optional_add": {
+          "name": "optional_add",
+          "undefined": false,
+          "weak": false,
+          "weak_definition": false,
+          "weak_reference": false
+        }
+      },
+      "optional_weak": {
+        "optional_add": {
+          "name": "optional_add",
+          "undefined": false,
+          "weak": true,
+          "weak_definition": true,
+          "weak_reference": false
+        }
+      },
+      "required": {
+        "required_add": {
+          "name": "required_add",
+          "undefined": false,
+          "weak": false,
+          "weak_definition": false,
+          "weak_reference": false
+        }
+      }
+    },
+    "arm64-apple-macos13.0": {
+      "consumer": {
+        "calculate": {
+          "name": "_calculate",
+          "undefined": false,
+          "weak": false,
+          "weak_definition": false,
+          "weak_reference": false
+        },
+        "optional_add": {
+          "name": "_optional_add",
+          "undefined": true,
+          "weak": true,
+          "weak_definition": false,
+          "weak_reference": true
+        },
+        "required_add": {
+          "name": "_required_add",
+          "undefined": true,
+          "weak": false,
+          "weak_definition": false,
+          "weak_reference": false
+        }
+      },
+      "optional_strong": {
+        "optional_add": {
+          "name": "_optional_add",
+          "undefined": false,
+          "weak": false,
+          "weak_definition": false,
+          "weak_reference": false
+        }
+      },
+      "optional_weak": {
+        "optional_add": {
+          "name": "_optional_add",
+          "undefined": false,
+          "weak": true,
+          "weak_definition": true,
+          "weak_reference": false
+        }
+      },
+      "required": {
+        "required_add": {
+          "name": "_required_add",
+          "undefined": false,
+          "weak": false,
+          "weak_definition": false,
+          "weak_reference": false
+        }
+      }
+    }
+  },
+  "total_linux_cases": 80032
+}

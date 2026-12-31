@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–4C
+# UniXNU-XRING · Experiment index for 2B–4D
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -37,6 +37,8 @@
 **[4B · Actual AArch64 Linux ordinary linkage](4b/README.en.md)**　80,016 case executions, exact match and three negative links.
 
 **[4C · Ordinary shared-library API](4c/README.en.md)**　60,012 input executions, exactly matching; five actual loading/API rejections.
+
+**[4D · Ordinary weak-symbol comparison](4d/README.en.md)**　Eight objects; 80,032 Linux case executions match, two actual link errors reject.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 
