@@ -249,6 +249,14 @@
       "evidence": ["3h/checks.json"],
       "scope": "Standalone synthetic TBD reader",
       "result": "6 stub cases matched expectations. ld64 compatibility remains unverified."
+    },
+    {
+      "id": "3I",
+      "uses": ["2U", "2X", "3H"],
+      "code": "3i/probe.py",
+      "evidence": ["3i/checks.json"],
+      "scope": "libtapi reader and original linker control",
+      "result": "6 API cases matched expectations. Original ld64 ignored the valid stub."
     }
   ]
 }

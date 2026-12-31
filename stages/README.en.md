@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3H
+# UniXNU-XRING · Experiment index for 2B–3I
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3I · libtapi](3i/README.en.md)**　6 API cases matched expectations. Original ld64 ignored the valid stub.
 
 **[3H · LLVM TextAPI](3h/README.en.md)**　6 stub cases matched expectations. ld64 compatibility remains unverified.
 

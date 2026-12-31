@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3H 实验索引
+# UniXNU-XRING · 2B–3I 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3I · libtapi](3i/README.md)**　6 组 API 对照符合预期，原 ld64 忽略有效桩。
 
 **[3H · LLVM TextAPI](3h/README.md)**　6 组文本桩对照符合预期，ld64 兼容性未验收。
 

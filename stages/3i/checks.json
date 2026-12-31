@@ -1,0 +1,24 @@
+{
+  "stage": "3I",
+  "port": "2a5705470a92691520fa2ff589482ea6c4039740",
+  "tree": "163f4badec8828ede98de969a01ccc6755515040",
+  "archive_sha256": "d1ea2f53fb6f0832fd05b0a55b6a05c217e970ba3aa1901d7480885c11239252",
+  "lib_sha256": "5ae3f998621fc08fc2b31f9ec9605272fc99f71fe5824bc44fd7c4c000fcf457",
+  "generated_sha256": "48ae66240a928e8e5d188d13229d8466c5411ab78daad84b23831c5732329a81",
+  "ninja_steps": 781,
+  "initial_job_exit": 1,
+  "corrected_api_exit": 0,
+  "version": "1600.0.11",
+  "api": "2.3.0",
+  "reader_exits": {
+    "good": 0,
+    "yaml": 2,
+    "arch": 2,
+    "identity": 3,
+    "missing": 4,
+    "slice": 4
+  },
+  "original_ld64_exit": 1,
+  "stub_recognized": false,
+  "probe_exit": 0
+}
