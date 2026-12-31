@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3I
+# UniXNU-XRING · Experiment index for 2B–3J
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3J · TAPI-enabled ld64](3j/README.en.md)**　Valid stub linked, 3 negative cases rejected. No target execution.
 
 **[3I · libtapi](3i/README.en.md)**　6 API cases matched expectations. Original ld64 ignored the valid stub.
 

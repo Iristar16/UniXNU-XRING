@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3I 实验索引
+# UniXNU-XRING · 2B–3J 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3J · 启用 TAPI 的 ld64](3j/README.md)**　有效桩链接成功，3 组错误桩被拒，未运行产物。
 
 **[3I · libtapi](3i/README.md)**　6 组 API 对照符合预期，原 ld64 忽略有效桩。
 

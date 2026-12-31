@@ -1,0 +1,24 @@
+{
+  "stage": "3J",
+  "ld64": "956.6",
+  "build_exit": 0,
+  "jobs": 2,
+  "limit_mib": 1800,
+  "build_log_span_seconds": 46,
+  "original_sha256": "7f06a152a3eb29dfda6ba707c11cab583eeafa5974f6c2290e8c5062b50c5c70",
+  "new_sha256": "f524e7a2a8677663c1f1a2c494f395cec489c3d2cdea92797e1af29c86674e6f",
+  "runtime": "libtapi.so.17",
+  "initial_probe_exit": 1,
+  "final_probe_exit": 0,
+  "link_exits": {
+    "original": 1,
+    "valid": 0,
+    "arch": 1,
+    "absent": 1,
+    "slice": 1
+  },
+  "dependency": "@rpath/libToySums.dylib",
+  "import": "_toy_add",
+  "target_executed": false,
+  "libSystem_verified": false
+}

@@ -257,6 +257,14 @@
       "evidence": ["3i/checks.json"],
       "scope": "libtapi reader and original linker control",
       "result": "6 API cases matched expectations. Original ld64 ignored the valid stub."
+    },
+    {
+      "id": "3J",
+      "uses": ["2U", "2W", "2X", "3H", "3I"],
+      "code": "3j/probe.py",
+      "evidence": ["3j/checks.json"],
+      "scope": "Isolated ld64 synthetic stub recognition",
+      "result": "Valid stub linked, 3 negative cases rejected. No target execution."
     }
   ]
 }
