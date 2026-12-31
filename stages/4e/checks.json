@@ -1,0 +1,68 @@
+{
+  "actual_wrong_order_rejected": true,
+  "apple_linked_or_executed": false,
+  "cases_per_linux_variant": 10004,
+  "darwin_archive_index_symbols": [
+    "required_add",
+    "optional_add"
+  ],
+  "darwin_archive_static_members": [
+    "required.o",
+    "optional_strong.o"
+  ],
+  "linux_variants": {
+    "direct_strong_object": {
+      "cases": 10004,
+      "optional_member_selected": true,
+      "output_sha256": "8a975219522e540be5ae0099373364b90f37bcaf89467318f2678fe1c714a672"
+    },
+    "explicit_reference_to_weak_definition": {
+      "cases": 10004,
+      "optional_member_selected": true,
+      "output_sha256": "966e560135b90b32221786218c370f4066d3dfc60f7e59d2f153c2528449a9c9"
+    },
+    "explicit_strong_reference": {
+      "cases": 10004,
+      "optional_member_selected": true,
+      "output_sha256": "5523404b2e921bdd1f385757268542f1ca63f7bf02b83d676acb9d3bc5182a41"
+    },
+    "required_and_optional_same_archive": {
+      "cases": 10004,
+      "optional_member_selected": false,
+      "output_sha256": "0af61e82cc21a391f76da422e82e638065db61a3cede5553f72eb8fcb132224d"
+    },
+    "weak_reference_strong_archive": {
+      "cases": 10004,
+      "optional_member_selected": false,
+      "output_sha256": "0af61e82cc21a391f76da422e82e638065db61a3cede5553f72eb8fcb132224d"
+    },
+    "weak_reference_weak_archive": {
+      "cases": 10004,
+      "optional_member_selected": false,
+      "output_sha256": "0af61e82cc21a391f76da422e82e638065db61a3cede5553f72eb8fcb132224d"
+    }
+  },
+  "original_sources": [
+    {
+      "name": "consumer.c",
+      "sha": "047ba0729280c40e31e319cb3e5e55f2d0788163"
+    },
+    {
+      "name": "required.c",
+      "sha": "b60d321b2f842b4196430abe6904cf0c6d3e66ff"
+    },
+    {
+      "name": "optional_weak.c",
+      "sha": "b61e362df0c9a9900adec65d9889a3327ab3f626"
+    },
+    {
+      "name": "optional_strong.c",
+      "sha": "ee9bb2b703bb27ad15c9bd324e5547aa49cac39c"
+    },
+    {
+      "name": "driver.c",
+      "sha": "76b787a838003555a21539d4b69e939a1d957bb1"
+    }
+  ],
+  "physical_device_tested": false
+}

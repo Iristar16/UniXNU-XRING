@@ -726,6 +726,19 @@
       ],
       "scope": "Generic static weak-symbol metadata and ordinary AArch64 Linux linkage",
       "result": "80,032 cases match absence/weak/strong scenarios; two real link rejections. Apple objects inspected only."
+    },
+    {
+      "id": "4E",
+      "uses": [
+        "2V",
+        "4D"
+      ],
+      "code": "4e/probe.py",
+      "evidence": [
+        "4e/checks.json"
+      ],
+      "scope": "Ordinary static-archive extraction under weak versus strong references, Linux execution and Darwin metadata",
+      "result": "60,024 ordinary Linux cases match; weak-only references do not select optional archive members in this test; wrong order rejects. Darwin archive inspected only."
     }
   ]
 }
