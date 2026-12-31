@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2W 实验索引
+# UniXNU-XRING · 2B–2X 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2X · cctools 构建](2x/README.md)**　归档通过，ld64 要求链接 libSystem。
 
 **[2W · cctools 宿主依赖](2w/README.md)**　两库已构建，宿主链接和配置通过，尚未编译 cctools。
 

@@ -161,6 +161,14 @@
       "evidence": ["2w/checks.json"],
       "scope": "Isolated host dependencies and cctools configuration",
       "result": "Both libraries built. Host linking and configuration passed. cctools build pending."
+    },
+    {
+      "id": "2X",
+      "uses": ["2U", "2W"],
+      "code": "2x/build.sh",
+      "evidence": ["2x/checks.json"],
+      "scope": "Local cctools and synthetic Darwin archive checks",
+      "result": "Archive checks passed. ld64 requires libSystem."
     }
   ]
 }

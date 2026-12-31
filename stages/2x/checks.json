@@ -1,0 +1,32 @@
+{
+  "stage": "2X",
+  "source": "627072c3720a03efd0ce061161c10b0ca09b8fc7",
+  "cctools": "1030.6.3",
+  "ld64": "956.6",
+  "build_exit": 0,
+  "elapsed_seconds": 47.59,
+  "peak_mib": 369,
+  "archive_members": [
+    "extra.o",
+    "impl.o"
+  ],
+  "link_exits": [
+    1,
+    1
+  ],
+  "diagnostics": [
+    "undefined _twice",
+    "requires libSystem.dylib"
+  ],
+  "dylib_verified": false,
+  "initial_probe_exit": 1,
+  "diagnostic_probe_exit": 0,
+  "sha256": {
+    "ar": "a4c33c3eb86d2e3f0cd538c992a2205e994c02d852f9e5199bcf405f296cc982",
+    "ld": "7f06a152a3eb29dfda6ba707c11cab583eeafa5974f6c2290e8c5062b50c5c70",
+    "libtool": "425e3bafc3c91a70615817eb91c4093a74242012a9276a8c0ee2bd1fd56280ed",
+    "nm": "58e5b9996c806beb93795b7be661d1bdd1df12f63a6f68877e32c7ab360d45f7",
+    "lipo": "ec2cf7ba456b468093e20c80250b199f48cd3403909c0ab3e3ca0d82ffb04129",
+    "ranlib": "4865c81c53a4a20f4a9cba939f6c398b1a0480cae4dd2bad23994f98c449a11e"
+  }
+}

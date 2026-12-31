@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2W
+# UniXNU-XRING · Experiment index for 2B–2X
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2X · cctools build](2x/README.en.md)**　Archive checks passed. ld64 requires libSystem.
 
 **[2W · cctools host dependencies](2w/README.en.md)**　Both libraries built. Host linking and configuration passed. cctools build pending.
 
