@@ -572,6 +572,20 @@
       ],
       "scope": "Original standalone user-space three-stage synthetic pipeline",
       "result": "24,576 events conserved; 7,116 uniquely delivered, 1,840 record cases matched. Same outputs in optimized/UBSan host builds; no hardware."
+    },
+    {
+      "id": "3T",
+      "uses": [
+        "2O",
+        "3S"
+      ],
+      "code": "3t/probe.py",
+      "evidence": [
+        "3t/manifest.json",
+        "3t/checks.json"
+      ],
+      "scope": "Verified public Linux cross-toolchain and ordinary AArch64 user-mode emulation",
+      "result": "21 verified packages extracted privately; static and dynamic AArch64 ELF executions match host/reference; three negative controls reject. No target OS or hardware."
     }
   ]
 }

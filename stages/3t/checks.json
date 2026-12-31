@@ -1,0 +1,36 @@
+{
+  "compiler_target": "aarch64-linux-gnu",
+  "compiler_version": "14.2.0",
+  "elf": {
+    "aarch64_dynamic": {
+      "machine": 183,
+      "sha256": "dc778bafcf7d4d8992e9afbffd4cd0f2d474c006248b70d38a661ca45f9234bd",
+      "size": 70536
+    },
+    "aarch64_static": {
+      "machine": 183,
+      "sha256": "766f66d822c5159dca81b38afd804895b0015a5d1f4bd13b32d3d41fbbb438c6",
+      "size": 704568
+    },
+    "host": {
+      "machine": 62,
+      "sha256": "8678a3e0629183e3198e73bf011743b254f6cc3929fe566a81d8d1df7d7b32c1",
+      "size": 15952
+    }
+  },
+  "emulator_version": "qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "hardware_tested": false,
+  "negatives": {
+    "invalid_arch_option": true,
+    "malformed_file": true,
+    "wrong_machine": true
+  },
+  "outputs": {
+    "dynamic": "0316653ccfdaa989",
+    "host": "0316653ccfdaa989",
+    "independent": "0316653ccfdaa989",
+    "static": "0316653ccfdaa989"
+  },
+  "root_install": false,
+  "system_build": false
+}

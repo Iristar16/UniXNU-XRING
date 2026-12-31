@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–3S
+# UniXNU-XRING · Experiment index for 2B–3T
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -17,6 +17,8 @@
 **[3R · Generic robust record parsing](3r/README.en.md)**　121,000 synthetic inputs, zero mismatches; 6,000 endian pairs.
 
 **[3S · End-to-end standalone pipeline](3s/README.en.md)**　24,576 synthetic events, exact conservation and zero mismatches.
+
+**[3T · Generic AArch64 user-mode execution](3t/README.en.md)**　21 verified public packages, ordinary static/dynamic AArch64 ELF executed; no target OS or hardware.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 

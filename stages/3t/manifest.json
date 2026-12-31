@@ -1,0 +1,184 @@
+{
+  "index_sha256": "be3d7d96a040eda0505c1808cccc67f183bbc05dff0842c50f88e6c396557412",
+  "packages": [
+    {
+      "Package": "gcc-14-aarch64-linux-gnu",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/g/gcc-14-cross/gcc-14-aarch64-linux-gnu_14.2.0-19cross1_amd64.deb",
+      "Size": "21571468",
+      "SHA256": "489acd3a7479d7e55c01e7f3af10176b70a99ec8c2230ba63cacdbcf2e6e0692"
+    },
+    {
+      "Package": "cpp-14-aarch64-linux-gnu",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/g/gcc-14-cross/cpp-14-aarch64-linux-gnu_14.2.0-19cross1_amd64.deb",
+      "Size": "11203104",
+      "SHA256": "6610dda7938376fefcbc3b49c81cd23c82e86411a488e4c9a69c082f2acd714e"
+    },
+    {
+      "Package": "gcc-14-aarch64-linux-gnu-base",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/g/gcc-14-cross/gcc-14-aarch64-linux-gnu-base_14.2.0-19cross1_amd64.deb",
+      "Size": "49664",
+      "SHA256": "4a40a7a5429a03f58bdb1f49df9b7aeecb86770f5585d88dcf6a27b5979a6d5d"
+    },
+    {
+      "Package": "gcc-14-cross-base",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/gcc-14-cross-base_14.2.0-19cross1_all.deb",
+      "Size": "44884",
+      "SHA256": "a6c277ad0961c1e69bebd2509151733961ea49bb53ff64aa1dac72b5929babf0"
+    },
+    {
+      "Package": "binutils-aarch64-linux-gnu",
+      "Version": "2.44-3",
+      "Architecture": "amd64",
+      "Filename": "pool/main/b/binutils/binutils-aarch64-linux-gnu_2.44-3_amd64.deb",
+      "Size": "1686720",
+      "SHA256": "6e5a9be38121213dda42189a525db01aad4dc52194b577d7d73d659a5843ce6c"
+    },
+    {
+      "Package": "binutils-common",
+      "Version": "2.44-3",
+      "Architecture": "amd64",
+      "Filename": "pool/main/b/binutils/binutils-common_2.44-3_amd64.deb",
+      "Size": "2508768",
+      "SHA256": "002da5d23f8757dee97a2c0a40e0e1d4d85a43da094488ee2ee7068d4d3691f9"
+    },
+    {
+      "Package": "libgcc-14-dev-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libgcc-14-dev-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "2451584",
+      "SHA256": "44d31567993f2f138638e3088cc75240d13c7d8a2ebe69032aafd37bc35c7a6f"
+    },
+    {
+      "Package": "libc6-dev-arm64-cross",
+      "Version": "2.41-11cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/c/cross-toolchain-base/libc6-dev-arm64-cross_2.41-11cross1_all.deb",
+      "Size": "1616752",
+      "SHA256": "61e0b87dec4929abc9fb345ef324139498bf23ddbf0b10ca3a743b59c8ddf8bb"
+    },
+    {
+      "Package": "libc6-arm64-cross",
+      "Version": "2.41-11cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/c/cross-toolchain-base/libc6-arm64-cross_2.41-11cross1_all.deb",
+      "Size": "1168128",
+      "SHA256": "82cd3a0c6754d36cb5a7acbd9fa64c38080a681608c41165736dc88438acfc71"
+    },
+    {
+      "Package": "linux-libc-dev-arm64-cross",
+      "Version": "6.12.38-1cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/c/cross-toolchain-base/linux-libc-dev-arm64-cross_6.12.38-1cross1_all.deb",
+      "Size": "2445712",
+      "SHA256": "fd77c13fedf057038732ef1c4fc06edd753d08092fd5f92c4629551f1f69870f"
+    },
+    {
+      "Package": "libgcc-s1-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libgcc-s1-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "54056",
+      "SHA256": "272751f04dc1669c6368005ccea3496b28626c720c64c98980f705350f4c6b6b"
+    },
+    {
+      "Package": "libgomp1-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libgomp1-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "91696",
+      "SHA256": "6ef2c0825f2edd319d333fe6db721e1efa79bd595a5149c9f5a17af04dd40978"
+    },
+    {
+      "Package": "libitm1-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libitm1-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "26044",
+      "SHA256": "61e0bc450632165ef442d0db2902831c878fe24bb89f08e7257e02d4eff92b40"
+    },
+    {
+      "Package": "libatomic1-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libatomic1-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "10340",
+      "SHA256": "4a8636b3c0ab2b0a568d0b7fc6ab089d5b22f7a3e696fe8784acef594c88dc1c"
+    },
+    {
+      "Package": "libubsan1-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libubsan1-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "185724",
+      "SHA256": "c9f76887373bf39380605cdbbbe2942f4a2ba434eb4aefdf3a573d9bed930ffb"
+    },
+    {
+      "Package": "libstdc++6-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libstdc++6-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "545968",
+      "SHA256": "81e667b7dad2d378defcc502e9772fe4f435a27e62b7a33a20576885b02e9693"
+    },
+    {
+      "Package": "libasan8-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libasan8-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "435668",
+      "SHA256": "e223a6c4aa71aa8754abb845cba3de9ae175a213e36a98b67b1aad558ac818be"
+    },
+    {
+      "Package": "liblsan0-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/liblsan0-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "201368",
+      "SHA256": "31cb9c474a78ea3233e4ea87badadc33f0c7e48934e39965437091f7f6d5ab78"
+    },
+    {
+      "Package": "libtsan2-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libtsan2-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "415676",
+      "SHA256": "a93d548f6a34d1afb6f1dda193fe841c0d6225363af55e6106f333986c906169"
+    },
+    {
+      "Package": "libhwasan0-arm64-cross",
+      "Version": "14.2.0-19cross1",
+      "Architecture": "all",
+      "Filename": "pool/main/g/gcc-14-cross/libhwasan0-arm64-cross_14.2.0-19cross1_all.deb",
+      "Size": "255940",
+      "SHA256": "c0a783cec783df2ac0bae56887f3afd43f2f0047daf0aa8e51cb3147c2bcbbac"
+    },
+    {
+      "Package": "qemu-user",
+      "Version": "1:10.0.13+ds-0+deb13u1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/q/qemu/qemu-user_10.0.13+ds-0+deb13u1_amd64.deb",
+      "Size": "71089852",
+      "SHA256": "ca6ede739327a20ae5a3498230c8a3a9a072c586e131bc6bcc1201eb1725e336"
+    }
+  ],
+  "total_bytes": 118059116,
+  "inrelease_sha256": "bfacad4ca61899ce20d4a0d439f29339f66541561b67506364efb88e27dee870",
+  "release_sha256": "85db0e6a65df5e63f8fc362ea469eac0f123df5b639a7eefdd08435cac082e83",
+  "release_origin": "Debian",
+  "release_codename": "trixie",
+  "release_date": "2026-11-21",
+  "signatures_verified": 3,
+  "keyring": "Debian distribution archive keyring",
+  "extraction_only": true,
+  "maintainer_scripts_executed": false,
+  "binfmt_registered": false
+}
