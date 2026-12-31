@@ -1,0 +1,32 @@
+{
+  "accepted": 20102,
+  "cases": 121000,
+  "categories": {
+    "bad_endian": 12000,
+    "bad_padding": 2,
+    "count_overflow": 12000,
+    "duplicate_id": 2,
+    "header_reserved": 12000,
+    "length_overflow": 12000,
+    "magic": 12000,
+    "max_payload": 2,
+    "oversized_packet": 2,
+    "payload_oversize": 2,
+    "random_bitflip": 12000,
+    "random_bytes": 3000,
+    "record_length": 10994,
+    "trailing": 2,
+    "truncated": 12000,
+    "valid_big": 6000,
+    "valid_little": 6000,
+    "zero_id": 10994
+  },
+  "device_tested": false,
+  "endian_pair_count": 6000,
+  "input_sha256": "001fce543b5e60c869c85a7b37672ffa347adc0f30f5cfe64a7598143e01cd82",
+  "mismatches": 0,
+  "output_sha256": "3f80dacca0fda133ad719121c4e2f00d03b1cde2295cf30ae75c188873bc3374",
+  "rejected": 100898,
+  "seed": 319,
+  "system_format": false
+}

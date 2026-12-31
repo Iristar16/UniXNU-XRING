@@ -543,6 +543,21 @@
       ],
       "scope": "Independent bounded event-queue fairness model with synthetic sequential traces",
       "result": "255,212 operations match reference; 100,262 accepted records delivered once; strict-priority starvation reproduced. Concurrent execution and hardware not tested."
+    },
+    {
+      "id": "3R",
+      "uses": [
+        "2F",
+        "2G",
+        "3P",
+        "3Q"
+      ],
+      "code": "3r/probe.py",
+      "evidence": [
+        "3r/checks.json"
+      ],
+      "scope": "Synthetic application record parsing, encoding and independent oracle",
+      "result": "121,000 input decisions/digests matched; 6,000 endian pairs. Format validity is not content integrity."
     }
   ]
 }
