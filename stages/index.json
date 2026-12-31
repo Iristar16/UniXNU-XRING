@@ -145,6 +145,14 @@
       "evidence": ["2u/checks.json"],
       "scope": "Patched compiler and synthetic object header checks",
       "result": "All 4 features passed. Full toolchain verification pending."
+    },
+    {
+      "id": "2V",
+      "uses": ["2Q", "2U"],
+      "code": "2v/probe.py",
+      "evidence": ["2v/checks.json"],
+      "scope": "Generic arm64 archive member selection and user-space linking",
+      "result": "LLVM 18 selected the required archive member. Pinned cctools remains unverified."
     }
   ]
 }

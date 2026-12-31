@@ -2,6 +2,8 @@
 
 **简体中文** · [English](README.en.md)
 
+**[2V · Darwin 归档链接](stages/2v/README.md)**　LLVM 18 按需提取归档成员，指定版 cctools 尚未验收。
+
 **[2U · 专用 Clang 验收](stages/2u/README.md)**　4 项专用特性通过，完整工具链尚未验收。
 
 **[2T · Clang 配置](stages/2t/README.md)**　3136 步空跑通过，已启动一次受限编译，尚未验收编译器。
@@ -38,7 +40,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 
 ## 当前结论
 
-**[阶段 2B–2U · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
+**[阶段 2B–2V · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
 
 **第二阶段 A · ARM64 UEFI 诊断程序已在 QEMU 中运行并返回固件菜单。** 5 个模拟场景、5 项 Zig 测试通过。Q81A 数据来自嵌入的原厂设备树样本。没有在真机上验证启动、Recovery、桌面或外设。仓库没有刷机包，请勿把中间文件写入设备。
 

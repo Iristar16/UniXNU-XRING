@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2U 实验索引
+# UniXNU-XRING · 2B–2V 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2V · Darwin 归档链接](2v/README.md)**　LLVM 18 按需提取归档成员，指定版 cctools 尚未验收。
 
 **[2U · 专用 Clang 验收](2u/README.md)**　4 项专用特性通过，完整工具链尚未验收。
 

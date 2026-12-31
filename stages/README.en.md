@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2U
+# UniXNU-XRING · Experiment index for 2B–2V
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2V · Darwin archive linking](2v/README.en.md)**　LLVM 18 selected the required archive member. Pinned cctools remains unverified.
 
 **[2U · Patched Clang verification](2u/README.en.md)**　All 4 features passed. Full toolchain verification pending.
 
