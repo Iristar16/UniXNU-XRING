@@ -739,6 +739,21 @@
       ],
       "scope": "Ordinary static-archive extraction under weak versus strong references, Linux execution and Darwin metadata",
       "result": "60,024 ordinary Linux cases match; weak-only references do not select optional archive members in this test; wrong order rejects. Darwin archive inspected only."
+    },
+    {
+      "id": "4F",
+      "uses": [
+        "3G",
+        "3Y",
+        "3Z",
+        "4B"
+      ],
+      "code": "4f/probe.py",
+      "evidence": [
+        "4f/checks.json"
+      ],
+      "scope": "Independent ordinary C++ class/virtual ABI comparison and generic Linux arithmetic execution",
+      "result": "Three target class/thunk layouts and six disabled-mode rejections; enabled static probes expose runtime dependencies. 30,012 ordinary executions match. Apple static only."
     }
   ]
 }

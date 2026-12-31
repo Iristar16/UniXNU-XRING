@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–4E
+# UniXNU-XRING · Experiment index for 2B–4F
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -41,6 +41,8 @@
 **[4D · Ordinary weak-symbol comparison](4d/README.en.md)**　Eight objects; 80,032 Linux case executions match, two actual link errors reject.
 
 **[4E · Weak archive member selection](4e/README.en.md)**　60,024 Linux case executions; explicit reference versus weak archive selection.
+
+**[4F · Ordinary C++ virtual ABI comparison](4f/README.en.md)**　Class and thunk offsets differ across targets; 30,012 generic Linux/native executions match.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 

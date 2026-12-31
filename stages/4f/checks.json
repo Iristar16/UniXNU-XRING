@@ -1,0 +1,79 @@
+{
+  "actual_device_tested": false,
+  "apple_linked_or_executed": false,
+  "cases_per_run": 10004,
+  "layouts": {
+    "aarch64-linux-gnu": {
+      "derived_size_align": [
+        64,
+        16
+      ],
+      "enabled_exceptions_has_undefined_cxa_throw": true,
+      "enabled_rtti_has_undefined_dynamic_cast": true,
+      "exceptions_disabled_rejection": true,
+      "left_size_align": [
+        48,
+        16
+      ],
+      "right_size_align": [
+        16,
+        8
+      ],
+      "right_thunk_symbol": "_ZThn40_N7Derived5rightEj",
+      "rtti_disabled_rejection": true,
+      "this_adjust_bytes": 40
+    },
+    "arm64-apple-macos13.0": {
+      "derived_size_align": [
+        40,
+        8
+      ],
+      "enabled_exceptions_has_undefined_cxa_throw": true,
+      "enabled_rtti_has_undefined_dynamic_cast": true,
+      "exceptions_disabled_rejection": true,
+      "left_size_align": [
+        24,
+        8
+      ],
+      "right_size_align": [
+        16,
+        8
+      ],
+      "right_thunk_symbol": "__ZThn24_N7Derived5rightEj",
+      "rtti_disabled_rejection": true,
+      "this_adjust_bytes": 24
+    },
+    "x86_64-linux-gnu": {
+      "derived_size_align": [
+        64,
+        16
+      ],
+      "enabled_exceptions_has_undefined_cxa_throw": true,
+      "enabled_rtti_has_undefined_dynamic_cast": true,
+      "exceptions_disabled_rejection": true,
+      "left_size_align": [
+        48,
+        16
+      ],
+      "right_size_align": [
+        16,
+        8
+      ],
+      "right_thunk_symbol": "_ZThn40_N7Derived5rightEj",
+      "rtti_disabled_rejection": true,
+      "this_adjust_bytes": 40
+    }
+  },
+  "linux_execution": {
+    "dynamic": {
+      "cases": 10004,
+      "output_sha256": "2745df47e9879706a71920f0c88f7705958711cec7f440e32793000b2302dfb2"
+    },
+    "static": {
+      "cases": 10004,
+      "output_sha256": "2745df47e9879706a71920f0c88f7705958711cec7f440e32793000b2302dfb2"
+    }
+  },
+  "native_reference_match": true,
+  "sdk_used": false
+}
