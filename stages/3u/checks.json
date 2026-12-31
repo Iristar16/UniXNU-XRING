@@ -1,0 +1,168 @@
+{
+  "architecture_runs": 2,
+  "compiler_target": "aarch64-linux-gnu",
+  "compiler_version": "14.2.0",
+  "emulator": "qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "end_to_end": {
+    "dynamic": {
+      "canonical_json_sha256": "be68290a02ca3f94814ba8ac4603db57c903712212567971fc09abf385bea951",
+      "delivery_order_sha256": "c5df7f907ef03a71695ab66583032c78b75e51633bf660103af9b9aff02e74ff",
+      "input_events": 24576,
+      "matching_published_json": true,
+      "record_output_sha256": "ebb8aba1ba830161fee737619ff43a9a4d9e30ba98fa01205e0e5ca27350096c",
+      "scenarios": 96
+    },
+    "static": {
+      "canonical_json_sha256": "be68290a02ca3f94814ba8ac4603db57c903712212567971fc09abf385bea951",
+      "delivery_order_sha256": "c5df7f907ef03a71695ab66583032c78b75e51633bf660103af9b9aff02e74ff",
+      "input_events": 24576,
+      "matching_published_json": true,
+      "record_output_sha256": "ebb8aba1ba830161fee737619ff43a9a4d9e30ba98fa01205e0e5ca27350096c",
+      "scenarios": 96
+    }
+  },
+  "individual": {
+    "dynamic": {
+      "3p": {
+        "cases": 162817,
+        "elf": {
+          "bytes": 70784,
+          "interpreter": true,
+          "machine": 183,
+          "sha256": "bfa69d6fe8dec74e19b40b8095f9380e8ac214c219c10bcd138ed65f89b6513c",
+          "type": 3
+        },
+        "input_sha256": "6ac36088e16bffe6c6248ec0e2938cc893000cf31a65c8c276fcc9e53fc9d906",
+        "matching_published_json": true,
+        "output_sha256": "c00cb9f0fb289de84f1340abec57f55b8e4586571291b02f00924c42ad87620e"
+      },
+      "3q": {
+        "cases": 255212,
+        "elf": {
+          "bytes": 71000,
+          "interpreter": true,
+          "machine": 183,
+          "sha256": "37a460640e65c8b93c0b0324252a685afcc614f8874dea533db3737d9de49b3b",
+          "type": 3
+        },
+        "input_sha256": "fa1023e287751931ae9f6714c452482e733683d5816a7ec3a16d96ffa915e658",
+        "matching_published_json": true,
+        "output_sha256": "67de66cff0432f8c0cf85c06c52d683b3a8b6b3a5615cf36475fbe379a537c36"
+      },
+      "3r": {
+        "cases": 121000,
+        "elf": {
+          "bytes": 70872,
+          "interpreter": true,
+          "machine": 183,
+          "sha256": "57bb283ca16ef167cced406d1f5c2902a616e75cd9e890b7abde56fd73246c64",
+          "type": 3
+        },
+        "input_sha256": "001fce543b5e60c869c85a7b37672ffa347adc0f30f5cfe64a7598143e01cd82",
+        "matching_published_json": true,
+        "output_sha256": "3f80dacca0fda133ad719121c4e2f00d03b1cde2295cf30ae75c188873bc3374"
+      }
+    },
+    "static": {
+      "3p": {
+        "cases": 162817,
+        "elf": {
+          "bytes": 774888,
+          "interpreter": false,
+          "machine": 183,
+          "sha256": "3ef3542aba9fb93da1797e3344110221e3eb698867ed74df9049e0ef6aaa7b4f",
+          "type": 2
+        },
+        "input_sha256": "6ac36088e16bffe6c6248ec0e2938cc893000cf31a65c8c276fcc9e53fc9d906",
+        "matching_published_json": true,
+        "output_sha256": "c00cb9f0fb289de84f1340abec57f55b8e4586571291b02f00924c42ad87620e"
+      },
+      "3q": {
+        "cases": 255212,
+        "elf": {
+          "bytes": 775088,
+          "interpreter": false,
+          "machine": 183,
+          "sha256": "dbb594ec45c825a436f9da347f6a85558e0b350a564fa6969686d02ecd950014",
+          "type": 2
+        },
+        "input_sha256": "fa1023e287751931ae9f6714c452482e733683d5816a7ec3a16d96ffa915e658",
+        "matching_published_json": true,
+        "output_sha256": "67de66cff0432f8c0cf85c06c52d683b3a8b6b3a5615cf36475fbe379a537c36"
+      },
+      "3r": {
+        "cases": 121000,
+        "elf": {
+          "bytes": 705160,
+          "interpreter": false,
+          "machine": 183,
+          "sha256": "b4db26a9c602f93fe6e2e66162309424f256f72946664d94533311ebbd6c066d",
+          "type": 2
+        },
+        "input_sha256": "001fce543b5e60c869c85a7b37672ffa347adc0f30f5cfe64a7598143e01cd82",
+        "matching_published_json": true,
+        "output_sha256": "3f80dacca0fda133ad719121c4e2f00d03b1cde2295cf30ae75c188873bc3374"
+      }
+    }
+  },
+  "per_architecture_individual_cases": 539029,
+  "physical_device_tested": false,
+  "target_os_tested": false,
+  "verified_inputs": [
+    {
+      "file": "tick_math.c",
+      "sha": "9eeca6218632732d95d8054e68d2139d657b8ce6",
+      "stage": "3p"
+    },
+    {
+      "file": "probe.py",
+      "sha": "1e2e6d777a89a16210f0a88f1b850674b8ec87b8",
+      "stage": "3p"
+    },
+    {
+      "file": "checks.json",
+      "sha": "d1180baa379d4564137a7cb28c5f635f6d28c91e",
+      "stage": "3p"
+    },
+    {
+      "file": "event_queue.c",
+      "sha": "6f45e9cfdd9a4226a1b0dbf2dbcdcac756ae2b3d",
+      "stage": "3q"
+    },
+    {
+      "file": "probe.py",
+      "sha": "3f54b6477986115134bcf5324714854784d90281",
+      "stage": "3q"
+    },
+    {
+      "file": "checks.json",
+      "sha": "f7a1da7b29098c179a73c3ca1808333c3c2f03de",
+      "stage": "3q"
+    },
+    {
+      "file": "record.c",
+      "sha": "2a5ad337a9c0b74b1599afc78e39213e0b3f7912",
+      "stage": "3r"
+    },
+    {
+      "file": "probe.py",
+      "sha": "16555bc8dd34a1b26d43b823c90eda4abe71f0f7",
+      "stage": "3r"
+    },
+    {
+      "file": "checks.json",
+      "sha": "536d42e22519acd2fa360c9c4575e26bfa8505fd",
+      "stage": "3r"
+    },
+    {
+      "file": "probe.py",
+      "sha": "f9e8ae9da12834f661685104bfc937bf84aacdb3",
+      "stage": "3s"
+    },
+    {
+      "file": "checks.json",
+      "sha": "14e3bf133f9f09f5a21bb06cb6de98bcda0f3316",
+      "stage": "3s"
+    }
+  ]
+}

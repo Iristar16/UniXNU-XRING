@@ -586,6 +586,22 @@
       ],
       "scope": "Verified public Linux cross-toolchain and ordinary AArch64 user-mode emulation",
       "result": "21 verified packages extracted privately; static and dynamic AArch64 ELF executions match host/reference; three negative controls reject. No target OS or hardware."
+    },
+    {
+      "id": "3U",
+      "uses": [
+        "3P",
+        "3Q",
+        "3R",
+        "3S",
+        "3T"
+      ],
+      "code": "3u/probe.py",
+      "evidence": [
+        "3u/checks.json"
+      ],
+      "scope": "QEMU generic AArch64 Linux user-mode differential execution",
+      "result": "539,029 cases per static/dynamic configuration plus two 96-scenario pipelines exactly match published host records. No target OS or hardware."
     }
   ]
 }
