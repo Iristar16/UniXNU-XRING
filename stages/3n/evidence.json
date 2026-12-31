@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "source": "https://github.com/apple-oss-distributions/distribution-macOS/tree/rel/macOS-26",
+  "manifests": [
+    {
+      "sha": "83390100289cedfe669c31a96c94326d31afa1ed",
+      "tree": "5d01aa8dad6d80529d54d7c8b3c86a5509c22357",
+      "release": "macOS 26.5",
+      "date": "2026-06-17T23:37:53Z",
+      "AvailabilityVersions": "149b1777f3e8c2133042d8e188f72e3adf6a7110",
+      "IOKitUser": "23a611d9d194b63465f6df2abfdda63d71c87e97",
+      "Libc": "4e34d0559e3a1b081afeb8604d9e204a1f31321d",
+      "Libsystem": "c23b51183e46e613375dc7639fb4bf11fbf59ba8",
+      "xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+    },
+    {
+      "sha": "9c3c91eadd7417bc51c2d6c7bdaf8ce7dd902101",
+      "tree": "793a4dead377b07b32d734dcc297a462f483df2e",
+      "release": "macOS 26.4",
+      "date": "2026-04-17T01:02:52Z",
+      "AvailabilityVersions": "149b1777f3e8c2133042d8e188f72e3adf6a7110",
+      "IOKitUser": "323ead896d04424f87184d8f6ff0cce811aab106",
+      "Libc": "71bbe350ab79eef58113991d817ccc6165061a64",
+      "Libsystem": "c23b51183e46e613375dc7639fb4bf11fbf59ba8",
+      "xnu": "5c306bec31e314fa4d8bbdafb2f6f5a6b7e7b291"
+    },
+    {
+      "sha": "2bd8ce075077e903664f8e54ab9321c4a5157053",
+      "tree": "6c93b98e665c1d86ce03ce8f418d6960e7f4f0ca",
+      "release": "macOS 26.3",
+      "date": "2026-02-25T05:30:27Z",
+      "AvailabilityVersions": "97f1225840fe7e2d97371c8e8beff6e149fce595",
+      "IOKitUser": "5f4fb0c9a595ad846f39d29330c07053a85364b6",
+      "Libc": "1103367a8dc1949a6f77e8f2d1ba16b24e803c7a",
+      "Libsystem": "c23b51183e46e613375dc7639fb4bf11fbf59ba8",
+      "xnu": "043036a2b3718f7f0be807e2870f8f47d3fa0796"
+    },
+    {
+      "sha": "412b1a8fa79a210830c8993e8b98755f90ff29ba",
+      "tree": "fdf2b660058619df5f1b0e396f685ab08a62cf76",
+      "release": "macOS 26.2",
+      "date": "2026-01-07T23:29:23Z",
+      "AvailabilityVersions": "97f1225840fe7e2d97371c8e8beff6e149fce595",
+      "IOKitUser": "95922c71132610505707c5b6067d43c408c83779",
+      "Libc": "1103367a8dc1949a6f77e8f2d1ba16b24e803c7a",
+      "Libsystem": "c23b51183e46e613375dc7639fb4bf11fbf59ba8",
+      "xnu": "4d495c6e23c53686cf65f45067f79024cf5dcee8"
+    },
+    {
+      "sha": "21486ba58953d99b1d57aaf2e2476b3b6ee1afda",
+      "tree": "5054e65e538cef10c4e2827844c46e0986f820de",
+      "release": "macOS 26.1",
+      "date": "2025-12-01T21:01:36Z",
+      "AvailabilityVersions": "97f1225840fe7e2d97371c8e8beff6e149fce595",
+      "IOKitUser": "adf351300eff01973adb3258d1d9d908affe2748",
+      "Libc": "1103367a8dc1949a6f77e8f2d1ba16b24e803c7a",
+      "Libsystem": "c23b51183e46e613375dc7639fb4bf11fbf59ba8",
+      "xnu": "bbb1b6f9e71b8cdde6e5cd6f4841f207dee3d828"
+    },
+    {
+      "sha": "4e290a9b9d3723c65d2a606223d41eb90ecdbf99",
+      "tree": "f30bb48460fe64e0d15db59d972e95cbc287346f",
+      "release": "macOS 26.0",
+      "date": "2025-10-22T03:58:39Z",
+      "AvailabilityVersions": "97f1225840fe7e2d97371c8e8beff6e149fce595",
+      "IOKitUser": "1a6b2d14f7834563cc677d181c1a2f4cdfdf49dc",
+      "Libc": "55b54c0a0c37b3b24393b42b90a4c561d6c606b1",
+      "Libsystem": "c23b51183e46e613375dc7639fb4bf11fbf59ba8",
+      "xnu": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea"
+    },
+    {
+      "sha": "ff4cbb7de05235541b953471368ceb87b4106a85",
+      "tree": "0d2fff83a1e2bb43b2ce6cdd2bb2e98ff689ba94",
+      "release": "macOS 26.0",
+      "date": "2025-10-16T22:56:59Z",
+      "AvailabilityVersions": "97f1225840fe7e2d97371c8e8beff6e149fce595",
+      "IOKitUser": "1a6b2d14f7834563cc677d181c1a2f4cdfdf49dc",
+      "Libc": "55b54c0a0c37b3b24393b42b90a4c561d6c606b1",
+      "Libsystem": "c23b51183e46e613375dc7639fb4bf11fbf59ba8",
+      "xnu": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea"
+    }
+  ],
+  "release_tags": [
+    {
+      "repo": "apple-oss-distributions/AvailabilityVersions",
+      "tag": "AvailabilityVersions-157.2",
+      "tag_object": "66c830b6a48c6754b65968a7fea68be1842f1abc",
+      "commit": "149b1777f3e8c2133042d8e188f72e3adf6a7110"
+    },
+    {
+      "repo": "apple-oss-distributions/xnu",
+      "tag": "xnu-12377.121.6",
+      "tag_object": "9b6e7590204b89788e28b137ddfc897bb1292d8b",
+      "commit": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+    }
+  ],
+  "libc_26_4_to_26_5": [
+    {
+      "path": "xcodescripts/generate_features.pl",
+      "earlier_blob": "855f5774b74fcb6962e43317cd19e89147392dac",
+      "matched_release_blob": "855f5774b74fcb6962e43317cd19e89147392dac",
+      "identical": true
+    },
+    {
+      "path": "Platforms/macosx/Makefile.inc",
+      "earlier_blob": "32dd4bba0fdc520f243ac3acb54425b97600f85f",
+      "matched_release_blob": "32dd4bba0fdc520f243ac3acb54425b97600f85f",
+      "identical": true
+    },
+    {
+      "path": "Platforms/iphoneos/Makefile.inc",
+      "earlier_blob": "16cfa88d81058159a66b6f41035306ee94611407",
+      "matched_release_blob": "16cfa88d81058159a66b6f41035306ee94611407",
+      "identical": true
+    },
+    {
+      "path": "Platforms/driverkit/Makefile.inc",
+      "earlier_blob": "8f827c3815f055c7c83c250e476c923ce4af7cc9",
+      "matched_release_blob": "8f827c3815f055c7c83c250e476c923ce4af7cc9",
+      "identical": true
+    },
+    {
+      "path": "include/sys/cdefs.h",
+      "earlier_blob": "b6c7681d1b34b7428be6b4d310d2aebc383e402f",
+      "matched_release_blob": "b6c7681d1b34b7428be6b4d310d2aebc383e402f",
+      "identical": true
+    },
+    {
+      "path": "APPLE_LICENSE",
+      "earlier_blob": "fe81a60cae982c042a69f97623b427666c455093",
+      "matched_release_blob": "fe81a60cae982c042a69f97623b427666c455093",
+      "identical": true
+    }
+  ],
+  "availability_repo_license_metadata": null,
+  "availability_root_license_file_found": false,
+  "availability_cli_executed": false,
+  "availability_redistributed": false,
+  "target_compatibility_tested": false,
+  "sdk_assembled": false,
+  "hardware_tested": false
+}

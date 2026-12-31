@@ -1,0 +1,86 @@
+{
+  "scope": "offline public metadata assertions only",
+  "pass_count": 20,
+  "tests": [
+    {
+      "case": "macOS 26.5 metadata 8339010",
+      "pass": true
+    },
+    {
+      "case": "macOS 26.4 metadata 9c3c91e",
+      "pass": true
+    },
+    {
+      "case": "macOS 26.3 metadata 2bd8ce0",
+      "pass": true
+    },
+    {
+      "case": "macOS 26.2 metadata 412b1a8",
+      "pass": true
+    },
+    {
+      "case": "macOS 26.1 metadata 21486ba",
+      "pass": true
+    },
+    {
+      "case": "macOS 26.0 metadata 4e290a9",
+      "pass": true
+    },
+    {
+      "case": "macOS 26.0 metadata ff4cbb7",
+      "pass": true
+    },
+    {
+      "case": "26.5 pinned XNU release",
+      "pass": true
+    },
+    {
+      "case": "26.5 pinned AvailabilityVersions release",
+      "pass": true
+    },
+    {
+      "case": "26.4 and 26.5 share availability source",
+      "pass": true
+    },
+    {
+      "case": "26.4 vs 26.5 XNU differs",
+      "pass": true
+    },
+    {
+      "case": "26.4 vs 26.5 Libc commits differ",
+      "pass": true
+    },
+    {
+      "case": "unchanged input xcodescripts/generate_features.pl",
+      "pass": true
+    },
+    {
+      "case": "unchanged input Platforms/macosx/Makefile.inc",
+      "pass": true
+    },
+    {
+      "case": "unchanged input Platforms/iphoneos/Makefile.inc",
+      "pass": true
+    },
+    {
+      "case": "unchanged input Platforms/driverkit/Makefile.inc",
+      "pass": true
+    },
+    {
+      "case": "unchanged input include/sys/cdefs.h",
+      "pass": true
+    },
+    {
+      "case": "unchanged input APPLE_LICENSE",
+      "pass": true
+    },
+    {
+      "case": "older release not equivalent",
+      "pass": true
+    },
+    {
+      "case": "metadata does not grant execution or integration evidence",
+      "pass": true
+    }
+  ]
+}

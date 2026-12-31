@@ -490,6 +490,20 @@
       ],
       "scope": "Public header provenance and standalone POSIX generator; host fixtures only",
       "result": "33/33 checks; genuine alias generator dependency identified but not installed; no target header closure."
+    },
+    {
+      "id": "3N",
+      "uses": [
+        "3L",
+        "3M"
+      ],
+      "code": "3n/probe.py",
+      "evidence": [
+        "3n/evidence.json",
+        "3n/checks.json"
+      ],
+      "scope": "Official distribution provenance and fixed-source metadata only",
+      "result": "7 release manifests, two exact source tags, six unchanged inputs; 20 offline assertions passed. No CLI or target compatibility tested."
     }
   ]
 }
