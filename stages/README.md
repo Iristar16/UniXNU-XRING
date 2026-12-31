@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2Y 实验索引
+# UniXNU-XRING · 2B–2Z 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2Z · MIG 生成](2z/README.md)**　加法接口生成成功，未知类型被拒绝。
 
 **[2Y · 归档复核](2y/README.md)**　3 组静态实验通过，动态链接仍受阻。
 

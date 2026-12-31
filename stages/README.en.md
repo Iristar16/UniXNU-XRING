@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2Y
+# UniXNU-XRING · Experiment index for 2B–2Z
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2Z · MIG generation](2z/README.en.md)**　Sum interface generated. Unknown type rejected.
 
 **[2Y · Archive replay](2y/README.en.md)**　All 3 archive cases passed. Dynamic linking remains blocked.
 

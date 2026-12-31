@@ -177,6 +177,14 @@
       "evidence": ["2y/checks.json"],
       "scope": "Archive extraction and dependency inventory",
       "result": "All 3 archive cases passed. Dynamic linking remains blocked."
+    },
+    {
+      "id": "2Z",
+      "uses": ["2W", "2Y"],
+      "code": "2z/build.sh",
+      "evidence": ["2z/checks.json"],
+      "scope": "Synthetic MIG text generation",
+      "result": "Sum interface generated. Unknown type rejected."
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "stage": "2Z",
+  "tag": "bootstrap_cmds-138",
+  "commit": "c71d2d72f48995baaea76148f61002e5299841de",
+  "tree": "f4e667773b114ddd158d8e2b2533126c352be211",
+  "migcom_sha256": "5a0166647bb358700a1e4e4d1fca8817a39f59a7b5eeb3e10093f8d7942dc54e",
+  "build_exit": 0,
+  "implicit_linux_exit": 1,
+  "explicit_target": "arm64-apple-macos13.0",
+  "driver_exits": [
+    0,
+    1
+  ],
+  "message": 81000,
+  "generated_code_compiled": false,
+  "service_access": false
+}
