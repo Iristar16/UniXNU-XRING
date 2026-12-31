@@ -769,6 +769,34 @@
       ],
       "scope": "Generic fixed-byte ordinary C/C++ interface and differential user-space experiment",
       "result": "168,000 case executions match; 24,000 accepted and 32,000 rejected per build, output mutation checks passed. Apple static only."
+    },
+    {
+      "id": "4H",
+      "uses": [
+        "3G",
+        "3K",
+        "3N",
+        "3O",
+        "3T",
+        "3U",
+        "3V",
+        "3Y",
+        "3Z",
+        "4A",
+        "4B",
+        "4C",
+        "4D",
+        "4E",
+        "4F",
+        "4G"
+      ],
+      "code": "4h/probe.py",
+      "evidence": [
+        "4h/pins.json",
+        "4h/checks.json"
+      ],
+      "scope": "Pinned recorded-evidence acceptance gate and explicit claim limits",
+      "result": "30 exact evidence blobs, 18 rejection controls, four supported recorded-evidence categories, six unsupported target claims. No system or device verification created."
     }
   ]
 }

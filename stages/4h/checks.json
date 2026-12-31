@@ -1,0 +1,47 @@
+{
+  "blocked_claims": {
+    "authorized_compatible_target_system_libraries": "not_established",
+    "complete_target_headers_sdk": "not_established",
+    "generated_target_code_compilation": "not_established",
+    "macos_boot_or_handoff": "not_established",
+    "physical_xring_hardware_functionality": "not_established",
+    "target_system_build_or_link": "not_established"
+  },
+  "negative_controls": {
+    "altered_blob": true,
+    "boolean_as_integer": true,
+    "differential_mismatch": true,
+    "duplicate_pin": true,
+    "missing_evidence": true,
+    "overstated_device": true,
+    "overstated_target_boot": true,
+    "refuse_authorized_compatible_target_system_libraries": true,
+    "refuse_complete_target_headers_sdk": true,
+    "refuse_generated_target_code_compilation": true,
+    "refuse_macos_boot_or_handoff": true,
+    "refuse_physical_xring_hardware_functionality": true,
+    "refuse_target_system_build_or_link": true,
+    "unknown_claim": true,
+    "unsafe_path": true,
+    "wrong_count": true,
+    "wrong_execution_origin": true,
+    "wrong_snapshot": true
+  },
+  "note": "Recorded evidence only; counts overlap across experiments and must not be added as unique cases.",
+  "observations": {
+    "emulated_individual_cases_per_link_configuration": 539029,
+    "fixed_byte_cases_per_configuration": 56000,
+    "host_math_cases": 162817,
+    "synthetic_pipeline_input_events": 24576,
+    "thread_event_executions_across_configurations": 2052000
+  },
+  "snapshot_commit": "d696cfc1de5ecf101279e70bf29d01909508e5fb",
+  "snapshot_stage_count": 55,
+  "supported_claims": {
+    "apple_arm64_compiler_layout": "verified_static_compiler_observations",
+    "generic_linux_aarch64_user_mode": "verified_emulated_linux_user_space",
+    "host_generator_and_math": "verified_host_experiments",
+    "public_source_provenance": "verified_public_metadata"
+  },
+  "verified_blobs": 30
+}

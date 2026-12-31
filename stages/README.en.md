@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–4G
+# UniXNU-XRING · Experiment index for 2B–4H
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -45,6 +45,8 @@
 **[4F · Ordinary C++ virtual ABI comparison](4f/README.en.md)**　Class and thunk offsets differ across targets; 30,012 generic Linux/native executions match.
 
 **[4G · Ordinary fixed-byte ABI boundary](4g/README.en.md)**　168,000 input executions; canonical outputs unaffected by differing internal layouts.
+
+**[4H · Evidence gate](4h/README.en.md)**　30 exact evidence blobs, 18 rejection controls and explicit target readiness boundaries.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 
