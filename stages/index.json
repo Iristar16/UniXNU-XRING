@@ -602,6 +602,20 @@
       ],
       "scope": "QEMU generic AArch64 Linux user-mode differential execution",
       "result": "539,029 cases per static/dynamic configuration plus two 96-scenario pipelines exactly match published host records. No target OS or hardware."
+    },
+    {
+      "id": "3V",
+      "uses": [
+        "3Q",
+        "3T",
+        "3U"
+      ],
+      "code": "3v/probe.py",
+      "evidence": [
+        "3v/checks.json"
+      ],
+      "scope": "Independent concurrent SPSC ordinary user-space queue on native and emulated architectures",
+      "result": "90 scenarios, 2,052,000 synthetic events across three builds; six negative arguments per build rejected. Not physical ARM memory-model proof."
     }
   ]
 }

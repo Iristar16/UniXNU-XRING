@@ -22,6 +22,8 @@
 
 **[3U · AArch64 跨架构差分执行](stages/3u/README.md)**　每种链接配置 539,029 用例及完整流水线与本机记录精确一致。
 
+**[3V · 普通并发 SPSC 队列](stages/3v/README.md)**　三个构建并发执行 2,052,000 个合成事件零差异。
+
 **[3K · 公开头文件](stages/3k/README.md)**　3 个固定源码树中找到部分声明，依赖不完整，暂停编译。
 
 **[3J · 启用 TAPI 的 ld64](stages/3j/README.md)**　有效桩链接成功，3 组错误桩被拒，未运行产物。
@@ -90,7 +92,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 
 ## 当前结论
 
-**[阶段 2B–3U · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
+**[阶段 2B–3V · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
 
 **第二阶段 A · ARM64 UEFI 诊断程序已在 QEMU 中运行并返回固件菜单。** 5 个模拟场景、5 项 Zig 测试通过。Q81A 数据来自嵌入的原厂设备树样本。没有在真机上验证启动、Recovery、桌面或外设。仓库没有刷机包，请勿把中间文件写入设备。
 
