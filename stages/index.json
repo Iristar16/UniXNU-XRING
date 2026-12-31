@@ -811,6 +811,21 @@
       ],
       "scope": "Public upstream metadata delta and catalog pattern review",
       "result": "Two upstream commits, 129 docs/catalog path changes, zero outside docs/catalog. No new target dependency or physical evidence observed."
+    },
+    {
+      "id": "4J",
+      "uses": [
+        "3Y",
+        "4A",
+        "4I"
+      ],
+      "code": "4j/probe.py",
+      "evidence": [
+        "4j/manifest.json",
+        "4j/checks.json"
+      ],
+      "scope": "Independent ordinary x86_64 Linux user-space coverage runtime verification",
+      "result": "Signed package verified; missing runtime link refused, two observed runs exact sum and branch counters, invalid and missing profile rejected. No target system link or execution."
     }
   ]
 }
