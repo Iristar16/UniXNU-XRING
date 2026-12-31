@@ -9,91 +9,168 @@
   "stages": [
     {
       "id": "2B",
-      "uses": ["2A"],
+      "uses": [
+        "2A"
+      ],
       "code": "2b/check.py",
-      "evidence": ["evidence/matrix.json", "evidence/tests.json"],
+      "evidence": [
+        "evidence/matrix.json",
+        "evidence/tests.json"
+      ],
       "scope": "host comparison",
-      "inputs": ["yingtian OTA including a proxy Q18", "violin and jinghu reference DTS"],
+      "inputs": [
+        "yingtian OTA including a proxy Q18",
+        "violin and jinghu reference DTS"
+      ],
       "result": "Only Q81A matched in seven inputs."
     },
     {
       "id": "2C",
-      "uses": ["2B"],
+      "uses": [
+        "2B"
+      ],
       "code": "2c/compare.py",
-      "evidence": ["evidence/differences.json", "evidence/tests.json"],
+      "evidence": [
+        "evidence/differences.json",
+        "evidence/tests.json"
+      ],
       "scope": "independent static OTA samples",
-      "inputs": ["OS4.0.100.3.XBMCNXM", "OS4.0.100.1.XPNCNXM"],
+      "inputs": [
+        "OS4.0.100.3.XBMCNXM",
+        "OS4.0.100.1.XPNCNXM"
+      ],
       "result": "Equal base DTB. One of eleven overlays differs between packages."
     },
     {
       "id": "2D",
-      "uses": ["2C"],
+      "uses": [
+        "2C"
+      ],
       "code": "2d/o3.py",
-      "evidence": ["evidence/common.json", "evidence/tests.json"],
+      "evidence": [
+        "evidence/common.json",
+        "evidence/tests.json"
+      ],
       "scope": "host FDT analysis",
       "result": "Common CPU, PSCI, timer, GIC and memory description. Separate identity checks."
     },
     {
       "id": "2E",
-      "uses": ["2A", "2D"],
+      "uses": [
+        "2A",
+        "2D"
+      ],
       "code": "2e/reader.zig",
-      "evidence": ["evidence/2e.txt", "evidence/tests.json"],
+      "evidence": [
+        "evidence/2e.txt",
+        "evidence/tests.json"
+      ],
       "scope": "QEMU virt firmware table and two separate embedded replays",
       "result": "67 diagnostic lines, including 23 descriptor lines per replay. Firmware menu resumed."
     },
     {
       "id": "2F",
-      "uses": ["2D", "2E"],
+      "uses": [
+        "2D",
+        "2E"
+      ],
       "code": "2f/contract.py",
-      "evidence": ["evidence/2f.txt", "evidence/tests.json"],
+      "evidence": [
+        "evidence/2f.txt",
+        "evidence/tests.json"
+      ],
       "scope": "separate QEMU snapshot and synthetic handoff constraints",
       "result": "63 descriptors of 48 bytes. No O3 runtime map."
     },
     {
       "id": "2G",
-      "uses": ["2D", "2F"],
+      "uses": [
+        "2D",
+        "2F"
+      ],
       "code": "2g/granules.py",
-      "evidence": ["evidence/geometry.json", "evidence/tests.json"],
+      "evidence": [
+        "evidence/geometry.json",
+        "evidence/tests.json"
+      ],
       "scope": "offline arithmetic",
       "result": "All active fixed O3 reservations align at 16 KiB. Actual O3 translation granules unknown."
     },
     {
       "id": "2H",
-      "uses": ["2G"],
+      "uses": [
+        "2G"
+      ],
       "code": "2h/pages.py",
-      "evidence": ["2h/sources.json", "2h/matrix.json", "2h/checks.json"],
+      "evidence": [
+        "2h/sources.json",
+        "2h/matrix.json",
+        "2h/checks.json"
+      ],
       "scope": "conditional source rules and isolated preprocessing",
       "result": "Native branches agree at 4/4 and 16/16 KiB. No O3 runtime evidence."
     },
     {
       "id": "2I",
-      "uses": ["2C", "2D", "2H"],
+      "uses": [
+        "2C",
+        "2D",
+        "2H"
+      ],
       "code": "2i/plan.py",
-      "evidence": ["2i/upstream.json", "2i/plans.json", "2i/checks.json"],
+      "evidence": [
+        "2i/upstream.json",
+        "2i/plans.json",
+        "2i/checks.json"
+      ],
       "scope": "offline module dependencies, board bindings and interface checks",
       "result": "Four plans across two boards. Three static RAM ranges fail the single-range ADT input condition."
     },
     {
       "id": "2J",
-      "uses": ["2D", "2F", "2G", "2I"],
+      "uses": [
+        "2D",
+        "2F",
+        "2G",
+        "2I"
+      ],
       "code": "2j/review.py",
-      "evidence": ["2j/sources.json", "2j/results.json", "2j/checks.json"],
+      "evidence": [
+        "2j/sources.json",
+        "2j/results.json",
+        "2j/checks.json"
+      ],
       "scope": "offline interval arithmetic and conditional source constraints",
       "result": "The selected main and lower windows cannot cover all 8 GiB in either static sample. Usable memory unknown."
     },
     {
       "id": "2K",
-      "uses": ["2D", "2J"],
+      "uses": [
+        "2D",
+        "2J"
+      ],
       "code": "2k/review.py",
-      "evidence": ["2k/sites.json", "2k/graph.json", "2k/checks.json"],
+      "evidence": [
+        "2k/sites.json",
+        "2k/graph.json",
+        "2k/checks.json"
+      ],
       "scope": "pinned source dependencies and static counterexamples",
       "result": "Both early mapping guards reject a zero base if reached. Target reachability and ownership unknown."
     },
     {
       "id": "2L",
-      "uses": ["2H", "2I", "2K"],
+      "uses": [
+        "2H",
+        "2I",
+        "2K"
+      ],
       "code": "2l/reach.py",
-      "evidence": ["2l/sources.json", "2l/results.json", "2l/checks.json"],
+      "evidence": [
+        "2l/sources.json",
+        "2l/results.json",
+        "2l/checks.json"
+      ],
       "scope": "template selection and conditional early call paths",
       "result": "The regular path qualifies in the template. The zero-base guard is conditional before KMEM. Execution remains unknown."
     },
@@ -102,103 +179,166 @@
       "uses": [],
       "comparison": "2o/results.json",
       "code": "2p/probe.py",
-      "evidence": ["2p/sources.json", "2p/results.json", "2p/checks.json"],
+      "evidence": [
+        "2p/sources.json",
+        "2p/results.json",
+        "2p/checks.json"
+      ],
       "scope": "host-only Mach-O object references, Darwin archive index and frontend queries",
       "result": "One provider found in both orders. Four XNU-specific features absent on both targets. No linking."
     },
     {
       "id": "2Q",
-      "uses": ["2P"],
+      "uses": [
+        "2P"
+      ],
       "code": "2q/check_patch.py",
-      "evidence": ["2q/sources.json", "2q/patch-result.json", "2q/checks.json"],
+      "evidence": [
+        "2q/sources.json",
+        "2q/patch-result.json",
+        "2q/checks.json"
+      ],
       "scope": "Clang subtree identity and reversible frontend patch experiment",
       "result": "Verified the Clang subtree and 9 patched file identities. The full archive transfer timed out before configuration."
     },
     {
       "id": "2R",
-      "uses": ["2Q"],
+      "uses": [
+        "2Q"
+      ],
       "code": "2r/check_range.py",
-      "evidence": ["2r/probe.json"],
+      "evidence": [
+        "2r/probe.json"
+      ],
       "scope": "Archive range probe, offline replay and pre-patch source verification",
       "result": "HTTP 200 without Content-Range. Separate transfer passed gzip. Source tree mismatch stopped preparation before patching."
     },
     {
       "id": "2S",
-      "uses": ["2Q", "2R"],
+      "uses": [
+        "2Q",
+        "2R"
+      ],
       "code": "2s/restore.py",
-      "evidence": ["2s/checks.json", "2s/blobs.json"],
+      "evidence": [
+        "2s/checks.json",
+        "2s/blobs.json"
+      ],
       "scope": "Git tree identity after verified archive line ending restoration",
       "result": "Six CRLF files accounted for the entire root mismatch. No compiler build."
     },
     {
       "id": "2T",
-      "uses": ["2Q", "2S"],
+      "uses": [
+        "2Q",
+        "2S"
+      ],
       "code": "2t/configure.py",
-      "evidence": ["2t/checks.json"],
+      "evidence": [
+        "2t/checks.json"
+      ],
       "scope": "Isolated frontend patch, CMake cache and Ninja build plan",
       "result": "The 3136-step dry run passed. One limited build started. Compiler verification pending."
     },
     {
       "id": "2U",
-      "uses": ["2Q", "2T"],
+      "uses": [
+        "2Q",
+        "2T"
+      ],
       "code": "2u/probe.py",
-      "evidence": ["2u/checks.json"],
+      "evidence": [
+        "2u/checks.json"
+      ],
       "scope": "Patched compiler and synthetic object header checks",
       "result": "All 4 features passed. Full toolchain verification pending."
     },
     {
       "id": "2V",
-      "uses": ["2Q", "2U"],
+      "uses": [
+        "2Q",
+        "2U"
+      ],
       "code": "2v/probe.py",
-      "evidence": ["2v/checks.json"],
+      "evidence": [
+        "2v/checks.json"
+      ],
       "scope": "Generic arm64 archive member selection and user-space linking",
       "result": "LLVM 18 selected the required archive member. Pinned cctools remains unverified."
     },
     {
       "id": "2W",
-      "uses": ["2Q", "2V"],
+      "uses": [
+        "2Q",
+        "2V"
+      ],
       "code": "2w/prepare.sh",
-      "evidence": ["2w/checks.json"],
+      "evidence": [
+        "2w/checks.json"
+      ],
       "scope": "Isolated host dependencies and cctools configuration",
       "result": "Both libraries built. Host linking and configuration passed. cctools build pending."
     },
     {
       "id": "2X",
-      "uses": ["2U", "2W"],
+      "uses": [
+        "2U",
+        "2W"
+      ],
       "code": "2x/build.sh",
-      "evidence": ["2x/checks.json"],
+      "evidence": [
+        "2x/checks.json"
+      ],
       "scope": "Local cctools and synthetic Darwin archive checks",
       "result": "Archive checks passed. ld64 requires libSystem."
     },
     {
       "id": "2Y",
-      "uses": ["2U", "2X"],
+      "uses": [
+        "2U",
+        "2X"
+      ],
       "code": "2y/probe.py",
-      "evidence": ["2y/checks.json"],
+      "evidence": [
+        "2y/checks.json"
+      ],
       "scope": "Archive extraction and dependency inventory",
       "result": "All 3 archive cases passed. Dynamic linking remains blocked."
     },
     {
       "id": "2Z",
-      "uses": ["2W", "2Y"],
+      "uses": [
+        "2W",
+        "2Y"
+      ],
       "code": "2z/build.sh",
-      "evidence": ["2z/checks.json"],
+      "evidence": [
+        "2z/checks.json"
+      ],
       "scope": "Synthetic MIG text generation",
       "result": "Sum interface generated. Unknown type rejected."
     },
     {
       "id": "3A",
-      "uses": ["2Q"],
+      "uses": [
+        "2Q"
+      ],
       "code": "3a/build.sh",
-      "evidence": ["3a/checks.json"],
+      "evidence": [
+        "3a/checks.json"
+      ],
       "scope": "Synthetic IIG header and parse diagnostics",
       "result": "Declaration and parse checks passed. Method implementation unverified."
     },
     {
       "id": "3B",
-      "uses": ["3A"],
+      "uses": [
+        "3A"
+      ],
       "code": "3b/probe.py",
-      "evidence": ["3b/checks.json"],
+      "evidence": [
+        "3b/checks.json"
+      ],
       "scope": "Static IIG method selection",
       "result": "Only the remote case emitted Sum_Invoke in the implementation. Generated code was not executed."
     },
@@ -206,73 +346,137 @@
       "id": "3C",
       "uses": [],
       "code": "3c/probe.py",
-      "evidence": ["3c/checks.json"],
+      "evidence": [
+        "3c/checks.json"
+      ],
       "scope": "Standalone LZFSE CLI with synthetic inputs",
       "result": "3 exact round trips. A stored block bit change went undetected."
     },
     {
       "id": "3D",
-      "uses": ["2X"],
+      "uses": [
+        "2X"
+      ],
       "code": "3d/probe.py",
-      "evidence": ["3d/checks.json"],
+      "evidence": [
+        "3d/checks.json"
+      ],
       "scope": "Linux host compiler wrapper",
       "result": "2 synthetic host links succeeded with 4 diagnostic cases retained."
     },
     {
       "id": "3E",
-      "uses": ["2U", "2X", "2Z", "3A", "3B", "3C", "3D"],
+      "uses": [
+        "2U",
+        "2X",
+        "2Z",
+        "3A",
+        "3B",
+        "3C",
+        "3D"
+      ],
       "code": "3e/probe.py",
-      "evidence": ["3e/checks.json"],
+      "evidence": [
+        "3e/checks.json"
+      ],
       "scope": "Synthetic archive and generator checks",
       "result": "13 digests matched, archive round trip exact, 3 invalid inputs rejected."
     },
     {
       "id": "3F",
-      "uses": ["3D"],
+      "uses": [
+        "3D"
+      ],
       "code": "3f/probe.py",
-      "evidence": ["3f/checks.json"],
+      "evidence": [
+        "3f/checks.json"
+      ],
       "scope": "Temporary host prefix include order",
       "result": "Temporary prefix resolved 2 diagnostics and preserved 2 passing cases."
     },
     {
       "id": "3G",
-      "uses": ["2U", "2W", "2Z", "3A", "3B", "3E"],
+      "uses": [
+        "2U",
+        "2W",
+        "2Z",
+        "3A",
+        "3B",
+        "3E"
+      ],
       "code": "3g/probe.py",
-      "evidence": ["3g/checks.json"],
+      "evidence": [
+        "3g/checks.json"
+      ],
       "scope": "User syntax checks with isolated public headers",
       "result": "MIG and IIG generated text. The 2 syntax checks failed due to missing headers or declarations."
     },
     {
       "id": "3H",
-      "uses": ["2T", "2X"],
+      "uses": [
+        "2T",
+        "2X"
+      ],
       "code": "3h/probe.py",
-      "evidence": ["3h/checks.json"],
+      "evidence": [
+        "3h/checks.json"
+      ],
       "scope": "Standalone synthetic TBD reader",
       "result": "6 stub cases matched expectations. ld64 compatibility remains unverified."
     },
     {
       "id": "3I",
-      "uses": ["2U", "2X", "3H"],
+      "uses": [
+        "2U",
+        "2X",
+        "3H"
+      ],
       "code": "3i/probe.py",
-      "evidence": ["3i/checks.json"],
+      "evidence": [
+        "3i/checks.json"
+      ],
       "scope": "libtapi reader and original linker control",
       "result": "6 API cases matched expectations. Original ld64 ignored the valid stub."
     },
     {
       "id": "3J",
-      "uses": ["2U", "2W", "2X", "3H", "3I"],
+      "uses": [
+        "2U",
+        "2W",
+        "2X",
+        "3H",
+        "3I"
+      ],
       "code": "3j/probe.py",
-      "evidence": ["3j/checks.json"],
+      "evidence": [
+        "3j/checks.json"
+      ],
       "scope": "Isolated ld64 synthetic stub recognition",
       "result": "Valid stub linked, 3 negative cases rejected. No target execution."
     },
     {
       "id": "3K",
-      "uses": ["3G"],
+      "uses": [
+        "3G"
+      ],
       "code": "3k/probe.py",
-      "evidence": ["3k/checks.json"],
+      "evidence": [
+        "3k/checks.json"
+      ],
       "scope": "Public header dependency evidence",
       "result": "3 pinned trees yielded partial declarations. Compilation paused for missing dependencies."
+    },
+    {
+      "id": "3L",
+      "uses": [
+        "3K"
+      ],
+      "code": "3l/probe.py",
+      "evidence": [
+        "3l/checks.json"
+      ],
+      "scope": "Public Libc build-time feature generator; host macro fixtures only",
+      "result": "Three reproducible ARM64 platform outputs; 15 macro fixtures and missing-platform rejection passed. Target header closure remains unverified."
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "scope": "official generator with explicit platform and arm64 configuration; host GCC macro fixtures only, no target SDK or target compilation",
+  "platforms": [
+    {
+      "platform": "macosx",
+      "bytes": 833,
+      "sha256": "7ab83ea6bb1cad7a9fb18dc90f08cafeb8fa6b5b5c97cd9054f52d2574411d9c",
+      "repeat_equal": true,
+      "defines": [
+        "_LIBC_FEATURES_H_",
+        "UNIFDEF_LEGACY_RUNE_APIS",
+        "LEGACY_CRT1_ENVIRON",
+        "UNIFDEF_LEGACY_UTMP_APIS",
+        "__APPLE_PR3417676_HACK__",
+        "PLOCKSTAT",
+        "NOTIFY_TZ",
+        "XPRINTF_PERF"
+      ],
+      "preprocessor_fixtures": {
+        "matching_macro_fixture": {
+          "exit": 0,
+          "diagnostic": ""
+        },
+        "wrong_architecture_fixture": {
+          "exit": 1,
+          "diagnostic": "#error Mismatched libc-features.h architecture"
+        },
+        "mismatch___DARWIN_ONLY_VERS_1050": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_VERS_1050 == 0"
+        },
+        "mismatch___DARWIN_ONLY_UNIX_CONFORMANCE": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_UNIX_CONFORMANCE == 0"
+        },
+        "mismatch___DARWIN_ONLY_64_BIT_INO_T": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_64_BIT_INO_T == 0"
+        }
+      }
+    },
+    {
+      "platform": "iphoneos",
+      "bytes": 848,
+      "sha256": "d65d5627e05e45e5903b2e486ded38050cf4a058ee5f9db38e10c2af5a996fbe",
+      "repeat_equal": true,
+      "defines": [
+        "_LIBC_FEATURES_H_",
+        "NOTIFY_TZ",
+        "FEATURE_SMALL_STDIOBUF"
+      ],
+      "preprocessor_fixtures": {
+        "matching_macro_fixture": {
+          "exit": 0,
+          "diagnostic": ""
+        },
+        "wrong_architecture_fixture": {
+          "exit": 1,
+          "diagnostic": "#error Mismatched libc-features.h architecture"
+        },
+        "mismatch___DARWIN_ONLY_VERS_1050": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_VERS_1050 == 0"
+        },
+        "mismatch___DARWIN_ONLY_UNIX_CONFORMANCE": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_UNIX_CONFORMANCE == 0"
+        },
+        "mismatch___DARWIN_ONLY_64_BIT_INO_T": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_64_BIT_INO_T == 0"
+        }
+      }
+    },
+    {
+      "platform": "driverkit",
+      "bytes": 854,
+      "sha256": "43f0ce758b4f548aaa547147472c1a300627789c7cb7cf25d31141d0f09ef400",
+      "repeat_equal": true,
+      "defines": [
+        "_LIBC_FEATURES_H_"
+      ],
+      "preprocessor_fixtures": {
+        "matching_macro_fixture": {
+          "exit": 0,
+          "diagnostic": ""
+        },
+        "wrong_architecture_fixture": {
+          "exit": 1,
+          "diagnostic": "#error Mismatched libc-features.h architecture"
+        },
+        "mismatch___DARWIN_ONLY_VERS_1050": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_VERS_1050 == 0"
+        },
+        "mismatch___DARWIN_ONLY_UNIX_CONFORMANCE": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_UNIX_CONFORMANCE == 0"
+        },
+        "mismatch___DARWIN_ONLY_64_BIT_INO_T": {
+          "exit": 1,
+          "diagnostic": "#error Feature mismatch: __DARWIN_ONLY_64_BIT_INO_T == 0"
+        }
+      }
+    }
+  ],
+  "missing_platform_exit": 2,
+  "missing_platform_output_exists": false
+}

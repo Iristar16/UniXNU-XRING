@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3K
+# UniXNU-XRING · Experiment index for 2B–3L
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3L · Libc feature header generation](3l/README.en.md)**　Three configurations reproduced; 15 macro fixtures plus missing-platform rejection; not a complete SDK.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 
