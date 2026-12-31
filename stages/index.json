@@ -642,6 +642,22 @@
       ],
       "scope": "Ordinary optional-feature selection using emulated Linux user-space capability information",
       "result": "16 cases: ten success and six intentional rejections. Baseline fallback and optional path matched arithmetic; unsupported path explicitly refused."
+    },
+    {
+      "id": "3Y",
+      "uses": [
+        "2O",
+        "2U",
+        "3T",
+        "3R"
+      ],
+      "code": "3y/probe.py",
+      "evidence": [
+        "3y/manifest.json",
+        "3y/checks.json"
+      ],
+      "scope": "Generic compiler static freestanding ABI layout across three targets",
+      "result": "81 layout observations, three correct static assertions and six rejected assumptions; Linux ELF and Apple Mach-O ordinary relocatable objects. No SDK/link/execution."
     }
   ]
 }

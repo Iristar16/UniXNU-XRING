@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–3X
+# UniXNU-XRING · Experiment index for 2B–3Y
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -27,6 +27,8 @@
 **[3W · Atomic feature differential](3w/README.en.md)**　Actual LL/SC vs LSE code generation and lower-feature emulated illegal-instruction counterexample.
 
 **[3X · Optional feature selection](3x/README.en.md)**　16 actual generic emulated runs; 10 successes and six intentional rejections.
+
+**[3Y · Cross-target static ABI evidence](3y/README.en.md)**　Three compiler targets; 81 layout observations and six incorrect-assumption rejections.
 
 **[3K · Public headers](3k/README.en.md)**　3 pinned trees yielded partial declarations. Compilation paused for missing dependencies.
 

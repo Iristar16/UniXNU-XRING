@@ -1,0 +1,138 @@
+{
+  "compiler": "Debian clang version 19.1.7 (3+b1)",
+  "physical_device_tested": false,
+  "sdk_used": false,
+  "target_executed": false,
+  "target_linked": false,
+  "target_results": {
+    "aarch64-linux-gnu": {
+      "assertions": {
+        "long_double16": true,
+        "long_double8": false,
+        "pointer32": false
+      },
+      "data_layout": "e-m:e-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32",
+      "layout": {
+        "biggest_align": 16,
+        "bitfield_align": 4,
+        "bitfield_size": 4,
+        "char": 1,
+        "double": 8,
+        "enum": 4,
+        "float": 4,
+        "int": 4,
+        "int128": 16,
+        "int128_align": 16,
+        "long": 8,
+        "long_double": 16,
+        "long_double_align": 16,
+        "long_double_mantissa": 113,
+        "long_double_max_exp": 16384,
+        "long_long": 8,
+        "pointer": 8,
+        "sample_align": 16,
+        "sample_id_offset": 32,
+        "sample_ptr_offset": 40,
+        "sample_size": 48,
+        "sample_value_offset": 16,
+        "short": 2,
+        "small_align": 8,
+        "small_count_offset": 8,
+        "small_size": 24,
+        "small_tail_offset": 16
+      },
+      "object": {
+        "format": "ELF",
+        "machine": 183,
+        "type": 1
+      },
+      "object_bytes": 1032
+    },
+    "arm64-apple-macos13.0": {
+      "assertions": {
+        "long_double16": false,
+        "long_double8": true,
+        "pointer32": false
+      },
+      "data_layout": "e-m:o-i64:64-i128:128-n32:64-S128-Fn32",
+      "layout": {
+        "biggest_align": 8,
+        "bitfield_align": 4,
+        "bitfield_size": 4,
+        "char": 1,
+        "double": 8,
+        "enum": 4,
+        "float": 4,
+        "int": 4,
+        "int128": 16,
+        "int128_align": 16,
+        "long": 8,
+        "long_double": 8,
+        "long_double_align": 8,
+        "long_double_mantissa": 53,
+        "long_double_max_exp": 1024,
+        "long_long": 8,
+        "pointer": 8,
+        "sample_align": 8,
+        "sample_id_offset": 16,
+        "sample_ptr_offset": 24,
+        "sample_size": 32,
+        "sample_value_offset": 8,
+        "short": 2,
+        "small_align": 8,
+        "small_count_offset": 8,
+        "small_size": 24,
+        "small_tail_offset": 16
+      },
+      "object": {
+        "cpu_type": 16777228,
+        "format": "Mach-O",
+        "type": 1
+      },
+      "object_bytes": 640
+    },
+    "x86_64-linux-gnu": {
+      "assertions": {
+        "long_double16": true,
+        "long_double8": false,
+        "pointer32": false
+      },
+      "data_layout": "e-m:e-p270:32:32-p271:32:32-p272:64:64-i64:64-i128:128-f80:128-n8:16:32:64-S128",
+      "layout": {
+        "biggest_align": 16,
+        "bitfield_align": 4,
+        "bitfield_size": 4,
+        "char": 1,
+        "double": 8,
+        "enum": 4,
+        "float": 4,
+        "int": 4,
+        "int128": 16,
+        "int128_align": 16,
+        "long": 8,
+        "long_double": 16,
+        "long_double_align": 16,
+        "long_double_mantissa": 64,
+        "long_double_max_exp": 16384,
+        "long_long": 8,
+        "pointer": 8,
+        "sample_align": 16,
+        "sample_id_offset": 32,
+        "sample_ptr_offset": 40,
+        "sample_size": 48,
+        "sample_value_offset": 16,
+        "short": 2,
+        "small_align": 8,
+        "small_count_offset": 8,
+        "small_size": 24,
+        "small_tail_offset": 16
+      },
+      "object": {
+        "format": "ELF",
+        "machine": 62,
+        "type": 1
+      },
+      "object_bytes": 952
+    }
+  }
+}
