@@ -153,6 +153,14 @@
       "evidence": ["2v/checks.json"],
       "scope": "Generic arm64 archive member selection and user-space linking",
       "result": "LLVM 18 selected the required archive member. Pinned cctools remains unverified."
+    },
+    {
+      "id": "2W",
+      "uses": ["2Q", "2V"],
+      "code": "2w/prepare.sh",
+      "evidence": ["2w/checks.json"],
+      "scope": "Isolated host dependencies and cctools configuration",
+      "result": "Both libraries built. Host linking and configuration passed. cctools build pending."
     }
   ]
 }

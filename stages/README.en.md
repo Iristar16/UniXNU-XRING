@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–2V
+# UniXNU-XRING · Experiment index for 2B–2W
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[2W · cctools host dependencies](2w/README.en.md)**　Both libraries built. Host linking and configuration passed. cctools build pending.
 
 **[2V · Darwin archive linking](2v/README.en.md)**　LLVM 18 selected the required archive member. Pinned cctools remains unverified.
 

@@ -1,0 +1,33 @@
+{
+  "stage": "2W",
+  "sources": {
+    "swift": {
+      "tag": "swift-6.4.0-RELEASE",
+      "commit": "024805abec6daa9cdda569fd736b9c7686dfd735",
+      "tree": "553e9c4fae0b935efbb1bde1078f58fa1bf4d38a"
+    },
+    "cctools": {
+      "commit": "627072c3720a03efd0ce061161c10b0ca09b8fc7",
+      "tree": "c9c6ec828844995ca87175e302e053ce44815f84"
+    }
+  },
+  "host_llvm": "18.1.3",
+  "initial_wrong_tree_gate_exit": 1,
+  "warning_option_supported": false,
+  "prepare_exit": 0,
+  "configure_checks": [
+    "BlocksRuntime",
+    "dispatch_once",
+    "dispatch/dispatch.h"
+  ],
+  "link_exits": [
+    1,
+    0
+  ],
+  "needed": [
+    "libdispatch.so",
+    "libBlocksRuntime.so"
+  ],
+  "executed_sample": false,
+  "cctools_built": false
+}

@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2V 实验索引
+# UniXNU-XRING · 2B–2W 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2W · cctools 宿主依赖](2w/README.md)**　两库已构建，宿主链接和配置通过，尚未编译 cctools。
 
 **[2V · Darwin 归档链接](2v/README.md)**　LLVM 18 按需提取归档成员，指定版 cctools 尚未验收。
 
