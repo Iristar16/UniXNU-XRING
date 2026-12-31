@@ -96,6 +96,15 @@
       "evidence": ["2l/sources.json", "2l/results.json", "2l/checks.json"],
       "scope": "template selection and conditional early call paths",
       "result": "The regular path qualifies in the template. The zero-base guard is conditional before KMEM. Execution remains unknown."
+    },
+    {
+      "id": "2P",
+      "uses": [],
+      "comparison": "2o/results.json",
+      "code": "2p/probe.py",
+      "evidence": ["2p/sources.json", "2p/results.json", "2p/checks.json"],
+      "scope": "host-only Mach-O object references, Darwin archive index and frontend queries",
+      "result": "One provider found in both orders. Four XNU-specific features absent on both targets. No linking."
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "scope": "Reference revisions for formats and feature requirements. The tested compiler is the Zig distribution below.",
+  "github": {
+    "UniXNU/UniXNU": {
+      "revision": "bd69c18a676cbd106c6b0ec2ca0903cbbac884a1",
+      "git_blobs": {
+        "scripts/linux/setup-toolchain.py": "2bbb6edeed91d725594b8c3a498686aca5c9781d",
+        "scripts/linux/llvm-xnu-builtin-type.patch": "1d46a2a90b8873036c8953685ea14e89d23a7a40"
+      }
+    },
+    "llvm/llvm-project": {
+      "revision": "58c46bae21181fb4240cf964461bea738d96d50e",
+      "git_blobs": {
+        "llvm/include/llvm/BinaryFormat/MachO.h": "0c80b5d458dbc58c388d639724f995884cc8e249",
+        "llvm/lib/Object/ArchiveWriter.cpp": "6ef79bb5ba44a6a2cb09588fd48cbd3673b0d2e9",
+        "llvm/lib/Object/Archive.cpp": "be0dcaab9ba5ec71c0a186218f7dcba604cfcf43"
+      }
+    }
+  },
+  "zig": {
+    "manifest": "https://ziglang.org/download/index.json",
+    "distribution": "zig-x86_64-windows-0.14.1.zip",
+    "zip_sha256": "554f5378228923ffd558eac35e21af020c73789d87afeabf4bfd16f2e6feed2c",
+    "exe_sha256": "1ddf230367e07738c4a769eae66c1db7469e37bd520e81c86356453d0db2b9fd"
+  },
+  "prior": {
+    "stage": "2O",
+    "commit": "427c307a594d6d33745d13bbccc1efa0923c1dad",
+    "results_blob": "c4020a917dcb399e34e382b72437132d782ec64b"
+  }
+}

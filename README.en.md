@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English**
 
+**[2P · Darwin archive indexes on Windows](stages/2p/README.en.md)**　The ARM64 reference resolves in both archive orders. All four XNU feature queries returned false.
+
 **[2O · Ordinary object-format and toolchain readiness](stages/2o/README.en.md)**　Stock Clang emits Mach-O relocatable objects; the full UniXNU-specific toolchain is not installed, and isolated setup and peak resource needs remain unverified.
 
 **[2N · Public board and memory-capacity evidence](stages/2n/README.en.md)**　Public source and prior static samples each total 8 GiB; official RAM SKUs and target runtime remain unknown.
@@ -26,7 +28,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 
 ## Current findings
 
-**[Stages 2B–2O · Research index and review](stages/README.en.md)** We compared independent firmware samples from the Pad 9 Pro Max and Xiaomi 18 Fold, ran read-only diagnostics, modeled memory handoff and analyzed page granularity. Live observations in QEMU describe a generic ARM64 VM. Both boards are represented by static samples only. Neither has boot evidence from physical hardware. [Offline checks](stages/review.py) · [Stage relationships and evidence](stages/index.json)
+**[Stages 2B–2P · Research index and review](stages/README.en.md)** We compared independent firmware samples from the Pad 9 Pro Max and Xiaomi 18 Fold, ran read-only diagnostics, modeled memory handoff and analyzed page granularity. Live observations in QEMU describe a generic ARM64 VM. Both boards are represented by static samples only. Neither has boot evidence from physical hardware. [Offline checks](stages/review.py) · [Stage relationships and evidence](stages/index.json)
 
 **Stage 2A · The ARM64 UEFI diagnostic ran in QEMU and returned to the firmware menu.** All 5 emulated scenarios and 5 Zig tests passed. Q81A data came from an embedded stock device tree sample. Boot, Recovery, desktop access and peripherals remain unverified on hardware. This repository has no flashable package. Never write intermediate files to a device.
 

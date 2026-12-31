@@ -2,6 +2,8 @@
 
 **简体中文** · [English](README.en.md)
 
+**[2P · 在 Windows 核验 Darwin 静态库索引](stages/2p/README.md)**　两种成员顺序下均能找到 ARM64 引用的定义。四项 XNU 专用特性查询均返回假。
+
 **[2O · 通用对象格式与工具链准备](stages/2o/README.md)**　现有通用 Clang 可生成 Mach-O 可重定位对象；完整 UniXNU 专用工具链未安装，安全隔离与峰值资源仍待验证。
 
 **[2N · 公开板型与内存容量证据](stages/2n/README.md)**　公开源码与此前静态样本均合计8 GiB，官方RAM SKU及真机运行时仍未知。
@@ -26,7 +28,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 
 ## 当前结论
 
-**[阶段 2B–2O · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
+**[阶段 2B–2P · 研究索引与复核](stages/README.md)**　已对比 Pad 9 Pro Max 和小米 18 Fold 的独立固件，完成只读诊断、内存交接模型及页粒度分析。QEMU 中观测的是通用 ARM64 虚拟机。两板均为静态样本，尚无真机启动证据。[离线验证](stages/review.py) · [阶段关系与证据](stages/index.json)
 
 **第二阶段 A · ARM64 UEFI 诊断程序已在 QEMU 中运行并返回固件菜单。** 5 个模拟场景、5 项 Zig 测试通过。Q81A 数据来自嵌入的原厂设备树样本。没有在真机上验证启动、Recovery、桌面或外设。仓库没有刷机包，请勿把中间文件写入设备。
 

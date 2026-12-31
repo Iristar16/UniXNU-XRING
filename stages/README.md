@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–2O 实验索引
+# UniXNU-XRING · 2B–2P 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[2P · 在 Windows 核验 Darwin 静态库索引](2p/README.md)**　两种成员顺序下均能找到 ARM64 引用的定义。四项 XNU 专用特性查询均返回假。
 
 **[2O · 通用对象格式与工具链准备](2o/README.md)**　现有通用 Clang 可生成 Mach-O 可重定位对象；完整 UniXNU 专用工具链未安装，安全隔离与峰值资源仍待验证。
 

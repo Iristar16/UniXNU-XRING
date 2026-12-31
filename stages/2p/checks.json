@@ -1,0 +1,21 @@
+{
+  "stage": "2P",
+  "host": "Windows x64",
+  "python": "3.11.9",
+  "checks": [
+    {"command": "python -B stages/2p/probe.py --zig ZIG_EXE", "exit": 0},
+    {"command": "python -B stages/2p/probe.py --zig ZIG_EXE --check", "exit": 0},
+    {"command": "python -B stages/2p/test_darwin.py -v", "exit": 0, "passed": 10,
+     "cases": ["test_archive_header", "test_bad_branch", "test_index", "test_index_conflict", "test_index_cut",
+               "test_not_an_object", "test_object_cut", "test_reference", "test_string_boundary", "test_symbol_selection"]},
+    {"command": "python -B -m unittest discover -s stages/2o -p test_probe.py -v", "exit": 0, "passed": 5}
+  ],
+  "tool_invocations_per_probe": [27, 4],
+  "rejected_archives_per_probe": 6,
+  "negative_observations": [
+    "Zig 0.14.1 did not recognize the ld64.lld subcommand. No linker used.",
+    "Ordinary ar member names were identical with and without an index.",
+    "Both frontend targets reported the four XNU feature queries absent."
+  ],
+  "unverified": ["patched Clang", "actual linker extraction", "target ABI", "kernel build", "device behavior"]
+}

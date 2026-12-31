@@ -1,0 +1,72 @@
+{
+  "build": {
+    "archive_bytes": 1016,
+    "archive_sha256": "d51fd1cffeb1a9cb8792a9d04b0ab00544740f051cb79ae6567eabf518ecad3a",
+    "objects": {
+      "caller.o": {
+        "bytes": 416,
+        "sha256": "e2378f3b0ce185f21517ff2e3f3b5f4e460727e68d33a6e27b2ad797ddb387f6"
+      },
+      "provider.o": {
+        "bytes": 376,
+        "sha256": "ba5e6eda908dae35f0d95f3d44b4713d32a9202a8493ff6a910c24d15c7aa14e"
+      },
+      "decoy.o": {
+        "bytes": 376,
+        "sha256": "a1803327f33731d964193d880f00b07173c9a17e8fbf5d25d79579fa4934cc12"
+      }
+    }
+  },
+  "tools": {
+    "zig": "0.14.1",
+    "clang": "19.1.7",
+    "archive_llvm": "19.1.7",
+    "bsdtar": "3.8.9"
+  },
+  "target": "arm64-apple-macos11",
+  "feature_queries": {
+    "arm64-apple-macos11": {
+      "arm64e_macro": false,
+      "__builtin_popcount": true,
+      "aligned": true,
+      "__builtin_xnu_type_summary": false,
+      "__builtin_xnu_type_signature": false,
+      "__builtin_xnu_types_compatible": false,
+      "xnu_usage_semantics": false
+    },
+    "arm64e-apple-macos26.0": {
+      "arm64e_macro": true,
+      "__builtin_popcount": true,
+      "aligned": true,
+      "__builtin_xnu_type_summary": false,
+      "__builtin_xnu_type_signature": false,
+      "__builtin_xnu_types_compatible": false,
+      "xnu_usage_semantics": false
+    }
+  },
+  "resolved": {
+    "normal": "provider.o",
+    "reversed": "provider.o"
+  },
+  "symbol": "_scale",
+  "relocation": "ARM64_RELOC_BRANCH26",
+  "unindexed_bytes": 904,
+  "ranlib_matches": true,
+  "libarchive_index_and_members_match": true,
+  "rejected": {
+    "no_index": "missing index",
+    "absent": "missing definition",
+    "ambiguous": "duplicate definition",
+    "wrong_cpu": "expected arm64 MH_OBJECT",
+    "swapped_offsets": "index disagreement",
+    "truncated": "bounds"
+  },
+  "repeat_matches": true,
+  "tool_exits": [
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0]
+  ],
+  "linked": false,
+  "executed_target": false,
+  "hardware_tested": []
+}
