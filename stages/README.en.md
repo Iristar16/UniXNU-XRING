@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–3D
+# UniXNU-XRING · Experiment index for 2B–3E
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[3E · Synthetic pipeline](3e/README.en.md)**　13 digests matched, archive round trip exact, 3 invalid inputs rejected.
 
 **[3D · Host wrapper](3d/README.en.md)**　2 synthetic host links succeeded with 4 diagnostic cases retained.
 

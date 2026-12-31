@@ -1,0 +1,48 @@
+{
+  "stage": "3E",
+  "pins": {
+    "mig": "72210518ef314ef0517869283f6fe1cf990844eefaa15e76c007f9b97d4abcdd",
+    "host": "8ef402d453d1ba4902e4ee0f0f847f6cfa01400c95aa43c24e97818b9c0e3f45",
+    "libmacho": "ceab86e3a8bab393b68bb1a6ee2745070f747b27a0eafdc0efffe3e3928012fd",
+    "libstuff": "09c848de80c76ea1262da05fd278fbac13512b586074ca16b94a959b328030e0"
+  },
+  "host_version": "18.1.3",
+  "expected": {
+    "symbol": "_sample_twice",
+    "archive_equal": true,
+    "linked_target": false
+  },
+  "observed": {
+    "digests": 13,
+    "bytes": [
+      400,
+      592,
+      320
+    ],
+    "initial_symbol_check": 1,
+    "final_exit": 0,
+    "missing_codec": 1,
+    "missing_mig": 1,
+    "wrong_iig": 1,
+    "mig": [
+      0,
+      1
+    ],
+    "iig": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "host_links": [
+      0,
+      0
+    ],
+    "host_diagnostics": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

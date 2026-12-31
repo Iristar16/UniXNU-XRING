@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–3D 实验索引
+# UniXNU-XRING · 2B–3E 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[3E · 合成数据流水线](3e/README.md)**　13 项摘要匹配，归档往返一致，3 个错误输入被拒绝。
 
 **[3D · 宿主包装器](3d/README.md)**　2 组合成宿主链接成功，保留 4 组诊断。
 

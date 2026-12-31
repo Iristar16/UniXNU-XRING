@@ -217,6 +217,14 @@
       "evidence": ["3d/checks.json"],
       "scope": "Linux host compiler wrapper",
       "result": "2 synthetic host links succeeded with 4 diagnostic cases retained."
+    },
+    {
+      "id": "3E",
+      "uses": ["2U", "2X", "2Z", "3A", "3B", "3C", "3D"],
+      "code": "3e/probe.py",
+      "evidence": ["3e/checks.json"],
+      "scope": "Synthetic archive and generator checks",
+      "result": "13 digests matched, archive round trip exact, 3 invalid inputs rejected."
     }
   ]
 }
