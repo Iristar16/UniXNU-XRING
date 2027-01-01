@@ -1,0 +1,23 @@
+{
+  "original": {
+    "cold_cache": "pass",
+    "failed_data_publish_retry_A": "pass",
+    "manual_invalidation_rebuilds": "pass",
+    "missing_stamp_rebuilds": "pass",
+    "normal_key_switch": "pass",
+    "same_key_reuses": "pass",
+    "stamp_write_failure_retry_A": "reproduced_wrong_cache_hit"
+  },
+  "scope": "mocked subprocess and fetch; single writer; no target artifacts",
+  "single_writer_candidate": {
+    "cold_cache": "pass",
+    "failed_data_publish_retry_A": "pass",
+    "manual_invalidation_rebuilds": "pass",
+    "missing_stamp_rebuilds": "pass",
+    "normal_key_switch": "pass",
+    "same_key_reuses": "pass",
+    "stamp_write_failure_retry_A": "pass"
+  },
+  "source_blob": "8d9243f80e6f0e08639126d0be2492a29ec85fa2",
+  "source_commit": "1d7dcc7b23c58ea0f9d7c0cff2c211b3d9e99767"
+}

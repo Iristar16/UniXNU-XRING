@@ -842,6 +842,20 @@
       ],
       "scope": "Ordinary native x86_64 and emulated AArch64 Linux user-space source coverage",
       "result": "19 AArch64 runtime archive members; dynamic and native branch counts match, static agrees after scaling, five-run cross-architecture merge exact; wrong-architecture archive refused. No target system execution."
+    },
+    {
+      "id": "4L",
+      "uses": [
+        "4I",
+        "4J",
+        "4K"
+      ],
+      "code": "4l/check.py",
+      "evidence": [
+        "4l/result.json"
+      ],
+      "scope": "Pinned upstream cache recovery, fully mocked external operations and single writer",
+      "result": "Original stale hit reproduced after stamp-write failure; six controls pass. Candidate seven controls pass with identical repeated output and wrong source rejection. No target artifacts or actual upstream fix."
     }
   ]
 }

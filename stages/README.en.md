@@ -1,4 +1,4 @@
-# UniXNU-XRING · Experiment index for 2B–4K
+# UniXNU-XRING · Experiment index for 2B–4L
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
 
@@ -48,7 +48,9 @@
 
 **[4H · Evidence gate](4h/README.en.md)**　30 exact evidence blobs, 18 rejection controls and explicit target readiness boundaries.
 
-**[4K · Cross-architecture coverage](${p}README.en.md)**　Ordinary AArch64 Linux static/dynamic profiles, native comparison and five-run merge; no target system execution.
+**[4K · Cross-architecture coverage](4k/README.en.md)**　Ordinary AArch64 Linux static/dynamic profiles, native comparison and five-run merge; no target system execution.
+
+**[4L · Archive-cache interruption recovery](4l/README.en.md)**　Mocked single-writer failure reproduces a stale cache hit; seven candidate controls pass. No target build.
 
 **[4J · Ordinary user-space coverage](${p}README.en.md)**　Verified public Clang 19 profile runtime; two runs, exact counters, missing and corrupt input rejections.
 
