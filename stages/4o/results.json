@@ -1,0 +1,290 @@
+{
+  "baseline_blob": "f20780005608637001cc4ff7a534ca2c377666a3",
+  "builds": [
+    "-O0",
+    "-O2"
+  ],
+  "comparisons": 48,
+  "control_count": 22,
+  "controls": {
+    "cross_dram_page_16384": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "cross_dram_page_4096": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "cross_window_page_16384": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "cross_window_page_4096": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "disabled_page_16384": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "disabled_page_4096": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "exact_limit_page_16384": {
+      "aperture_bytes": [
+        0,
+        4294967296
+      ],
+      "ranges_bytes": [
+        [
+          0,
+          4294967296
+        ]
+      ],
+      "retained_bytes": 4294967296
+    },
+    "exact_limit_page_4096": {
+      "aperture_bytes": [
+        0,
+        4294967296
+      ],
+      "ranges_bytes": [
+        [
+          0,
+          4294967296
+        ]
+      ],
+      "retained_bytes": 4294967296
+    },
+    "extra_page_page_16384": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "extra_page_page_4096": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "partial_page_kept_page_16384": {
+      "aperture_bytes": [
+        0,
+        33554432
+      ],
+      "ranges_bytes": [
+        [
+          0,
+          16384
+        ],
+        [
+          32768,
+          65536
+        ]
+      ],
+      "retained_bytes": 49152
+    },
+    "partial_page_kept_page_4096": {
+      "aperture_bytes": [
+        0,
+        2097152
+      ],
+      "ranges_bytes": [
+        [
+          0,
+          4096
+        ],
+        [
+          8192,
+          16384
+        ]
+      ],
+      "retained_bytes": 12288
+    },
+    "reserve_all_but_page_page_16384": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "reserve_all_but_page_page_4096": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "reserve_first_page_16384": {
+      "aperture_bytes": [
+        4294967296,
+        8589934592
+      ],
+      "ranges_bytes": [
+        [
+          4294967296,
+          8589934592
+        ]
+      ],
+      "retained_bytes": 4294967296
+    },
+    "reserve_first_page_4096": {
+      "aperture_bytes": [
+        4294967296,
+        8589934592
+      ],
+      "ranges_bytes": [
+        [
+          4294967296,
+          8589934592
+        ]
+      ],
+      "retained_bytes": 4294967296
+    },
+    "shift_2MiB_page_16384": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "shift_2MiB_page_4096": {
+      "aperture_bytes": [
+        2097152,
+        4297064448
+      ],
+      "ranges_bytes": [
+        [
+          2097152,
+          4297064448
+        ]
+      ],
+      "retained_bytes": 4294967296
+    },
+    "small_runs_wide_gap_page_16384": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "small_runs_wide_gap_page_4096": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "wider_dram_page_16384": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    },
+    "wider_dram_page_4096": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    }
+  },
+  "darwinboot": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+  "device_tested": false,
+  "git_blobs": {
+    "MemoryWindow.h": "160d7fd2b77a52a2e1324d9bec0241f9c1e657e7",
+    "WindowSize.h": "7e722e333f83acf1e9c2ebcc0648f2dea81c718c",
+    "window-outside-memory-adoption.patch": "4839d70767387f2bf211ef26ea28ca0f34d2e0ba"
+  },
+  "kernel_booted": false,
+  "results": {
+    "window_4096_MiB_slots_1": {
+      "aperture_bytes": [
+        0,
+        2684354560
+      ],
+      "ranges_bytes": [
+        [
+          0,
+          2684354560
+        ]
+      ],
+      "retained_bytes": 2684354560
+    },
+    "window_4096_MiB_slots_2": {
+      "aperture_bytes": [
+        0,
+        2684354560
+      ],
+      "ranges_bytes": [
+        [
+          0,
+          2684354560
+        ]
+      ],
+      "retained_bytes": 2684354560
+    },
+    "window_65536_MiB_slots_1": {
+      "aperture_bytes": [
+        4294967296,
+        8589934592
+      ],
+      "ranges_bytes": [
+        [
+          4294967296,
+          8589934592
+        ]
+      ],
+      "retained_bytes": 4294967296
+    },
+    "window_65536_MiB_slots_2": {
+      "aperture_bytes": [
+        0,
+        0
+      ],
+      "ranges_bytes": [],
+      "retained_bytes": 0
+    }
+  },
+  "synthetic_only": true,
+  "unixnu": "c2ed8a2608a9b2e791ea040fd1b7252d08bdba2c",
+  "usable_dram_bytes": null
+}

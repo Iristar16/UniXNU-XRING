@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–4N 实验索引
+# UniXNU-XRING · 2B–4O 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[4O · 在主机上核对窗口外内存的筛选结果](4o/README.md)**　用合成输入运行上游 C 函数，完成 48 组 4N 对照和 22 组边界测试。未在真机运行。
 
 **[4N · 窗口外内存的容量反例](4n/README.md)**　24 组 DarwinBoot 主机对照。增加表项可能降低 XNU 模型接纳量，未在真机运行。
 

@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–4N
+# UniXNU-XRING · Experiment index for 2B–4O
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[4O · Host check of outside-memory filtering](4o/README.en.md)**　48 comparisons with 4N and 22 boundary cases run isolated C functions with synthetic inputs. No device run.
 
 **[4N · Outside-memory capacity](4n/README.en.md)**　24 DarwinBoot host cases. An extra table entry can reduce the amount retained by the XNU model. No device run.
 
