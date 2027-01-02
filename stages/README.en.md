@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–4L
+# UniXNU-XRING · Experiment index for 2B–4M
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[4M · Disjoint DRAM in ADT](4m/README.en.md)**　15 host checks. Moving a bank leaves the decoded tree unchanged apart from the seed. Hardware ownership remains unknown.
 
 **[3L · Libc feature header generation](3l/README.en.md)**　Three configurations reproduced; 15 macro fixtures plus missing-platform rejection; not a complete SDK.
 

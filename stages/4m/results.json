@@ -1,0 +1,32 @@
+{
+  "cases": {
+    "boolean_slots": "rejected as expected",
+    "declared_span": "accepted as expected",
+    "move_high_bank": "accepted as expected",
+    "new_three": "accepted as expected",
+    "no_size": "rejected as expected",
+    "no_table": "rejected as expected",
+    "old_single": "accepted as expected",
+    "old_three": "rejected as expected",
+    "over_limit": "rejected as expected",
+    "overflow": "rejected as expected",
+    "overlap": "rejected as expected",
+    "reversed": "accepted as expected",
+    "small_size": "rejected as expected",
+    "split_nodes": "accepted as expected",
+    "zero_length": "rejected as expected"
+  },
+  "count": 15,
+  "evidence": "host, synthetic FDT with static O3 memory geometry",
+  "gap_bytes": 61740154880,
+  "hardware_tested": false,
+  "source_blobs": {
+    "061e9f2b7545d7fbe5771ced7fb11b8daef902b6": "5ce331796d3b0eb1cf859ba86bec005b4d8ca13a",
+    "c2ed8a2608a9b2e791ea040fd1b7252d08bdba2c": "d73113937d137b15ff96bc58553274f1a38202ee",
+    "common": "e1e907c56786ae945e314daee7e87394ef54d481"
+  },
+  "span_bytes": 70330089472,
+  "sum_bytes": 8589934592,
+  "unchanged_decoded_tree_after_moving_high_bank_except_seed": true,
+  "usable_bytes": null
+}

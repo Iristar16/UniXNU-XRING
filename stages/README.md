@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–4L 实验索引
+# UniXNU-XRING · 2B–4M 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[4M · 多段内存与 ADT](4m/README.md)**　15 项主机对照通过。移动高段后，除随机种子外解码结果不变，真机归属未验证。
 
 **[3L · Libc 特性头生成](3l/README.md)**　三种配置可复现，15 组宏对照与缺失平台反例通过，未验证完整 SDK。
 
