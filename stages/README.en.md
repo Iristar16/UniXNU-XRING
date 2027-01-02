@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–4O
+# UniXNU-XRING · Experiment index for 2B–4P
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[4P · Window selection after both range filters](4p/README.en.md)**　10,768 host candidates scored against synthetic maps based on Q18/Q81A static geometry. Hardware capacity remains unknown.
 
 **[4O · Host check of outside-memory filtering](4o/README.en.md)**　48 comparisons with 4N and 22 boundary cases run isolated C functions with synthetic inputs. No device run.
 

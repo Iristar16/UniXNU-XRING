@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English**
 
+**[4P · Window selection after both range filters](stages/4p/README.en.md)**　10,768 host candidates scored against synthetic maps based on Q18/Q81A static geometry. Hardware capacity remains unknown.
+
 **[4O · Host check of outside-memory filtering](stages/4o/README.en.md)**　48 comparisons with 4N and 22 boundary cases run isolated C functions with synthetic inputs. No device run.
 
 **[4N · Outside-memory capacity](stages/4n/README.en.md)**　24 DarwinBoot host cases. An extra table entry can reduce the amount retained by the XNU model. No device run.
@@ -130,7 +132,7 @@ Independent bring-up research for Xiaomi Pad 9 Pro Max. An AArch64 UEFI diagnost
 
 ## Current findings
 
-**[Stages 2B–4O · Research index and review](stages/README.en.md)** We compared independent firmware samples from the Pad 9 Pro Max and Xiaomi 18 Fold, ran read-only diagnostics, modeled memory handoff and analyzed page granularity. Live observations in QEMU describe a generic ARM64 VM. Both boards are represented by static samples only. Neither has boot evidence from physical hardware. [Offline checks](stages/review.py) · [Stage relationships and evidence](stages/index.json)
+**[Stages 2B–4P · Research index and review](stages/README.en.md)** We compared independent firmware samples from the Pad 9 Pro Max and Xiaomi 18 Fold, ran read-only diagnostics, modeled memory handoff and analyzed page granularity. Live observations in QEMU describe a generic ARM64 VM. Both boards are represented by static samples only. Neither has boot evidence from physical hardware. [Offline checks](stages/review.py) · [Stage relationships and evidence](stages/index.json)
 
 **Stage 2A · The ARM64 UEFI diagnostic ran in QEMU and returned to the firmware menu.** All 5 emulated scenarios and 5 Zig tests passed. Q81A data came from an embedded stock device tree sample. Boot, Recovery, desktop access and peripherals remain unverified on hardware. This repository has no flashable package. Never write intermediate files to a device.
 
