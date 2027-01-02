@@ -1,0 +1,66 @@
+{
+  "builds": [
+    "-O0",
+    "-O2"
+  ],
+  "cases": 24,
+  "darwinboot": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+  "device_tested": false,
+  "git_blobs": {
+    "MemoryWindow.h": "160d7fd2b77a52a2e1324d9bec0241f9c1e657e7",
+    "WindowSize.h": "7e722e333f83acf1e9c2ebcc0648f2dea81c718c"
+  },
+  "modeled_xnu_revision": "c2ed8a2608a9b2e791ea040fd1b7252d08bdba2c",
+  "results": {
+    "window_4096_MiB_slots_1": {
+      "loader_runs_MiB": [
+        [
+          0,
+          2560
+        ]
+      ],
+      "lower_span_MiB": 2560,
+      "model_retained_MiB": 2560
+    },
+    "window_4096_MiB_slots_2": {
+      "loader_runs_MiB": [
+        [
+          0,
+          2560
+        ],
+        [
+          65536,
+          1536
+        ]
+      ],
+      "lower_span_MiB": 2560,
+      "model_retained_MiB": 2560
+    },
+    "window_65536_MiB_slots_1": {
+      "loader_runs_MiB": [
+        [
+          4096,
+          4096
+        ]
+      ],
+      "lower_span_MiB": 4096,
+      "model_retained_MiB": 4096
+    },
+    "window_65536_MiB_slots_2": {
+      "loader_runs_MiB": [
+        [
+          0,
+          2560
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "lower_span_MiB": 8192,
+      "model_retained_MiB": 0
+    }
+  },
+  "synthetic_only": true,
+  "usable_dram_bytes": null
+}

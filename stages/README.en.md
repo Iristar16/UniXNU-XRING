@@ -1,6 +1,8 @@
-# UniXNU-XRING · Experiment index for 2B–4M
+# UniXNU-XRING · Experiment index for 2B–4N
 
 [简体中文](README.md) · **English** · [Project home](../README.en.md)
+
+**[4N · Outside-memory capacity](4n/README.en.md)**　24 DarwinBoot host cases. An extra table entry can reduce the amount retained by the XNU model. No device run.
 
 **[4M · Disjoint DRAM in ADT](4m/README.en.md)**　15 host checks. Moving a bank leaves the decoded tree unchanged apart from the seed. Hardware ownership remains unknown.
 

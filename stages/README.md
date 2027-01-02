@@ -1,6 +1,8 @@
-# UniXNU-XRING · 2B–4M 实验索引
+# UniXNU-XRING · 2B–4N 实验索引
 
 **简体中文** · [English](README.en.md) · [项目首页](../README.md)
+
+**[4N · 窗口外内存的容量反例](4n/README.md)**　24 组 DarwinBoot 主机对照。增加表项可能降低 XNU 模型接纳量，未在真机运行。
 
 **[4M · 多段内存与 ADT](4m/README.md)**　15 项主机对照通过。移动高段后，除随机种子外解码结果不变，真机归属未验证。
 
